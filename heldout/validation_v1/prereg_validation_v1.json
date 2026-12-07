@@ -1,0 +1,308 @@
+{
+  "prereg_schema": 1,
+  "title": "Alpha2 Validation set v1 (warehouse, 8/16/32 agents x aisle 1/2 x 3 layouts): pre-registration, written before generation",
+  "recorded_at": "2026-12-08",
+  "recorded_by": "Claude Code session, requested by ina823",
+  "base_commit": "36405de",
+  "split_intent": "VAL (Validation): used only to select among pre-registered candidate policies; never used for development; not merged with DEV.",
+  "separation": {
+    "seed_range": "1000-1999 (docs/data_split_plan_v1.md 6.3)",
+    "parameter_range": "cross_w = 3 for every Validation instance (every DEV instance uses cross_w = 2); Test will use station_rows = 3",
+    "map_check": "normalized-map fingerprints must differ from every DEV instance before any run",
+    "location": "heldout/validation_v1 (outside scenarios/, so DEV inventories / tools never mix it in)"
+  },
+  "reduced_scope": "docs/data_split_plan_v1.md proposes ~45 Validation instances over 3 structure types; this round uses 18 instances of ONE generator type (warehouse_aisles) because of time. Results are a reduced Validation, reported as such.",
+  "selection_rule": {
+    "no_replacement": "no instance is replaced or dropped after generation; every run kept"
+  },
+  "candidates": [
+    {
+      "candidate_id": "V8W2-1",
+      "slug": "v8w2_1",
+      "seed": 1000,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 2,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "V8W2-2",
+      "slug": "v8w2_2",
+      "seed": 1001,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 1,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "V8W2-3",
+      "slug": "v8w2_3",
+      "seed": 1002,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 2,
+        "rack_len": 4,
+        "rack_w": 2,
+        "aisle_w": 2,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "V8W1-1",
+      "slug": "v8w1_1",
+      "seed": 1003,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 3,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "V8W1-2",
+      "slug": "v8w1_2",
+      "seed": 1004,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 3,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "V8W1-3",
+      "slug": "v8w1_3",
+      "seed": 1005,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "V16W2-1",
+      "slug": "v16w2_1",
+      "seed": 1006,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 3,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "V16W2-2",
+      "slug": "v16w2_2",
+      "seed": 1007,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 3,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "V16W2-3",
+      "slug": "v16w2_3",
+      "seed": 1008,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "V16W1-1",
+      "slug": "v16w1_1",
+      "seed": 1009,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "V16W1-2",
+      "slug": "v16w1_2",
+      "seed": 1010,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 5,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "V16W1-3",
+      "slug": "v16w1_3",
+      "seed": 1011,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "V32W2-1",
+      "slug": "v32w2_1",
+      "seed": 1012,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 5,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "V32W2-2",
+      "slug": "v32w2_2",
+      "seed": 1013,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 5,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "V32W2-3",
+      "slug": "v32w2_3",
+      "seed": 1014,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 6,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "V32W1-1",
+      "slug": "v32w1_1",
+      "seed": 1015,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 8,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "V32W1-2",
+      "slug": "v32w1_2",
+      "seed": 1016,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 8,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "V32W1-3",
+      "slug": "v32w1_3",
+      "seed": 1017,
+      "tier": "VALIDATION",
+      "params": {
+        "n_racks": 9,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 3,
+        "station_rows": 2,
+        "n_down": 16,
+        "n_up": 16
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "protocol_schema": 1,
+  "title": "Alpha2 Validation protocol v1 (docs/data_split_plan_v1.md stage V2): candidate policies, selection rule and run conditions, registered BEFORE any Validation run",
+  "recorded_at": "2026-12-08",
+  "recorded_by": "Claude Code session, requested by ina823",
+  "code_commit": "36405de (+ this protocol and the Validation instance files; no runtime code change)",
+  "instances": {
+    "prereg": "heldout/validation_v1/prereg_validation_v1.json",
+    "prereg_sha256": "88174a7f1d2aea8024aad0871b69e440a7865c91b84a9ed4db0e9ac57073a925",
+    "count": 18,
+    "scope_note": "reduced Validation (18 instances, one generator type) instead of the planned ~45; reported as reduced"
+  },
+  "selectable_candidates": {
+    "C1": "SEL_PACK_N24_G4_SF_ER  (packing, request cap 24, 4 groups/request, small-first, event reset on progress)",
+    "C2": "SEL_PACK_N24_G4_ER     (packing, request cap 24, 4 groups/request, event reset on progress)",
+    "C3": "SEL_PACK_N24_G4        (packing, request cap 24, 4 groups/request)",
+    "C4": "SEL_PACK_N48_G4_SF_ER  (as C1 with request cap 48)"
+  },
+  "reference_methods_not_selectable": [
+    "IL_ONLY", "SAFETY_ONLY", "PURE_CBS", "GLOBAL_N2 (existing Global Hybrid)",
+    "GLOBAL_PA24_DEFER (Global with the candidates' recall budget)", "SEL_N2 (existing Selective)",
+    "SEL_PA6_DEFER (recall-improved Selective)", "SEL_PACK_PA12_DEFER (component-based packing, previous round)"
+  ],
+  "fixed_conditions": "h_exec 3 (DEV sweep: packing success unchanged by h_exec, shortest makespan at 3), cooldown 2 with deferral, progress guard (2 no-progress calls, 2 calls per event), cumulative CBS budget 60 s, Selective 30 s / request (L0, L1 10 s, G 20 s, reserve 500 ms), Pure / Global 30 s per call, max_steps 160, PYTHONHASHSEED 0, clean tree, output outside the repository, one run per instance, runs executed sequentially (no parallel load)",
+  "selection_rule": [
+    "0. any executed vertex or edge collision disqualifies a candidate",
+    "1. maximize the number of Validation instances solved (SUCCESS, all robots at goal)",
+    "2. tie: maximize the mean robots-at-goal ratio over all 18 instances",
+    "3. tie: minimize the median makespan over the instances solved by every tied candidate",
+    "4. tie: minimize the median cumulative CBS time over all 18 instances",
+    "5. tie: the lower candidate number"
+  ],
+  "after_selection": "the selected candidate, its parameters and the code commit are frozen (stage V4) before any Test instance is generated; Test is generated afterwards (seeds 2000-2999, station_rows = 3), run once, and never used to change the policy",
+  "known_risk_declared_before_running": "wall-clock solver limits can change an outcome when an attempt finishes close to its 10 s / 20 s / 30 s limit (observed on DEV D32W2-2); every Validation run is kept as observed"
+}
