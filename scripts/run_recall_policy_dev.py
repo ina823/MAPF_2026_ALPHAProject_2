@@ -67,6 +67,30 @@ for base in ("SEL_N2", "SEL_N3", "SEL_N4", "GLOBAL_N2", "SEL_N6", "SEL_PA6", "GL
     VARIANTS[base + "_DEFER"] = (m, ov, pa, desc + " + cooldown deferral (separate option)")
     DEFER[base + "_DEFER"] = True
 
+GROUPS = {}   # variant name -> SelectiveConfig group options (selective_groups-v0)
+for n in (6, 12):
+    if f"SEL_PA{n}" not in VARIANTS:
+        VARIANTS[f"SEL_PA{n}"] = (SELECTIVE_HYBRID_DEV, {"max_cbs_calls": n}, dict(PA),
+                                  f"Selective progress-aware: abs cap {n}, no-progress streak<=2, per-event<=2")
+        VARIANTS[f"GLOBAL_PA{n}"] = (GLOBAL_HYBRID_DEV_H3_REARM, {"max_cbs_calls": n}, dict(PA),
+                                     f"Global progress-aware: abs cap {n}, no-progress streak<=2, per-event<=2")
+    for base in (f"SEL_PA{n}", f"GLOBAL_PA{n}"):
+        m, ov, pa, desc = VARIANTS[base]
+        VARIANTS.setdefault(base + "_DEFER", (m, ov, pa, desc + " + cooldown deferral (separate option)"))
+        DEFER[base + "_DEFER"] = True
+    for tag, opts, what in (
+            ("COMP", {"group_policy": "TRIGGER_COMPONENT"}, "L0 = Trigger component (else priority group)"),
+            ("PACK", {"group_policy": "PRIORITY_PACKING"}, "priority packing of independent groups"),
+            ("COMPB", {"group_policy": "TRIGGER_COMPONENT", "blocker_expansion": True, "blocker_depth": 2},
+             "Trigger component + verified blocker expansion (L1)"),
+            ("PACKB", {"group_policy": "PRIORITY_PACKING", "blocker_expansion": True, "blocker_depth": 2},
+             "priority packing + verified blocker expansion (L1)")):
+        name = f"SEL_{tag}_PA{n}_DEFER"
+        VARIANTS[name] = (SELECTIVE_HYBRID_DEV, {"max_cbs_calls": n}, dict(PA),
+                          f"Selective {what}; recall budget = SEL_PA{n}_DEFER")
+        DEFER[name] = True
+        GROUPS[name] = opts
+
 CSV_FIELDS = [
     "scenario", "num_agents", "variant", "method", "repeat", "run_id",
     "termination", "stop_reason", "success", "agents_at_goal", "goal_ratio",
@@ -80,6 +104,10 @@ CSV_FIELDS = [
     "agents_sum_over_attempts", "executed_groups", "attempt_levels",
     "max_cbs_calls_applied", "cooldown_steps_applied", "cbs_time_budget_ms_applied",
     "progress_recall", "defer_cooldown", "deferred_triggers", "guard_evaluations",
+    "h_exec_applied", "group_policy", "blocker_expansion",
+    "sum_of_costs_success_only", "outside_wait_agent_steps", "group_size_mean", "group_size_max",
+    "retriggers_after_first_request", "retriggers_on_replanned_agents", "level_outcomes",
+    "packing_requests", "packing_groups_kept", "g_fallback_after_subset",
 ]
 
 
@@ -130,6 +158,10 @@ def metrics(rec, variant, repeat, wall_ms):
             if str(c.get("request_outcome", "")).startswith("EXECUTE:") and c.get("status") == "success":
                 executed[c["request_index"]] = list(c.get("group") or [])
         exec_groups = [executed[k] for k in sorted(executed)]
+        reqs = (rec.dev_settings.get("recall_variant") or {}).get("selective_requests")
+        if reqs is not None:   # per request (a packed request executes the union of its kept groups)
+            exec_groups = [list(r["executed_group"]) for r in reqs
+                           if str(r.get("outcome", "")).startswith("EXECUTE") and r.get("executed_group")]
         subset = sum(lv in ("L0", "L1") for lv in levels)
         g_att = sum(lv == "G" for lv in levels)
         full_calls = g_att
@@ -141,6 +173,48 @@ def metrics(rec, variant, repeat, wall_ms):
         full_calls = len(pcs)
         agents_sum = n * len(pcs)
     sizes = [len(g) for g in exec_groups]
+    rv = rec.dev_settings.get("recall_variant") or {}
+    # sum of costs (success only): per agent, steps until it reaches its goal for the last time
+    soc = None
+    if rec.termination == "SUCCESS":
+        soc = 0
+        for a in rec.goals:
+            last_off = max((t for t, fr in enumerate(rec.trajectory) if tuple(fr[a]) != tuple(rec.goals[a])),
+                           default=-1)
+            soc += last_off + 1
+    # outside agents held (WAIT) during CBS windows: window length x agents outside the executed group
+    windows, cur = [], 0
+    for e in rec.cbs_exec_trace:
+        if e["k"] == 1 and cur:
+            windows.append(cur)
+            cur = 0
+        cur += 1
+    if cur:
+        windows.append(cur)
+    outside_wait = sum(w * (n - len(g)) for w, g in zip(windows, exec_groups))
+    trig = rv.get("triggers") or []
+    first_req = min((x["t"] for x in trig if x.get("outcome") == "CBS_REQUEST"), default=None)
+    re_all = [x for x in trig if first_req is not None and x["t"] > first_req]
+    replanned_before = []
+    on_replanned = 0
+    req_t = [x["t"] for x in trig if x.get("outcome") == "CBS_REQUEST"]
+    for x in re_all:
+        prev = {a for t0, g in zip(req_t, exec_groups) if t0 < x["t"] for a in g}
+        grp = set(((x.get("extra_event") or {}).get("group")) or range(n))
+        on_replanned += bool(prev & grp)
+    level_out = {}
+    pack_req = pack_kept = g_after_subset = 0
+    for r in rv.get("selective_requests") or []:
+        for a in r["attempts"]:
+            k = f"{a['level']}:{a['status']}"
+            level_out[k] = level_out.get(k, 0) + 1
+        if r.get("packing"):
+            pack_req += 1
+            pack_kept += sum(1 for e in r["packing"] if e.get("outcome") == "KEPT")
+        lv = [a["level"] for a in r["attempts"]]
+        if "G" in lv and any(l in ("L0", "L1") for l in lv):
+            g_after_subset += 1
+    all_sizes = [len(g) for g in (groups_all if method == SELECTIVE_HYBRID_DEV else [range(n)] * len(pcs))]
     lat = [c.get("latency_ms") for c in calls]
     rearm = (rec.dev_settings.get("recall_variant") or {}).get("rearm_config_applied") \
         or rec.dev_settings.get("rearm_limits") or {}
@@ -176,7 +250,35 @@ def metrics(rec, variant, repeat, wall_ms):
         "deferred_triggers": sum(1 for x in ((rec.dev_settings.get("recall_variant") or {}).get("triggers") or [])
                                  if x.get("outcome") == "DEFERRED_COOLDOWN"),
         "guard_evaluations": None if guard is None else guard.get("evaluations"),
+        "h_exec_applied": rec.dev_settings.get("h_exec"),
+        "group_policy": (rv.get("selective_groups") or {}).get("group_policy", "UNION") if method == SELECTIVE_HYBRID_DEV else None,
+        "blocker_expansion": bool((rv.get("selective_groups") or {}).get("blocker_expansion", False)),
+        "sum_of_costs_success_only": soc,
+        "outside_wait_agent_steps": outside_wait,
+        "group_size_mean": round(sum(all_sizes) / len(all_sizes), 3) if all_sizes else None,
+        "group_size_max": max(all_sizes) if all_sizes else None,
+        "retriggers_after_first_request": len(re_all),
+        "retriggers_on_replanned_agents": on_replanned,
+        "level_outcomes": level_out,
+        "packing_requests": pack_req, "packing_groups_kept": pack_kept,
+        "g_fallback_after_subset": g_after_subset,
     }
+
+
+def calibrate(solver_root, work, k):
+    """Fixed per-call cost estimate: k CBS calls on a trivial 1-agent, 1-step problem
+    (same subprocess / YAML path as real calls). Recorded only; nothing subtracted."""
+    import numpy as np
+    from src.hybrid.cbs_runtime_bridge import CbsRuntimePlanner
+    grid = np.zeros((3, 3), dtype=np.int64)
+    lat = []
+    for i in range(k):
+        pl = CbsRuntimePlanner(solver_root=Path(solver_root), work_root=Path(work) / f"c{i:02d}", timeout_sec=30)
+        r = pl({0: (0, 0)}, {0: (0, 1)}, grid)
+        lat.append(None if getattr(r, "latency_sec", None) is None else r.latency_sec * 1000.0)
+    ok = sorted(v for v in lat if v is not None)
+    return {"calls": k, "latency_ms": lat, "median_ms": ok[len(ok) // 2] if ok else None,
+            "note": "trivial problem: process start + YAML I/O + minimal search; an upper bound of fixed overhead"}
 
 
 def main(argv=None):
@@ -189,10 +291,15 @@ def main(argv=None):
     ap.add_argument("--cbs-timeout-sec", type=int, default=30)
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--data-role", default="DEV")
+    ap.add_argument("--h-exec", default=None,
+                    help="int or FULL (= max_steps); applied to every Global/Selective hybrid variant of the batch")
+    ap.add_argument("--cbs-calibration", type=int, default=0,
+                    help="N trivial 1-agent CBS calls before the runs (fixed per-call overhead estimate)")
     a = ap.parse_args(argv)
     if os.environ.get("PYTHONHASHSEED") != "0":
         print("REFUSED: PYTHONHASHSEED must be '0'", file=sys.stderr)
         return 2
+    h_exec = None if a.h_exec is None else (a.max_steps if str(a.h_exec).upper() == "FULL" else int(a.h_exec))
     out = Path(a.out_dir)
     if out.exists():
         print(f"REFUSED: {out} exists (never overwrite)", file=sys.stderr)
@@ -218,10 +325,14 @@ def main(argv=None):
         "python": sys.version.split()[0],
         "variants": {v: {"method": VARIANTS[v][0], "rearm_overrides": VARIANTS[v][1],
                          "progress_recall": VARIANTS[v][2], "defer_cooldown": DEFER.get(v, False),
+                         "selective_groups": GROUPS.get(v),
                          "description": VARIANTS[v][3]} for v in a.variant},
         "repeats": a.repeats,
+        "h_exec_override": h_exec,
         "runs": [],
     }
+    if a.cbs_calibration > 0:
+        manifest["cbs_calibration"] = calibrate(a.solver_root, out / "calibration", a.cbs_calibration)
     rows = []
     for scen in a.scenario:
         for rep in range(1, a.repeats + 1):
@@ -229,7 +340,9 @@ def main(argv=None):
                 method, ov, pa, _ = VARIANTS[v]
                 spec = RunSpec(method=method, scenario=Path(scen), out_dir=out / "runs" / v, max_steps=a.max_steps,
                                solver_root=Path(a.solver_root), cbs_timeout_sec=a.cbs_timeout_sec,
-                               rearm_overrides=ov, progress_recall=pa, defer_cooldown=DEFER.get(v, False))
+                               rearm_overrides=ov, progress_recall=pa, defer_cooldown=DEFER.get(v, False),
+                               selective_groups=GROUPS.get(v),
+                               h_exec=h_exec if method in (GLOBAL_HYBRID_DEV_H3_REARM, SELECTIVE_HYBRID_DEV) else None)
                 t0 = time.perf_counter()
                 try:
                     rec = run_method(spec)

@@ -144,6 +144,11 @@ class RunSpec:
     #   defer_cooldown   True -> a Trigger refused only by the cooldown is re-checked
     #                    once when the cooldown elapses instead of SAFE_STOP
     defer_cooldown: bool = False
+    #   h_exec           CBS steps executed per accepted plan (default None = H_EXEC_DEV)
+    #   selective_groups SELECTIVE_HYBRID_DEV only: SelectiveConfig group fields
+    #                    (group_policy / max_group_size / blocker_expansion / blocker_depth)
+    h_exec: Optional[int] = None
+    selective_groups: Optional[Dict[str, Any]] = None
 
 
 @dataclass
@@ -290,6 +295,30 @@ def _planner_calls(planner):
     return calls
 
 
+def _selective_request_records(planner):
+    """Record-only: per Selective request the level plans (incl. skip reasons) and,
+    for a non-UNION group policy, the group choice / packing / blocker expansion."""
+    out = []
+    for r in planner.records:
+        out.append({
+            "call_index": r.call_index, "trigger_t": r.trigger_t, "outcome": r.outcome,
+            "wfg_groups": None if r.wfg is None else [list(g) for g in r.wfg.groups],
+            "levels": [{"level": lp.level, "group": list(lp.group), "viable": lp.viable,
+                        "skip_reason": lp.skip_reason, "goal_blocked": list(lp.goal_blocked),
+                        "unreachable": list(lp.unreachable)} for lp in r.levels],
+            "attempts": [{"level": a.level, "group": list(a.group), "status": a.status,
+                          "latency_ms": a.latency_ms, "timeout_ms": a.timeout_ms,
+                          "full_check_ok": a.full_check_ok, "full_check_reason": a.full_check_reason}
+                         for a in r.attempts],
+            "executed_group": None if r.executed_group is None else list(r.executed_group),
+            "group_policy": r.group_policy, "trigger_agents": list(r.trigger_agents),
+            "group_choice": r.group_choice, "group_candidates": r.group_candidates,
+            "packing": r.packing, "blocker_expansion": r.blocker_expansion,
+            "analysis_error": r.analysis_error,
+        })
+    return out
+
+
 def _check_spec(spec):
     if spec.method in NOT_IMPLEMENTED:
         raise NotImplementedError(f"{spec.method} is not implemented")
@@ -304,7 +333,17 @@ def _check_spec(spec):
             raise ValueError("cbs_timeout_sec must be an int >= 1")
     if not isinstance(spec.defer_cooldown, bool):
         raise ValueError("defer_cooldown must be a bool")
-    if spec.rearm_overrides is not None or spec.progress_recall is not None or spec.defer_cooldown:
+    if spec.h_exec is not None and (isinstance(spec.h_exec, bool) or not isinstance(spec.h_exec, int)
+                                    or spec.h_exec < 1):
+        raise ValueError("h_exec must be None or an int >= 1")
+    if spec.selective_groups is not None and spec.method != SELECTIVE_HYBRID_DEV:
+        raise ValueError("selective_groups applies only to SELECTIVE_HYBRID_DEV")
+    if spec.selective_groups is not None:
+        unknown = set(spec.selective_groups) - {"group_policy", "max_group_size", "blocker_expansion", "blocker_depth"}
+        if unknown:
+            raise ValueError(f"unknown selective_groups keys: {sorted(unknown)}")
+    if (spec.rearm_overrides is not None or spec.progress_recall is not None or spec.defer_cooldown
+            or spec.h_exec is not None):
         if spec.method not in RECALL_VARIANT_METHODS:
             raise ValueError(f"rearm_overrides / progress_recall apply only to {RECALL_VARIANT_METHODS}")
         unknown = set(spec.rearm_overrides or {}) - {"max_cbs_calls", "cooldown_steps", "cbs_time_budget_ms"}
@@ -387,6 +426,8 @@ def run_method(spec: RunSpec) -> EpisodeRecord:
         from src.compare.selective_bridge import run_selective_compare_episode
 
         settings = dev_settings   # validated by method_dev_settings
+        if spec.h_exec is not None:
+            settings["h_exec"] = spec.h_exec      # recorded == applied (checked below)
         raw, monitor, planner = run_selective_compare_episode(
             grid=grid,
             starts=starts,
@@ -403,6 +444,7 @@ def run_method(spec: RunSpec) -> EpisodeRecord:
             rearm_overrides=rearm_overrides,
             recall_guard=recall_guard,
             defer_cooldown=spec.defer_cooldown,
+            group_options=spec.selective_groups,
         )
     else:
         if spec.method == GLOBAL_HYBRID_DEV_FULL:
@@ -410,7 +452,9 @@ def run_method(spec: RunSpec) -> EpisodeRecord:
         elif spec.method == GLOBAL_HYBRID_DEV_H3:
             config = dev_resume_config(H_EXEC_DEV)
         else:
-            config = dev_rearm_config(H_EXEC_DEV, **rearm_overrides)
+            config = dev_rearm_config(spec.h_exec or H_EXEC_DEV, **rearm_overrides)
+            if spec.h_exec is not None:
+                dev_settings["h_exec"] = spec.h_exec
         raw = run_global_hybrid_episode(il_policy(), grid, starts, goals, spec.max_steps,
                                         planner=planner, path_validator=PathGuardValidator(),
                                         config=config, monitor=monitor, logger=logger,
@@ -467,6 +511,8 @@ def run_method(spec: RunSpec) -> EpisodeRecord:
             "defer_cooldown": spec.defer_cooldown,
             "triggers": raw.get("triggers"),
             "monitor_rearms": raw.get("monitor_rearms"),
+            "h_exec": spec.h_exec,
+            "selective_groups": dict(spec.selective_groups) if spec.selective_groups is not None else None,
             "rearm_config_applied": dict(raw["rearm_config"]),
         }
         if "recall_guard" in raw:
@@ -480,6 +526,7 @@ def run_method(spec: RunSpec) -> EpisodeRecord:
             raise RuntimeError(f"{run_id}: recorded Selective settings differ from the applied ones: "
                                + "; ".join(mismatches))
         dev_settings["applied"] = applied
+        dev_settings["recall_variant"]["selective_requests"] = _selective_request_records(planner)
         planner_calls = selective_cbs_calls(planner)
     else:
         planner_calls = _planner_calls(planner)

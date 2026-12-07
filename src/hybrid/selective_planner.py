@@ -97,6 +97,16 @@ from src.hybrid.selective_safety import (
     l0_union_group,
     next_ladder_step,
 )
+from src.hybrid.selective_groups import (
+    GROUP_PACKING,
+    GROUP_POLICIES,
+    GROUP_TRIGGER,
+    GROUP_UNION,
+    expand_with_blockers,
+    group_key,
+    priority_order,
+    trigger_component,
+)
 from src.hybrid.selective_shadow import ShadowMonitor
 from src.hybrid.subset_cbs_adapter import BoundedGlobalCbsPlanner, SubsetCbsPlanner
 from src.hybrid.wfg import WfgResult, build_wfg
@@ -114,6 +124,7 @@ SKIP_NO_EXPANSION = "SAME_AS_PREVIOUS_LEVEL"
 SKIP_GOAL_BLOCKED = "GOAL_BLOCKED"
 SKIP_UNREACHABLE = "GOAL_UNREACHABLE_WITH_OUTSIDE_HELD"
 SKIP_ANALYSIS = "ANALYSIS_UNAVAILABLE"
+SKIP_GROUP_SIZE_CAP = "GROUP_LARGER_THAN_CAP"      # selective_groups: skipped, never truncated
 
 # attempt-level reasons for a "success" that is not executed (budget)
 BUDGET_OVERRUN = "BUDGET_OVERRUN"
@@ -141,12 +152,36 @@ class SelectiveConfig:
     ladder: tuple[str, ...] = LADDER_UNTIL_OUTSIDE_POLICY_VERIFIED
     budget: Optional[TriggerBudget] = None
     acknowledge_unverified_outside_policy: bool = False
+    # DEV opt-in (selective_groups-v0). Defaults keep the v0 behaviour exactly:
+    #   UNION              L0 = union of all WFG groups (baseline)
+    #   TRIGGER_COMPONENT  L0 = the WFG group(s) holding the Trigger's agents,
+    #                      else the highest-priority group
+    #   PRIORITY_PACKING   several groups per request, highest priority first,
+    #                      each solved alone, kept only if the composed all-agent
+    #                      plan still passes; G fallback if none is kept
+    group_policy: str = GROUP_UNION
+    max_group_size: Optional[int] = None      # a larger group is SKIPPED, never cut
+    blocker_expansion: bool = False           # L1 = verified goal/path blockers (iterative)
+    blocker_depth: int = 2
 
     @property
     def opt_in(self) -> bool:
         return tuple(self.ladder) != LADDER_UNTIL_OUTSIDE_POLICY_VERIFIED
 
     def __post_init__(self):
+        if self.group_policy not in GROUP_POLICIES:
+            raise ValueError(f"group_policy must be one of {GROUP_POLICIES}")
+        if self.max_group_size is not None and (isinstance(self.max_group_size, bool)
+                                                or not isinstance(self.max_group_size, int)
+                                                or self.max_group_size < 2):
+            raise ValueError("max_group_size must be None or an int >= 2")
+        if not isinstance(self.blocker_expansion, bool):
+            raise ValueError("blocker_expansion must be a bool")
+        if isinstance(self.blocker_depth, bool) or not isinstance(self.blocker_depth, int) or self.blocker_depth < 1:
+            raise ValueError("blocker_depth must be an int >= 1")
+        if (self.group_policy != GROUP_UNION or self.max_group_size is not None or self.blocker_expansion) \
+                and LEVEL_L0 not in tuple(self.ladder):
+            raise ValueError("group_policy / max_group_size / blocker_expansion need an L0 ladder")
         lad = tuple(self.ladder)
         if not lad or lad[-1] != LEVEL_GLOBAL or len(set(lad)) != len(lad) \
                 or any(lv not in KNOWN_LEVELS for lv in lad) \
@@ -209,6 +244,14 @@ class SelectiveCallRecord:
     goal_status: Optional[dict] = None
     real_subset_cbs_called: bool = False
     real_global_cbs_called: bool = False
+    # selective_groups-v0 record (filled only for a non-UNION policy / blocker expansion)
+    group_policy: str = GROUP_UNION
+    trigger_agents: tuple = ()
+    stall: Optional[dict] = None
+    group_candidates: list = field(default_factory=list)     # [(group, priority info)] in order
+    group_choice: Optional[str] = None                       # TRIGGER | PRIORITY | NONE
+    blocker_expansion: Optional[dict] = None
+    packing: list = field(default_factory=list)              # per group: outcome
     pending: tuple = PENDING
     rule_version: str = PLANNER_RULE_VERSION
 
@@ -258,6 +301,7 @@ class SelectivePlanner:
         self.config = config
         self.records: list[SelectiveCallRecord] = []
         self._pending: Optional[tuple] = None    # consumed by SelectivePathValidator
+        self._skipped: dict[tuple, int] = {}     # selective_groups: group agent set -> times not chosen
 
     @property
     def test_only(self):
@@ -302,10 +346,64 @@ class SelectivePlanner:
         grid_arr = np.array(grid, dtype=np.int64, copy=True)
         rec.wfg = build_wfg(step.s_t_minus_1, step.intended, step.blocked, grid_arr)
         rec.decision = decide_selective(sorted(step.s_t), step.s_t, _cells(goals), rec.wfg)
+        rec.group_policy = self.config.group_policy
+        if self.config.group_policy != GROUP_UNION:
+            rec.trigger_agents = self._trigger_agents(step.t)
+            rec.stall = self._stall()
 
-    def _level_plans(self, rec, s_t, goals, grid_arr) -> dict[str, LevelPlan]:
+    # -- selective_groups helpers (read-only views of the injected Monitor) ---
+    def _trigger_agents(self, t) -> tuple:
+        """Agents of the partial-Trigger candidate observed at step t (empty for FULL)."""
+        inner = getattr(self.monitor, "inner", None)
+        dets = getattr(inner, "detectors", None) or {}
+        for name in sorted(dets):
+            obs = getattr(dets[name], "observations", None) or []
+            if obs and obs[-1].t == t and obs[-1].status == "PARTIAL_CANDIDATE":
+                return tuple(sorted(int(a) for a in obs[-1].group))
+        return ()
+
+    def _stall(self) -> dict:
+        try:
+            return {int(a): int(s) for a, s in self.monitor.result.current_no_progress_streaks}
+        except Exception:
+            return {}
+
+    def _ordered_groups(self, rec) -> list:
+        groups = [group_key(g) for g in rec.wfg.groups]
+        order = priority_order(groups, rec.stall or {}, rec.blocked, self._skipped)
+        rec.group_candidates = [(list(g), info) for g, info in order]
+        return [g for g, _ in order]
+
+    def _note_choice(self, rec, chosen: set):
+        for g, _ in rec.group_candidates:
+            key = tuple(g)
+            if set(g) & chosen:
+                self._skipped.pop(key, None)
+            else:
+                self._skipped[key] = self._skipped.get(key, 0) + 1
+
+    def _select_l0(self, rec) -> tuple:
+        """L0 group per config.group_policy (UNION keeps the v0 rule)."""
+        if self.config.group_policy == GROUP_UNION:
+            return l0_union_group(rec.wfg.groups)
+        ordered = self._ordered_groups(rec)
+        if not ordered:
+            rec.group_choice = "NONE"
+            return ()
+        comp = trigger_component(ordered, rec.trigger_agents)
+        if comp:
+            rec.group_choice = "TRIGGER"
+            chosen = comp
+        else:
+            rec.group_choice = "PRIORITY"
+            chosen = ordered[0]
+        self._note_choice(rec, set(chosen))
+        return tuple(sorted(chosen))
+
+    def _level_plans(self, rec, s_t, goals, grid_arr, l0_group=None) -> dict[str, LevelPlan]:
         ids = tuple(sorted(s_t))
         lad = self.config.ladder
+        cap = self.config.max_group_size
         plans = {LEVEL_GLOBAL: LevelPlan(LEVEL_GLOBAL, ids, True)}
         if rec.wfg is None:
             for lv in (LEVEL_L0, LEVEL_L1):
@@ -321,6 +419,8 @@ class SelectivePlanner:
                 return LevelPlan(level, group, False, SKIP_EQUALS_ALL)
             if previous is not None and group == previous:
                 return LevelPlan(level, group, False, SKIP_NO_EXPANSION)
+            if cap is not None and len(group) > cap:
+                return LevelPlan(level, group, False, SKIP_GROUP_SIZE_CAP)
             hits, _ = expansion_candidates(group, s_t, goals)
             gb = tuple(sorted({h.group_agent for h in hits if h.kind == "GOAL_BLOCKED"}))
             held = grid_arr.copy()
@@ -335,10 +435,17 @@ class SelectivePlanner:
                 return LevelPlan(level, group, False, SKIP_UNREACHABLE, gb, unreach)
             return LevelPlan(level, group, True, "", gb, unreach)
 
-        l0 = l0_union_group(rec.wfg.groups)
+        l0 = self._select_l0(rec) if l0_group is None else tuple(sorted(l0_group))
         plans[LEVEL_L0] = check(LEVEL_L0, l0)
-        _, add = expansion_candidates(l0, s_t, goals) if l0 else ((), ())
-        l1 = tuple(sorted(set(l0) | set(add)))
+        if self.config.blocker_expansion and l0:
+            exp = expand_with_blockers(grid_arr, l0, s_t, goals, depth=self.config.blocker_depth,
+                                       max_size=cap)
+            if l0_group is None:
+                rec.blocker_expansion = exp
+            l1 = exp["group"]
+        else:
+            _, add = expansion_candidates(l0, s_t, goals) if l0 else ((), ())
+            l1 = tuple(sorted(set(l0) | set(add)))
         plans[LEVEL_L1] = check(LEVEL_L1, l1, previous=l0)
         return plans
 
@@ -350,10 +457,31 @@ class SelectivePlanner:
         grid_arr = np.array(grid, dtype=np.int64, copy=True)
         if rec.analysis_error is not None:
             rec.wfg = None
-        plans = self._level_plans(rec, s_t, gl, grid_arr)
-        rec.levels = [plans[lv] for lv in KNOWN_LEVELS]
-        ladder = tuple(lv for lv in self.config.ladder if plans[lv].viable)   # always ends in G
         budget = self.config.budget
+        prior_ms = 0.0                       # PRIORITY_PACKING attempts charged before the ladder
+        if self.config.group_policy == GROUP_PACKING and rec.wfg is not None:
+            out, prior_ms, n_packed = self._run_packing(rec, current_positions, goals, grid, s_t, gl, ids, grid_arr)
+            if out is not None:
+                return out
+            # nothing kept: the safe existing fallback = G only, with what is left of THIS
+            # request's budget (time and attempts); unknown latency -> no further call
+            plans = {lv: LevelPlan(lv, (), False, SKIP_NOT_IN_LADDER) for lv in (LEVEL_L0, LEVEL_L1)}
+            plans[LEVEL_GLOBAL] = LevelPlan(LEVEL_GLOBAL, ids, True)
+            rec.levels = [plans[lv] for lv in KNOWN_LEVELS]
+            left_ms = float(budget.total_time_ms) - prior_ms
+            left_att = budget.max_attempts - n_packed
+            if not math.isfinite(prior_ms) or left_ms <= 0 or left_att < 1:
+                rec.outcome = "SAFE_STOP:PACKING_BUDGET_EXHAUSTED"
+                rec.returned_status = "timeout"
+                lat = prior_ms / 1000.0 if math.isfinite(prior_ms) else None
+                return SelectiveReplanResult("timeout", None, lat, "SELECTIVE_SAFE_STOP:PACKING_BUDGET_EXHAUSTED")
+            budget = TriggerBudget(total_time_ms=left_ms, max_attempts=left_att,
+                                   level_timeout_ms=dict(budget.level_timeout_ms))
+            ladder = (LEVEL_GLOBAL,)
+        else:
+            plans = self._level_plans(rec, s_t, gl, grid_arr)
+            rec.levels = [plans[lv] for lv in KNOWN_LEVELS]
+            ladder = tuple(lv for lv in self.config.ladder if plans[lv].viable)   # always ends in G
         attempts: list[Attempt] = []
         results = []
         while True:
@@ -368,9 +496,9 @@ class SelectivePlanner:
                 results.append((res, extra))
                 continue
             latencies = [a.latency_ms for a in attempts]
-            total_sec = None if any(v is None for v in latencies) else sum(latencies) / 1000.0
+            total_sec = None if any(v is None for v in latencies) else (sum(latencies) + prior_ms) / 1000.0
             if step.action == ACTION_EXECUTE and (total_sec is None
-                                                  or total_sec * 1000.0 > float(budget.total_time_ms)):
+                                                  or total_sec * 1000.0 > float(self.config.budget.total_time_ms)):
                 # second guard: never execute a plan whose Trigger spent more than its budget
                 rec.outcome = "SAFE_STOP:TIME_BUDGET_OVERRUN"
                 rec.returned_status = "timeout"
@@ -401,6 +529,81 @@ class SelectivePlanner:
             rec.outcome = f"SAFE_STOP:{step.reason}"
             rec.returned_status = status
             return SelectiveReplanResult(status, None, total_sec, f"SELECTIVE_SAFE_STOP:{step.reason}")
+
+    def _run_packing(self, rec, current_positions, goals, grid, s_t, gl, ids, grid_arr):
+        """PRIORITY_PACKING: (result or None, charged ms, attempts used).
+
+        Groups in order: the Trigger component first (if any), then the rest by
+        priority. Each group is solved ALONE (outside held at S_t, unchanged
+        subset adapter) and kept only if the composition of all kept groups
+        still passes the all-agent check (compose_selective_plan: Path Guard goal
+        rule, map / vertex / edge over every agent). One attempt of the request's
+        max_attempts is reserved for the G fallback."""
+        budget = self.config.budget
+        ordered = self._ordered_groups(rec)
+        tc = trigger_component(ordered, rec.trigger_agents)
+        seq = ([tc] if tc else []) + [g for g in ordered if not (tc and set(g) <= set(tc))]
+        rec.group_choice = "PACKING" if seq else "NONE"
+        max_group_attempts = budget.max_attempts - 1
+        level_ms = float(budget.level_timeout_ms[LEVEL_L0])
+        used_ms, n, kept, tried = 0.0, 0, {}, set()
+        for g in seq:
+            entry = {"group": list(g)}
+            rec.packing.append(entry)
+            if n >= max_group_attempts:
+                entry["outcome"] = "SKIP:ATTEMPT_BUDGET"
+                continue
+            if set(g) & set(kept):
+                entry["outcome"] = "SKIP:OVERLAP_WITH_KEPT"
+                continue
+            lp = self._level_plans(rec, s_t, gl, grid_arr, l0_group=g)
+            plan = lp[LEVEL_L0] if lp[LEVEL_L0].viable else lp[LEVEL_L1] if lp[LEVEL_L1].viable else None
+            if plan is None:
+                entry["outcome"] = f"SKIP:{lp[LEVEL_L0].skip_reason}|{lp[LEVEL_L1].skip_reason}"
+                continue
+            if set(plan.group) & set(kept):
+                entry["outcome"] = "SKIP:OVERLAP_WITH_KEPT"
+                continue
+            remaining = float(budget.total_time_ms) - used_ms
+            if remaining <= 0:
+                entry["outcome"] = "SKIP:TIME_BUDGET"
+                break
+            res, att, _ = self._call_level(rec, plan, current_positions, goals, grid, s_t, gl, ids,
+                                           min(level_ms, remaining))
+            rec.attempts.append(att)
+            n += 1
+            tried |= set(plan.group)
+            used_ms += att.latency_ms if att.latency_ms is not None else math.inf
+            entry.update(level=plan.level, solved_group=list(plan.group), status=att.status,
+                         latency_ms=att.latency_ms)
+            if att.status == "success" and att.full_check_ok:
+                trial = dict(kept)
+                trial.update({a: res.paths[a] for a in plan.group})
+                comp = compose_selective_plan(trial, s_t, gl, ids, grid)
+                if comp.ok:
+                    kept = trial
+                    entry["outcome"] = "KEPT"
+                else:
+                    entry["outcome"] = f"REJECTED_COMPOSE:{comp.reason}"
+            else:
+                entry["outcome"] = f"FAILED:{att.status}:{att.full_check_reason}"
+            if not math.isfinite(used_ms):
+                break
+        self._note_choice(rec, tried)
+        if kept and math.isfinite(used_ms) and used_ms <= float(budget.total_time_ms):
+            comp = compose_selective_plan(kept, s_t, gl, ids, grid)
+            if comp.ok:
+                rec.outcome = "EXECUTE:L0_PACKED"
+                rec.executed_group = comp.group
+                rec.outside_held = comp.outside
+                rec.goal_status = dict(comp.goal_status)
+                rec.levels = [LevelPlan(LEVEL_L0, comp.group, True), LevelPlan(LEVEL_L1, (), False, SKIP_NOT_IN_LADDER),
+                              LevelPlan(LEVEL_GLOBAL, ids, True)]
+                self._pending = ("SELECTIVE", comp.group, comp.full_paths)
+                rec.returned_status = "success"
+                return (SelectiveReplanResult("success", comp.full_paths, used_ms / 1000.0, None, LEVEL_L0,
+                                              comp.group), used_ms, n)
+        return None, used_ms, n
 
     def _call_level(self, rec, plan, current_positions, goals, grid, s_t, gl, ids, timeout_ms):
         planner = self.global_planner if plan.level == LEVEL_GLOBAL else self.subset_planner

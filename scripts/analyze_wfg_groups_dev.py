@@ -34,6 +34,7 @@ import numpy as np
 
 from scripts.run_il import load_scenario
 from src.hybrid.selective_planner import SelectivePlanner, SelectiveCallRecord
+from src.hybrid.selective_safety import l0_union_group
 from src.hybrid.wfg import build_wfg
 
 LADDER = ("L0", "L1", "G")
@@ -159,7 +160,9 @@ def analyse_trigger(grid, goals, cur, want, ct, s_t):
     scc = [c for c in sccs(agents, directed) if len(c) >= 2]
     rec = SelectiveCallRecord(call_index=0, mode="OPT_IN")
     rec.wfg = wfg
-    stand_in = SimpleNamespace(config=SimpleNamespace(ladder=LADDER))
+    stand_in = SimpleNamespace(   # the v0 UNION rule, exactly as the logged runs used it
+        config=SimpleNamespace(ladder=LADDER, max_group_size=None, blocker_expansion=False, group_policy="UNION"),
+        _select_l0=lambda r: l0_union_group(r.wfg.groups))
     plans = SelectivePlanner._level_plans(stand_in, rec, s_t, goals, np.array(grid, dtype=np.int64, copy=True))
     movers = [a for a in agents if want[a] != cur[a]]
     in_edges = sorted({a for e in wfg.edges for a in (e.src, e.dst)})

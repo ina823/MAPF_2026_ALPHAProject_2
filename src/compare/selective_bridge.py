@@ -106,6 +106,7 @@ def run_selective_compare_episode(
     rearm_overrides=None,
     recall_guard=None,
     defer_cooldown=False,
+    group_options=None,
 ):
     """Common Runner entry point: build the DEV budget and run Selective Hybrid.
 
@@ -137,6 +138,7 @@ def run_selective_compare_episode(
         rearm_overrides=rearm_overrides,
         recall_guard=recall_guard,
         defer_cooldown=defer_cooldown,
+        group_options=group_options,
     )
 
 
@@ -147,8 +149,13 @@ def build_selective_dev_components(
     monitor,
     budget,
     reserve_ms,
+    group_options=None,
 ):
-    """Build the existing Selective components for a DEV comparison."""
+    """Build the existing Selective components for a DEV comparison.
+
+    ``group_options`` (DEV opt-in, default None = v0 UNION rule): keyword fields of
+    SelectiveConfig -- group_policy / max_group_size / blocker_expansion / blocker_depth.
+    """
 
     work_dir = Path(work_dir)
 
@@ -170,6 +177,7 @@ def build_selective_dev_components(
         ladder=LADDER,
         budget=budget,
         acknowledge_unverified_outside_policy=True,
+        **dict(group_options or {}),
     )
 
     planner = SelectivePlanner(
@@ -200,6 +208,7 @@ def run_selective_dev_episode(
     rearm_overrides=None,
     recall_guard=None,
     defer_cooldown=False,
+    group_options=None,
 ):
     """Run Selective Hybrid on a preloaded scenario (DEV only)."""
 
@@ -234,6 +243,7 @@ def run_selective_dev_episode(
         monitor=monitor,
         budget=budget,
         reserve_ms=reserve_ms,
+        group_options=group_options,
     )
 
     source = None
