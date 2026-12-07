@@ -154,6 +154,10 @@ class SubsetCbsPlanner:
         self.overhead_reserve_ms = float(overhead_reserve_ms)
         self.work_root = Path(work_root).resolve()
         self.calls: List[Dict[str, Any]] = []
+        # DEV-only, off by default. Reuse only earlier FULLY VERIFIED success
+        # for EXACTLY identical group, goals, outside, and map.
+        self.reuse_success_cache = os.environ.get("CBS_REUSE_SUCCESS") == "1"
+        self._verified_success_cache: dict[tuple, dict] = {}
 
     # ------------------------------------------------------------------------
     def __call__(self, current_positions, goals, grid, *, outside, timeout_ms) -> CBSRuntimeResult:
@@ -185,6 +189,24 @@ class SubsetCbsPlanner:
             return finish("input_error", None, f"{BLOCKED}:{exc}")
         start, goal, out, base, planning, solver_sec = prep
         rec.update(group=tuple(sorted(start)), outside=tuple(sorted(out)), solver_timeout_sec=solver_sec)
+        rec["cache_enabled"] = self.reuse_success_cache
+        rec["cache_hit"] = False
+        # Never cache errors/timeouts. Hash the complete validated planning input;
+        # in particular an outside robot moving makes this a NEW request.
+        cache_key = None
+        if self.reuse_success_cache:
+            cache_key = (tuple(sorted(start.items())), tuple(sorted(goal.items())),
+                         tuple(sorted(out.items())), tuple(base.shape), base.tobytes())
+            cached = self._verified_success_cache.get(cache_key)
+            if cached is not None:
+                why, checked = self._check_success(cached, start, goal, out, base, planning)
+                if not why:
+                    rec["cache_hit"] = True
+                    if (perf_counter() - t0) * 1000.0 > float(timeout_ms):
+                        return finish("timeout", None, "CACHE_VALIDATION_EXCEEDED_BUDGET")
+                    return finish("success", checked, None)
+                # Fail closed: invalidate any malformed/stale cached result.
+                del self._verified_success_cache[cache_key]
 
         work_dir = self.work_root / f"{self.call_dir_prefix}{rec['call_index']:02d}"
         try:
@@ -215,6 +237,8 @@ class SubsetCbsPlanner:
             why, paths = f"CHECK_EXCEPTION:{type(exc).__name__}", None
         if why:
             return finish("invalid_path", None, f"{REJECTED}:{why}", inner)
+        if cache_key is not None:
+            self._verified_success_cache[cache_key] = {a: list(p) for a, p in paths.items()}
         return finish("success", paths, None, inner)
 
     # ------------------------------------------------------------------------
