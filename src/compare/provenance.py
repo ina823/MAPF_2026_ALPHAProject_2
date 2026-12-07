@@ -349,7 +349,7 @@ def selective_solver_input_states(rec, kind) -> List[Dict[str, Any]]:
             "start_state_sha256": (_canon_sha({str(a): list(p) for a, p in sorted(rec.trajectory[t].items())})
                                    if t is not None else None),
             "solver_called": att.get("called"),
-            "solver_input_path": str(expected.relative_to(run_dir)),
+            "solver_input_path": expected.relative_to(run_dir).as_posix(),
             "solver_input_sha256": att.get("solver_input_sha256"),
             "solver_input_status": att.get("solver_input_status"),
             "solver_input_file_sha256": (hashlib.sha256(expected.read_bytes()).hexdigest()
@@ -395,7 +395,7 @@ def selective_solver_input_states(rec, kind) -> List[Dict[str, Any]]:
     for path in sorted(root.glob(f"*/*/{Path(*SOLVER_INPUT_PARTS).as_posix()}")) if root.is_dir() else []:
         if path.resolve() not in claimed:
             out.append({"run_id": rec.run_id, "method": rec.method, "call_index": None,
-                        "attempt_index": None, "solver_input_path": str(path.relative_to(run_dir)),
+                        "attempt_index": None, "solver_input_path": path.relative_to(run_dir).as_posix(),
                         "solver_input_file_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
                         "solver_input_check": "UNCLAIMED_FILE",
                         "solver_input_reason": "no Selective attempt owns this solver input"})

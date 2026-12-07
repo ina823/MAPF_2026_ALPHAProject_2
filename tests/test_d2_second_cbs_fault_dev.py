@@ -1,3 +1,4 @@
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -10,7 +11,11 @@ from src.hybrid import subset_cbs_adapter as adapter
 class TestD2SecondCbsFailure(unittest.TestCase):
 
     def test_second_subset_timeout(self):
-        solver = Path.home() / "mapf_work/cbs_solver_atb033/centralized/cbs"
+        # same solver resolution as the other real-solver tests (env var, else the sibling clone)
+        solver = Path(os.environ.get(
+            "ALPHA2_CBS_SOLVER_ROOT",
+            Path(__file__).resolve().parents[2]
+            / "MAPF_ALPHA2_CBS_CHECK/third_party/multi_agent_path_planning/centralized/cbs"))
         self.assertTrue((solver / "cbs.py").is_file())
 
         original = adapter.run_cbs_runtime
