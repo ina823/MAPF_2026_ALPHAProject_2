@@ -163,6 +163,15 @@ class SelectiveConfig:
     max_group_size: Optional[int] = None      # a larger group is SKIPPED, never cut
     blocker_expansion: bool = False           # L1 = verified goal/path blockers (iterative)
     blocker_depth: int = 2
+    # adaptive packing (DEV opt-in, selective_groups-v1). None / defaults = v0 packing exactly.
+    #   pack_max_groups      groups solved per request (v0: budget.max_attempts - 1); one
+    #                        attempt is still reserved for the G fallback, time budgets unchanged
+    #   pack_order           PRIORITY (v0) | SMALL_FIRST (smaller groups first, then priority)
+    #   episode_attempt_cap  total solver attempts of the episode (all levels); when reached no
+    #                        further solver call is made and the request SAFE_STOPs
+    pack_max_groups: Optional[int] = None
+    pack_order: str = "PRIORITY"
+    episode_attempt_cap: Optional[int] = None
 
     @property
     def opt_in(self) -> bool:
@@ -179,6 +188,16 @@ class SelectiveConfig:
             raise ValueError("blocker_expansion must be a bool")
         if isinstance(self.blocker_depth, bool) or not isinstance(self.blocker_depth, int) or self.blocker_depth < 1:
             raise ValueError("blocker_depth must be an int >= 1")
+        for name in ("pack_max_groups", "episode_attempt_cap"):
+            v = getattr(self, name)
+            if v is not None and (isinstance(v, bool) or not isinstance(v, int) or v < 1):
+                raise ValueError(f"{name} must be None or an int >= 1")
+        if self.pack_order not in ("PRIORITY", "SMALL_FIRST"):
+            raise ValueError("pack_order must be PRIORITY or SMALL_FIRST")
+        if (self.pack_max_groups is not None or self.pack_order != "PRIORITY") and self.group_policy != GROUP_PACKING:
+            raise ValueError("pack_max_groups / pack_order need group_policy=PRIORITY_PACKING")
+        if self.episode_attempt_cap is not None and LEVEL_L0 not in tuple(self.ladder):
+            raise ValueError("episode_attempt_cap needs an L0 ladder")
         if (self.group_policy != GROUP_UNION or self.max_group_size is not None or self.blocker_expansion) \
                 and LEVEL_L0 not in tuple(self.ladder):
             raise ValueError("group_policy / max_group_size / blocker_expansion need an L0 ladder")
@@ -374,6 +393,13 @@ class SelectivePlanner:
         rec.group_candidates = [(list(g), info) for g, info in order]
         return [g for g, _ in order]
 
+    def _attempts_left(self) -> float:
+        """Solver attempts left under config.episode_attempt_cap (inf when not set)."""
+        cap = self.config.episode_attempt_cap
+        if cap is None:
+            return math.inf
+        return cap - sum(len(r.attempts) for r in self.records)
+
     def _note_choice(self, rec, chosen: set):
         for g, _ in rec.group_candidates:
             key = tuple(g)
@@ -469,12 +495,14 @@ class SelectivePlanner:
             plans[LEVEL_GLOBAL] = LevelPlan(LEVEL_GLOBAL, ids, True)
             rec.levels = [plans[lv] for lv in KNOWN_LEVELS]
             left_ms = float(budget.total_time_ms) - prior_ms
-            left_att = budget.max_attempts - n_packed
+            left_att = (budget.max_attempts - n_packed if self.config.pack_max_groups is None else 1)
+            left_att = min(left_att, self._attempts_left())
             if not math.isfinite(prior_ms) or left_ms <= 0 or left_att < 1:
-                rec.outcome = "SAFE_STOP:PACKING_BUDGET_EXHAUSTED"
+                why = "EPISODE_ATTEMPT_CAP" if self._attempts_left() < 1 else "PACKING_BUDGET_EXHAUSTED"
+                rec.outcome = f"SAFE_STOP:{why}"
                 rec.returned_status = "timeout"
                 lat = prior_ms / 1000.0 if math.isfinite(prior_ms) else None
-                return SelectiveReplanResult("timeout", None, lat, "SELECTIVE_SAFE_STOP:PACKING_BUDGET_EXHAUSTED")
+                return SelectiveReplanResult("timeout", None, lat, f"SELECTIVE_SAFE_STOP:{why}")
             budget = TriggerBudget(total_time_ms=left_ms, max_attempts=left_att,
                                    level_timeout_ms=dict(budget.level_timeout_ms))
             ladder = (LEVEL_GLOBAL,)
@@ -486,6 +514,14 @@ class SelectivePlanner:
         results = []
         while True:
             step = next_ladder_step(ladder, attempts, budget)
+            if step.action == ACTION_CALL and self._attempts_left() < 1:
+                # episode solver-attempt cap (opt-in): no further solver call, SAFE_STOP
+                latencies = [a.latency_ms for a in attempts]
+                tot = None if any(v is None for v in latencies) else (sum(latencies) + prior_ms) / 1000.0
+                rec.outcome = "SAFE_STOP:EPISODE_ATTEMPT_CAP"
+                rec.returned_status = "timeout"
+                return SelectiveReplanResult("timeout", None, tot if math.isfinite(prior_ms) else None,
+                                             "SELECTIVE_SAFE_STOP:EPISODE_ATTEMPT_CAP")
             if step.action == ACTION_CALL:
                 plan = plans[step.level]
                 res, att, extra = self._call_level(rec, plan, current_positions, goals, grid, s_t, gl, ids,
@@ -542,15 +578,20 @@ class SelectivePlanner:
         budget = self.config.budget
         ordered = self._ordered_groups(rec)
         tc = trigger_component(ordered, rec.trigger_agents)
-        seq = ([tc] if tc else []) + [g for g in ordered if not (tc and set(g) <= set(tc))]
+        rest = [g for g in ordered if not (tc and set(g) <= set(tc))]
+        if self.config.pack_order == "SMALL_FIRST":
+            rank = {g: i for i, g in enumerate(rest)}          # priority order breaks size ties
+            rest.sort(key=lambda g: (len(g), rank[g]))
+        seq = ([tc] if tc else []) + rest
         rec.group_choice = "PACKING" if seq else "NONE"
-        max_group_attempts = budget.max_attempts - 1
+        max_group_attempts = (budget.max_attempts - 1 if self.config.pack_max_groups is None
+                              else self.config.pack_max_groups)
         level_ms = float(budget.level_timeout_ms[LEVEL_L0])
         used_ms, n, kept, tried = 0.0, 0, {}, set()
         for g in seq:
             entry = {"group": list(g)}
             rec.packing.append(entry)
-            if n >= max_group_attempts:
+            if n >= max_group_attempts or self._attempts_left() < 2:   # keep 1 for the G fallback
                 entry["outcome"] = "SKIP:ATTEMPT_BUDGET"
                 continue
             if set(g) & set(kept):

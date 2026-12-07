@@ -65,10 +65,17 @@ def _pos_int(name, v):
 class ProgressRecallConfig:
     max_no_progress_calls: int
     max_calls_per_event: int
+    # v1 opt-in: a recall WITH verified progress (potential strictly below the
+    # best so far) clears the per-event counts, so a pair that keeps deadlocking
+    # while the fleet still progresses is not cut off. The absolute cap, the
+    # no-progress streak, time budget and same-state check are unchanged.
+    event_reset_on_progress: bool = False
 
     def __post_init__(self):
         _pos_int("max_no_progress_calls", self.max_no_progress_calls)
         _pos_int("max_calls_per_event", self.max_calls_per_event)
+        if not isinstance(self.event_reset_on_progress, bool):
+            raise ValueError("event_reset_on_progress must be a bool")
 
 
 class ProgressAwareRecallGuard:
@@ -121,7 +128,8 @@ class ProgressAwareRecallGuard:
         progress = (not first) and pot < self.best_potential
         streak_after = 0 if progress else self.no_progress_streak + 1
         key = self.event_key(record, sorted(a for a in pos if a not in at_goal))
-        event_calls_before = self.event_counts.get(key, 0)
+        reset = bool(progress and self.config.event_reset_on_progress)
+        event_calls_before = 0 if reset else self.event_counts.get(key, 0)
         refusal = None
         if streak_after > self.config.max_no_progress_calls:
             refusal = RECALL_NO_PROGRESS_LIMIT
@@ -142,6 +150,7 @@ class ProgressAwareRecallGuard:
             "lost_goal": [] if self.last_at_goal is None else sorted(self.last_at_goal - at_goal),
             "event_key": [key[0], list(key[1])],
             "event_calls_before": event_calls_before,
+            "event_counts_reset": reset,
             "refusal": refusal,
         }
         self.evaluations.append(ev)
@@ -156,6 +165,8 @@ class ProgressAwareRecallGuard:
         self.no_progress_streak = ev["no_progress_streak_after"]
         self.last_at_goal = frozenset(ev["at_goal"])
         key = (ev["event_key"][0], tuple(ev["event_key"][1]))
+        if ev.get("event_counts_reset"):
+            self.event_counts = {}
         self.event_counts[key] = self.event_counts.get(key, 0) + 1
         self.committed.append(dict(ev))
 

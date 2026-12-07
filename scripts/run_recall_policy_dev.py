@@ -91,6 +91,36 @@ for n in (6, 12):
         DEFER[name] = True
         GROUPS[name] = opts
 
+# -- adaptive round (selective_groups-v1 / progress-recall-v1); every variant keeps the
+#    same time budgets, cooldown 2 + deferral, progress guard (2 no-progress, 2 per event)
+PA_ER = dict(PA, event_reset_on_progress=True)
+for n in (6, 12, 24, 48):
+    if f"GLOBAL_PA{n}_DEFER" not in VARIANTS:
+        VARIANTS[f"GLOBAL_PA{n}_DEFER"] = (GLOBAL_HYBRID_DEV_H3_REARM, {"max_cbs_calls": n}, dict(PA),
+                                           f"Global progress-aware: abs cap {n} + cooldown deferral")
+        DEFER[f"GLOBAL_PA{n}_DEFER"] = True
+    VARIANTS[f"GLOBAL_PA{n}_DEFER_ER"] = (GLOBAL_HYBRID_DEV_H3_REARM, {"max_cbs_calls": n}, dict(PA_ER),
+                                          f"Global cap {n}, event reset on progress")
+    DEFER[f"GLOBAL_PA{n}_DEFER_ER"] = True
+    for g in (2, 4, 8):
+        for sf in (False, True):
+            for er in (False, True):
+                name = f"SEL_PACK_N{n}_G{g}" + ("_SF" if sf else "") + ("_ER" if er else "")
+                VARIANTS[name] = (SELECTIVE_HYBRID_DEV, {"max_cbs_calls": n}, dict(PA_ER if er else PA),
+                                  f"packing: request cap {n}, {g} groups/request"
+                                  + (", small-first" if sf else "") + (", event reset on progress" if er else ""))
+                DEFER[name] = True
+                GROUPS[name] = {"group_policy": "PRIORITY_PACKING", "pack_max_groups": g,
+                                **({"pack_order": "SMALL_FIRST"} if sf else {})}
+for a_cap in (12, 24, 48):
+    for g in (4, 8):
+        name = f"SEL_PACK_N48_G{g}_A{a_cap}"
+        VARIANTS[name] = (SELECTIVE_HYBRID_DEV, {"max_cbs_calls": 48}, dict(PA),
+                          f"packing {g} groups/request, request cap 48, EPISODE solver-attempt cap {a_cap} "
+                          f"(matched to GLOBAL_PA{a_cap}_DEFER: one attempt per call)")
+        DEFER[name] = True
+        GROUPS[name] = {"group_policy": "PRIORITY_PACKING", "pack_max_groups": g, "episode_attempt_cap": a_cap}
+
 CSV_FIELDS = [
     "scenario", "num_agents", "variant", "method", "repeat", "run_id",
     "termination", "stop_reason", "success", "agents_at_goal", "goal_ratio",

@@ -339,7 +339,8 @@ def _check_spec(spec):
     if spec.selective_groups is not None and spec.method != SELECTIVE_HYBRID_DEV:
         raise ValueError("selective_groups applies only to SELECTIVE_HYBRID_DEV")
     if spec.selective_groups is not None:
-        unknown = set(spec.selective_groups) - {"group_policy", "max_group_size", "blocker_expansion", "blocker_depth"}
+        unknown = set(spec.selective_groups) - {"group_policy", "max_group_size", "blocker_expansion", "blocker_depth",
+                                                "pack_max_groups", "pack_order", "episode_attempt_cap"}
         if unknown:
             raise ValueError(f"unknown selective_groups keys: {sorted(unknown)}")
     if (spec.rearm_overrides is not None or spec.progress_recall is not None or spec.defer_cooldown
