@@ -1,0 +1,42 @@
+{
+  "prereg_schema": 1,
+  "title": "Warehouse generator v3 DEV multi-instance set v1 (8 / 16 / 32 agents x aisle width 1 / 2, 3 layouts each): pre-registration, written before any candidate was generated or run",
+  "recorded_at": "2026-12-07",
+  "recorded_by": "Claude Code session, requested by ina823",
+  "base_commit": "0c17feb",
+  "generator": "src/data/generator_v3.py warehouse_aisles (unchanged)",
+  "split_intent": "DEV only (development-side multi-instance check of Selective group policies). Not registered in registry/instances_v1.jsonl; no Validation / held-out Test instance is created or used.",
+  "independence": "Every instance has its own layout (n_racks / rack_len / rack_w differ), so no two instances in this set, and none with WH8-A / WH16-A/B / WH32-A/B / WH64-A, share a normalized map (SAME_MAP would make them one family). Instances are still one generator family type (warehouse_aisles) -- structural similarity is recorded, not hidden.",
+  "selection_rule": {
+    "no_replacement": "No instance is replaced, dropped or re-seeded because of any result, including every method failing.",
+    "failures_are_kept": "Every run (TIMEOUT / SAFE_STOP / solver timeout / runner error) is kept.",
+    "evaluation_list": "All 18 instances below are evaluated with the same method list; the list is fixed in planned_runs before any run."
+  },
+  "candidates": [
+    {"candidate_id": "D8W2-1", "slug": "d8w2_1", "seed": 41, "params": {"n_racks": 2, "rack_len": 4, "rack_w": 1, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 4, "n_up": 4}},
+    {"candidate_id": "D8W2-2", "slug": "d8w2_2", "seed": 42, "params": {"n_racks": 1, "rack_len": 3, "rack_w": 2, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 4, "n_up": 4}},
+    {"candidate_id": "D8W2-3", "slug": "d8w2_3", "seed": 43, "params": {"n_racks": 2, "rack_len": 2, "rack_w": 2, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 4, "n_up": 4}},
+    {"candidate_id": "D8W1-1", "slug": "d8w1_1", "seed": 44, "params": {"n_racks": 3, "rack_len": 3, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 4, "n_up": 4}},
+    {"candidate_id": "D8W1-2", "slug": "d8w1_2", "seed": 45, "params": {"n_racks": 3, "rack_len": 4, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 4, "n_up": 4}},
+    {"candidate_id": "D8W1-3", "slug": "d8w1_3", "seed": 46, "params": {"n_racks": 4, "rack_len": 3, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 4, "n_up": 4}},
+    {"candidate_id": "D16W2-1", "slug": "d16w2_1", "seed": 47, "params": {"n_racks": 3, "rack_len": 4, "rack_w": 1, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 8, "n_up": 8}},
+    {"candidate_id": "D16W2-2", "slug": "d16w2_2", "seed": 48, "params": {"n_racks": 3, "rack_len": 3, "rack_w": 2, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 8, "n_up": 8}},
+    {"candidate_id": "D16W2-3", "slug": "d16w2_3", "seed": 49, "params": {"n_racks": 4, "rack_len": 3, "rack_w": 1, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 8, "n_up": 8}},
+    {"candidate_id": "D16W1-1", "slug": "d16w1_1", "seed": 50, "params": {"n_racks": 4, "rack_len": 4, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 8, "n_up": 8}},
+    {"candidate_id": "D16W1-2", "slug": "d16w1_2", "seed": 51, "params": {"n_racks": 5, "rack_len": 4, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 8, "n_up": 8}},
+    {"candidate_id": "D16W1-3", "slug": "d16w1_3", "seed": 52, "params": {"n_racks": 4, "rack_len": 6, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 8, "n_up": 8}},
+    {"candidate_id": "D32W2-1", "slug": "d32w2_1", "seed": 53, "params": {"n_racks": 5, "rack_len": 3, "rack_w": 1, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 16, "n_up": 16}},
+    {"candidate_id": "D32W2-2", "slug": "d32w2_2", "seed": 54, "params": {"n_racks": 5, "rack_len": 5, "rack_w": 1, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 16, "n_up": 16}},
+    {"candidate_id": "D32W2-3", "slug": "d32w2_3", "seed": 55, "params": {"n_racks": 6, "rack_len": 4, "rack_w": 1, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 16, "n_up": 16}},
+    {"candidate_id": "D32W1-1", "slug": "d32w1_1", "seed": 56, "params": {"n_racks": 8, "rack_len": 4, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 16, "n_up": 16}},
+    {"candidate_id": "D32W1-2", "slug": "d32w1_2", "seed": 57, "params": {"n_racks": 9, "rack_len": 5, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 16, "n_up": 16}},
+    {"candidate_id": "D32W1-3", "slug": "d32w1_3", "seed": 58, "params": {"n_racks": 8, "rack_len": 6, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 16, "n_up": 16}}
+  ],
+  "planned_runs": {
+    "methods": ["IL_ONLY", "SAFETY_ONLY", "PURE_CBS", "GLOBAL_N2", "GLOBAL_PA6_DEFER", "SEL_N2", "SEL_PA6_DEFER", "SEL_COMP_PA6_DEFER", "SEL_PACK_PA6_DEFER", "SEL_PACKB_PA6_DEFER", "GLOBAL_PA12_DEFER", "SEL_PA12_DEFER", "SEL_COMP_PA12_DEFER", "SEL_PACK_PA12_DEFER", "SEL_PACKB_PA12_DEFER"],
+    "common_conditions": "max_steps 160, h_exec 3, cooldown 2, cumulative CBS budget 60 s, Pure/Global 30 s per call, Selective 30 s per request (L0/L1 10 s, G 20 s, 3 attempts), PYTHONHASHSEED 0, clean tree, output outside the repository",
+    "fairness": "each Selective variant has a Global counterpart with the same recall budget (cap 6 or 12, progress-aware guard, cooldown deferral, h_exec, time budgets); the shared cap-2 baselines are kept",
+    "repeats": 1,
+    "reporting": "per-instance outcomes; success counted per instance (no repeat is a sample); failures kept"
+  }
+}

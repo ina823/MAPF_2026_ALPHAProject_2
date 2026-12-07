@@ -1,0 +1,133 @@
+{
+  "agents": [
+    {
+      "agent_id": 0,
+      "goal": [
+        2,
+        9
+      ],
+      "start": [
+        3,
+        1
+      ]
+    },
+    {
+      "agent_id": 1,
+      "goal": [
+        4,
+        9
+      ],
+      "start": [
+        5,
+        1
+      ]
+    },
+    {
+      "agent_id": 2,
+      "goal": [
+        1,
+        9
+      ],
+      "start": [
+        6,
+        1
+      ]
+    },
+    {
+      "agent_id": 3,
+      "goal": [
+        5,
+        9
+      ],
+      "start": [
+        7,
+        1
+      ]
+    },
+    {
+      "agent_id": 4,
+      "goal": [
+        6,
+        0
+      ],
+      "start": [
+        0,
+        8
+      ]
+    },
+    {
+      "agent_id": 5,
+      "goal": [
+        2,
+        0
+      ],
+      "start": [
+        2,
+        8
+      ]
+    },
+    {
+      "agent_id": 6,
+      "goal": [
+        7,
+        0
+      ],
+      "start": [
+        3,
+        8
+      ]
+    },
+    {
+      "agent_id": 7,
+      "goal": [
+        3,
+        0
+      ],
+      "start": [
+        4,
+        8
+      ]
+    }
+  ],
+  "generator": {
+    "base_generator_sha256": "a2e103190800d0d84d5e479ee998bbc98d2ac5cce2b7803ce54bd0a408f5837d",
+    "candidate_id": "D8W2-1",
+    "code_sha256": "b303dced97e3d78203440bddad408234d0f34e55b3000009ee1419874408924a",
+    "descriptor": {
+      "agent_order": [
+        "top->station",
+        "top->station",
+        "top->station",
+        "top->station",
+        "station->top",
+        "station->top",
+        "station->top",
+        "station->top"
+      ],
+      "aisle_w": 2,
+      "cross_w": 2,
+      "generator": "alpha2_warehouse",
+      "generator_version": 3,
+      "n_down": 4,
+      "n_racks": 2,
+      "n_up": 4,
+      "rack_len": 4,
+      "rack_w": 1,
+      "station_rows": 2,
+      "structure": "warehouse_aisles",
+      "zone_rows": {
+        "station_goal": 9,
+        "station_start": 8,
+        "top_goal": 0,
+        "top_start": 1
+      }
+    },
+    "name": "alpha2_warehouse",
+    "prereg_sha256": "da9ef5b1e00a1fc26e1f7b9622b061a88fa5939e93d0011f1ee2ce2b75bf3088",
+    "seed": 41,
+    "version": 3
+  },
+  "map_file": "map_d8w2_1.npy",
+  "map_id": "d8w2_1",
+  "scenario_id": "scen_d8w2_1"
+}

@@ -39,7 +39,17 @@ PREREG_SHA256 = "5da9cbc8400d6acd5fb2c808c8a6d377dabd182872c5e0e27425a21fc48870a
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", required=True)
+    ap.add_argument("--prereg", default=None, help="another pre-registration file (its sha256 must be pinned)")
+    ap.add_argument("--prereg-sha256", default=None)
     a = ap.parse_args(argv)
+    global PREREG, PREREG_SHA256, DEV_DIR
+    if a.prereg is not None:
+        if not a.prereg_sha256:
+            print("REFUSED: --prereg needs --prereg-sha256 (pinned before generation)", file=sys.stderr)
+            return 2
+        PREREG = (PROJECT_ROOT / a.prereg).resolve()
+        PREREG_SHA256 = a.prereg_sha256
+        DEV_DIR = PREREG.parent
     raw = PREREG.read_bytes()
     if hashlib.sha256(raw).hexdigest() != PREREG_SHA256:
         print("REFUSED: pre-registration changed after pinning", file=sys.stderr)
@@ -51,7 +61,7 @@ def main(argv=None):
     report = {"prereg": str(PREREG.relative_to(PROJECT_ROOT)), "prereg_sha256": PREREG_SHA256,
               "generator_v3_sha256": code_sha, "candidates": []}
     for c in prereg["candidates"]:
-        rec = {"candidate_id": c["candidate_id"], "slug": c["slug"], "seed": c["seed"], "tier": c["tier"],
+        rec = {"candidate_id": c["candidate_id"], "slug": c["slug"], "seed": c["seed"], "tier": c.get("tier", "DEV"),
                "params": c["params"], "error": None}
         report["candidates"].append(rec)
         try:

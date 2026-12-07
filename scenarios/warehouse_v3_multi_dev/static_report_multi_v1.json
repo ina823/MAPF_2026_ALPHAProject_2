@@ -1,0 +1,9854 @@
+{
+ "prereg": "scenarios\\warehouse_v3_multi_dev\\prereg_multi_v1.json",
+ "prereg_sha256": "da9ef5b1e00a1fc26e1f7b9622b061a88fa5939e93d0011f1ee2ce2b75bf3088",
+ "generator_v3_sha256": "b303dced97e3d78203440bddad408234d0f34e55b3000009ee1419874408924a",
+ "candidates": [
+  {
+   "candidate_id": "D8W2-1",
+   "slug": "d8w2_1",
+   "seed": 41,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 2,
+    "rack_len": 4,
+    "rack_w": 1,
+    "aisle_w": 2,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 4,
+    "n_up": 4
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d8w2_1.json",
+   "scenario_sha256": "d2a942466329ce9eacd3a37ef8bbd5d558d84659f66ccb7af2e770bc2903485c",
+   "map_sha256": "0fd0636e56b6e2ece3b9cd2cabd96c4b7310374e494811877403a2a02a240479",
+   "grid_shape": [
+    10,
+    8
+   ],
+   "grid_rows": [
+    "00000000",
+    "00000000",
+    "00100100",
+    "00100100",
+    "00100100",
+    "00100100",
+    "00000000",
+    "00000000",
+    "00000000",
+    "00000000"
+   ],
+   "free_cells": 72,
+   "wall_cells": 8,
+   "obstacle_ratio": 0.1,
+   "num_agents": 8,
+   "density": 0.1111,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 8,
+    "station_goal": 9
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     9,
+     9,
+     13,
+     10,
+     14,
+     10,
+     12,
+     9
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 86,
+    "makespan_lower_bound": 14,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 0,
+   "il_warnings": 0,
+   "il_warning_features": [],
+   "ood": {
+    "ood_class": "IN_RANGE",
+    "causes": [],
+    "items": [],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D8W2-2",
+   "slug": "d8w2_2",
+   "seed": 42,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 1,
+    "rack_len": 3,
+    "rack_w": 2,
+    "aisle_w": 2,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 4,
+    "n_up": 4
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d8w2_2.json",
+   "scenario_sha256": "aeb0839f1ead42eca798dadd9ce55c032f92b7ab786ac766f2d82c251eaf737f",
+   "map_sha256": "8feecb960b443f13ad0dc94c754cd2360e7b7ca19a2a020fc9079adce254f314",
+   "grid_shape": [
+    9,
+    6
+   ],
+   "grid_rows": [
+    "000000",
+    "000000",
+    "001100",
+    "001100",
+    "001100",
+    "000000",
+    "000000",
+    "000000",
+    "000000"
+   ],
+   "free_cells": 48,
+   "wall_cells": 6,
+   "obstacle_ratio": 0.1111,
+   "num_agents": 8,
+   "density": 0.1667,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 7,
+    "station_goal": 8
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     9,
+     9,
+     9,
+     7,
+     7,
+     8,
+     9,
+     7
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 65,
+    "makespan_lower_bound": 9,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 0,
+   "il_warnings": 0,
+   "il_warning_features": [],
+   "ood": {
+    "ood_class": "IN_RANGE",
+    "causes": [],
+    "items": [],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D8W2-3",
+   "slug": "d8w2_3",
+   "seed": 43,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 2,
+    "rack_len": 2,
+    "rack_w": 2,
+    "aisle_w": 2,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 4,
+    "n_up": 4
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d8w2_3.json",
+   "scenario_sha256": "72562af6a36b58cabae875a51d67960e1b88cbc3fbab8ab4432c27d87f7937ab",
+   "map_sha256": "99e05732dd2ec99a636c8250a477461cbb15e7294b8343f51c155c0fbba3daa3",
+   "grid_shape": [
+    8,
+    10
+   ],
+   "grid_rows": [
+    "0000000000",
+    "0000000000",
+    "0011001100",
+    "0011001100",
+    "0000000000",
+    "0000000000",
+    "0000000000",
+    "0000000000"
+   ],
+   "free_cells": 72,
+   "wall_cells": 8,
+   "obstacle_ratio": 0.1,
+   "num_agents": 8,
+   "density": 0.1111,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 6,
+    "station_goal": 7
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     15,
+     8,
+     8,
+     6,
+     7,
+     7,
+     9,
+     6
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 66,
+    "makespan_lower_bound": 15,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 0,
+   "il_warnings": 0,
+   "il_warning_features": [],
+   "ood": {
+    "ood_class": "IN_RANGE",
+    "causes": [],
+    "items": [],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D8W1-1",
+   "slug": "d8w1_1",
+   "seed": 44,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 3,
+    "rack_len": 3,
+    "rack_w": 1,
+    "aisle_w": 1,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 4,
+    "n_up": 4
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d8w1_1.json",
+   "scenario_sha256": "d394ecd055254c9d636f6535d8dafc02a1464e29c18a38a9a47235f3b88c5509",
+   "map_sha256": "2d922b384506f60deea4159dd30b6e8cf4eba8f2a0bc30656cb862290c01a290",
+   "grid_shape": [
+    9,
+    7
+   ],
+   "grid_rows": [
+    "0000000",
+    "0000000",
+    "0101010",
+    "0101010",
+    "0101010",
+    "0000000",
+    "0000000",
+    "0000000",
+    "0000000"
+   ],
+   "free_cells": 54,
+   "wall_cells": 9,
+   "obstacle_ratio": 0.1429,
+   "num_agents": 8,
+   "density": 0.1481,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 7,
+    "station_goal": 8
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     10,
+     8,
+     11,
+     9,
+     10,
+     12,
+     8,
+     9
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 77,
+    "makespan_lower_bound": 12,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 12,
+   "il_warnings": 0,
+   "il_warning_features": [],
+   "ood": {
+    "ood_class": "IN_RANGE",
+    "causes": [],
+    "items": [],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D8W1-2",
+   "slug": "d8w1_2",
+   "seed": 45,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 3,
+    "rack_len": 4,
+    "rack_w": 1,
+    "aisle_w": 1,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 4,
+    "n_up": 4
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d8w1_2.json",
+   "scenario_sha256": "d45b769667ce7df7db5594031a5dd55910eefbead6ebf33ff8637e8b7b502e9e",
+   "map_sha256": "a8f4ec35dc67ba9607e69ae9f88259d75a31add4267177f2833db6e513be6c98",
+   "grid_shape": [
+    10,
+    7
+   ],
+   "grid_rows": [
+    "0000000",
+    "0000000",
+    "0101010",
+    "0101010",
+    "0101010",
+    "0101010",
+    "0000000",
+    "0000000",
+    "0000000",
+    "0000000"
+   ],
+   "free_cells": 58,
+   "wall_cells": 12,
+   "obstacle_ratio": 0.1714,
+   "num_agents": 8,
+   "density": 0.1379,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 8,
+    "station_goal": 9
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     8,
+     10,
+     9,
+     8,
+     9,
+     10,
+     10,
+     12
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 76,
+    "makespan_lower_bound": 12,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 16,
+   "il_warnings": 0,
+   "il_warning_features": [],
+   "ood": {
+    "ood_class": "IN_RANGE",
+    "causes": [],
+    "items": [],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D8W1-3",
+   "slug": "d8w1_3",
+   "seed": 46,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 4,
+    "rack_len": 3,
+    "rack_w": 1,
+    "aisle_w": 1,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 4,
+    "n_up": 4
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d8w1_3.json",
+   "scenario_sha256": "64ecf83d446ce8a1733d998e669c5cdf1435eaaee49b52f201bb8af5a0403b52",
+   "map_sha256": "a0eb360940e9f01be7ae79d091b5477bf2ccfc23c99cd54b26305482dfc0607d",
+   "grid_shape": [
+    9,
+    9
+   ],
+   "grid_rows": [
+    "000000000",
+    "000000000",
+    "010101010",
+    "010101010",
+    "010101010",
+    "000000000",
+    "000000000",
+    "000000000",
+    "000000000"
+   ],
+   "free_cells": 69,
+   "wall_cells": 12,
+   "obstacle_ratio": 0.1481,
+   "num_agents": 8,
+   "density": 0.1159,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 7,
+    "station_goal": 8
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     14,
+     14,
+     9,
+     13,
+     9,
+     7,
+     9,
+     7
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 82,
+    "makespan_lower_bound": 14,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 15,
+   "il_warnings": 3,
+   "il_warning_features": [
+    "goal_col"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "LONG_HORIZONTAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": 14.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D16W2-1",
+   "slug": "d16w2_1",
+   "seed": 47,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 3,
+    "rack_len": 4,
+    "rack_w": 1,
+    "aisle_w": 2,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 8,
+    "n_up": 8
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d16w2_1.json",
+   "scenario_sha256": "c4749a9e9ab09e4898a0ef883cded0acda6768ed3f68ae543f8ae69b60ae4c15",
+   "map_sha256": "9e6b53936b990d85ebff5cb389cbd82ecf1e05223d3fdb61d7accc8dc47a4db8",
+   "grid_shape": [
+    10,
+    11
+   ],
+   "grid_rows": [
+    "00000000000",
+    "00000000000",
+    "00100100100",
+    "00100100100",
+    "00100100100",
+    "00100100100",
+    "00000000000",
+    "00000000000",
+    "00000000000",
+    "00000000000"
+   ],
+   "free_cells": 98,
+   "wall_cells": 12,
+   "obstacle_ratio": 0.1091,
+   "num_agents": 16,
+   "density": 0.1633,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 8,
+    "station_goal": 9
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     10,
+     13,
+     10,
+     12,
+     10,
+     9,
+     10,
+     11,
+     11,
+     14,
+     11,
+     13,
+     14,
+     13,
+     15,
+     9
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 185,
+    "makespan_lower_bound": 15,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 0,
+   "il_warnings": 7,
+   "il_warning_features": [
+    "goal_col"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "LONG_HORIZONTAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       2.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       -1.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 12,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D16W2-2",
+   "slug": "d16w2_2",
+   "seed": 48,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 3,
+    "rack_len": 3,
+    "rack_w": 2,
+    "aisle_w": 2,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 8,
+    "n_up": 8
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d16w2_2.json",
+   "scenario_sha256": "db1e2f5da6bfa1a78fa67d1cde5a4971ff68d8ff9b4e8d6dbc93b39512e4dc95",
+   "map_sha256": "10ae373cce4c26409346e071b83e5e2f12a9a1841ce93684bd3ce2a8e217ed0e",
+   "grid_shape": [
+    9,
+    14
+   ],
+   "grid_rows": [
+    "00000000000000",
+    "00000000000000",
+    "00110011001100",
+    "00110011001100",
+    "00110011001100",
+    "00000000000000",
+    "00000000000000",
+    "00000000000000",
+    "00000000000000"
+   ],
+   "free_cells": 108,
+   "wall_cells": 18,
+   "obstacle_ratio": 0.1429,
+   "num_agents": 16,
+   "density": 0.1481,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 7,
+    "station_goal": 8
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     15,
+     13,
+     8,
+     11,
+     8,
+     11,
+     14,
+     13,
+     16,
+     9,
+     15,
+     10,
+     11,
+     9,
+     9,
+     10
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 182,
+    "makespan_lower_bound": 16,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 0,
+   "il_warnings": 10,
+   "il_warning_features": [
+    "goal_col"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "LONG_HORIZONTAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 5,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       2.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 9,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       2.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       7.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 13,
+      "feature": "goal_col",
+      "value": [
+       -8.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D16W2-3",
+   "slug": "d16w2_3",
+   "seed": 49,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 4,
+    "rack_len": 3,
+    "rack_w": 1,
+    "aisle_w": 2,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 8,
+    "n_up": 8
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d16w2_3.json",
+   "scenario_sha256": "68b12f620c334b28f35adcdd45e97c5d6a6f7af98c809f4d0fc6bd761c0cf975",
+   "map_sha256": "7011eb5df4b1b501a4d6647e5594696089b71c404a54a45a969b18a37a45f91a",
+   "grid_shape": [
+    9,
+    14
+   ],
+   "grid_rows": [
+    "00000000000000",
+    "00000000000000",
+    "00100100100100",
+    "00100100100100",
+    "00100100100100",
+    "00000000000000",
+    "00000000000000",
+    "00000000000000",
+    "00000000000000"
+   ],
+   "free_cells": 114,
+   "wall_cells": 12,
+   "obstacle_ratio": 0.0952,
+   "num_agents": 16,
+   "density": 0.1404,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 7,
+    "station_goal": 8
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     11,
+     18,
+     14,
+     11,
+     10,
+     10,
+     15,
+     11,
+     20,
+     14,
+     8,
+     11,
+     11,
+     10,
+     8,
+     17
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 199,
+    "makespan_lower_bound": 20,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 0,
+   "il_warnings": 13,
+   "il_warning_features": [
+    "goal_col"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "LONG_HORIZONTAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": 18.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": -15.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       8.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 5,
+      "feature": "goal_col",
+      "value": [
+       -8.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       6.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 12,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 15,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D16W1-1",
+   "slug": "d16w1_1",
+   "seed": 50,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 4,
+    "rack_len": 4,
+    "rack_w": 1,
+    "aisle_w": 1,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 8,
+    "n_up": 8
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d16w1_1.json",
+   "scenario_sha256": "bddb83fad3b97289499d445b7dda89634c541102a79e26da9fda3f0d258abeea",
+   "map_sha256": "ff9faaafb6d202a09306c32de9e785c5d02d825cfca7a69afaff4f78371fec56",
+   "grid_shape": [
+    10,
+    9
+   ],
+   "grid_rows": [
+    "000000000",
+    "000000000",
+    "010101010",
+    "010101010",
+    "010101010",
+    "010101010",
+    "000000000",
+    "000000000",
+    "000000000",
+    "000000000"
+   ],
+   "free_cells": 74,
+   "wall_cells": 16,
+   "obstacle_ratio": 0.1778,
+   "num_agents": 16,
+   "density": 0.2162,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 8,
+    "station_goal": 9
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     15,
+     13,
+     11,
+     10,
+     10,
+     11,
+     11,
+     15,
+     10,
+     9,
+     13,
+     12,
+     10,
+     8,
+     10,
+     13
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 181,
+    "makespan_lower_bound": 15,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 20,
+   "il_warnings": 8,
+   "il_warning_features": [
+    "goal_col",
+    "other_goal_count"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "CROWDED_VIEW",
+     "LONG_HORIZONTAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": 15.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 12,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 13,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D16W1-2",
+   "slug": "d16w1_2",
+   "seed": 51,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 5,
+    "rack_len": 4,
+    "rack_w": 1,
+    "aisle_w": 1,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 8,
+    "n_up": 8
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d16w1_2.json",
+   "scenario_sha256": "d2fd741cfa425f75970ebb458feb2673a5ea01d6a492b5da97db731c8b26e7bb",
+   "map_sha256": "5c0701eed48f9e50fe25d1d5e51b099b9f7d54196c0cd619013a1aed5c199a56",
+   "grid_shape": [
+    10,
+    11
+   ],
+   "grid_rows": [
+    "00000000000",
+    "00000000000",
+    "01010101010",
+    "01010101010",
+    "01010101010",
+    "01010101010",
+    "00000000000",
+    "00000000000",
+    "00000000000",
+    "00000000000"
+   ],
+   "free_cells": 90,
+   "wall_cells": 20,
+   "obstacle_ratio": 0.1818,
+   "num_agents": 16,
+   "density": 0.1778,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 8,
+    "station_goal": 9
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     10,
+     9,
+     13,
+     10,
+     13,
+     10,
+     10,
+     9,
+     8,
+     12,
+     13,
+     10,
+     9,
+     10,
+     10,
+     8
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 164,
+    "makespan_lower_bound": 13,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 24,
+   "il_warnings": 12,
+   "il_warning_features": [
+    "goal_col",
+    "other_goal_count"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "CROWDED_VIEW",
+     "LONG_HORIZONTAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": -13.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 4,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 15,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D16W1-3",
+   "slug": "d16w1_3",
+   "seed": 52,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 4,
+    "rack_len": 6,
+    "rack_w": 1,
+    "aisle_w": 1,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 8,
+    "n_up": 8
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d16w1_3.json",
+   "scenario_sha256": "0471f35a9b2503b8a1eb47300176911a21eef9b46e79b38a180b2185b4b11225",
+   "map_sha256": "9e6d65edf1cc3ff97e7619e1534c6ff9e58cd9b4daa83b23745f45b9bdb31766",
+   "grid_shape": [
+    12,
+    9
+   ],
+   "grid_rows": [
+    "000000000",
+    "000000000",
+    "010101010",
+    "010101010",
+    "010101010",
+    "010101010",
+    "010101010",
+    "010101010",
+    "000000000",
+    "000000000",
+    "000000000",
+    "000000000"
+   ],
+   "free_cells": 84,
+   "wall_cells": 24,
+   "obstacle_ratio": 0.2222,
+   "num_agents": 16,
+   "density": 0.1905,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 10,
+    "station_goal": 11
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     10,
+     17,
+     11,
+     14,
+     11,
+     11,
+     12,
+     15,
+     17,
+     12,
+     16,
+     12,
+     12,
+     12,
+     17,
+     16
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 215,
+    "makespan_lower_bound": 17,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 30,
+   "il_warnings": 20,
+   "il_warning_features": [
+    "goal_col",
+    "other_goal_count"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "CROWDED_VIEW",
+     "LONG_HORIZONTAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": 17.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 2,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": 14.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 3,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": -15.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 12,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 13,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 5,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       11.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 9,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 14,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 15,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D32W2-1",
+   "slug": "d32w2_1",
+   "seed": 53,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 5,
+    "rack_len": 3,
+    "rack_w": 1,
+    "aisle_w": 2,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 16,
+    "n_up": 16
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d32w2_1.json",
+   "scenario_sha256": "fa29e2aad29afc0792508e2f70d05a511775cdecfcd03a3272903ad3e3671035",
+   "map_sha256": "f0464c6679341eed53ef4f9211e25e3fcda8b2562b677482b8d82cb38f77b3f1",
+   "grid_shape": [
+    9,
+    17
+   ],
+   "grid_rows": [
+    "00000000000000000",
+    "00000000000000000",
+    "00100100100100100",
+    "00100100100100100",
+    "00100100100100100",
+    "00000000000000000",
+    "00000000000000000",
+    "00000000000000000",
+    "00000000000000000"
+   ],
+   "free_cells": 138,
+   "wall_cells": 15,
+   "obstacle_ratio": 0.098,
+   "num_agents": 32,
+   "density": 0.2319,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 7,
+    "station_goal": 8
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     9,
+     20,
+     14,
+     9,
+     11,
+     12,
+     8,
+     11,
+     13,
+     13,
+     9,
+     16,
+     10,
+     17,
+     16,
+     22,
+     17,
+     22,
+     9,
+     17,
+     17,
+     9,
+     11,
+     11,
+     9,
+     10,
+     8,
+     12,
+     15,
+     8,
+     21,
+     16
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 422,
+    "makespan_lower_bound": 22,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 0,
+   "il_warnings": 51,
+   "il_warning_features": [
+    "goal_col",
+    "goal_row",
+    "other_goal_count"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "CROWDED_VIEW",
+     "LONG_HORIZONTAL_GOAL_HINT",
+     "LONG_VERTICAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": 14.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 3,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 4,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 5,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 6,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 7,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 8,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 9,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 10,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 11,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 12,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 13,
+      "feature": "goal_col",
+      "value": -17.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 13,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 18,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 19,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 20,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 26,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 27,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 28,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 29,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       -19.0,
+       2.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -21.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 5,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": [
+       -1.0,
+       20.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 9,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": [
+       -8.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       8.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 12,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 13,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 14,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       11.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 15,
+      "feature": "goal_col",
+      "value": [
+       -20.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 18,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       7.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 19,
+      "feature": "goal_col",
+      "value": [
+       -6.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 20,
+      "feature": "goal_col",
+      "value": [
+       -7.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 21,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       6.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 22,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       2.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 23,
+      "feature": "goal_col",
+      "value": [
+       -8.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 25,
+      "feature": "goal_col",
+      "value": [
+       -7.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 27,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 28,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       8.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 29,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 29,
+      "feature": "goal_col",
+      "value": [
+       -1.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 30,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 30,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D32W2-2",
+   "slug": "d32w2_2",
+   "seed": 54,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 5,
+    "rack_len": 5,
+    "rack_w": 1,
+    "aisle_w": 2,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 16,
+    "n_up": 16
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d32w2_2.json",
+   "scenario_sha256": "95b2312159a68dacbda2eea3f7401397caacf4e6acc6bf31d349390350f64434",
+   "map_sha256": "ece6ba35bc9879698e935335ddef7218e1c6a2c2b669d3943f36b9d861c1af05",
+   "grid_shape": [
+    11,
+    17
+   ],
+   "grid_rows": [
+    "00000000000000000",
+    "00000000000000000",
+    "00100100100100100",
+    "00100100100100100",
+    "00100100100100100",
+    "00100100100100100",
+    "00100100100100100",
+    "00000000000000000",
+    "00000000000000000",
+    "00000000000000000",
+    "00000000000000000"
+   ],
+   "free_cells": 162,
+   "wall_cells": 25,
+   "obstacle_ratio": 0.1337,
+   "num_agents": 32,
+   "density": 0.1975,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 9,
+    "station_goal": 10
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     17,
+     9,
+     13,
+     12,
+     12,
+     19,
+     10,
+     12,
+     16,
+     13,
+     11,
+     11,
+     19,
+     11,
+     10,
+     16,
+     23,
+     24,
+     11,
+     19,
+     15,
+     11,
+     10,
+     13,
+     11,
+     15,
+     10,
+     10,
+     14,
+     16,
+     22,
+     25
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 460,
+    "makespan_lower_bound": 25,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 0,
+   "il_warnings": 64,
+   "il_warning_features": [
+    "goal_col",
+    "goal_row",
+    "other_goal_count"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "CROWDED_VIEW",
+     "LONG_HORIZONTAL_GOAL_HINT",
+     "LONG_VERTICAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 4,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 5,
+      "feature": "goal_col",
+      "value": 19.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 5,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 6,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 7,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 8,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 9,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 10,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 11,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 12,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 13,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 16,
+      "feature": "goal_row",
+      "value": -23.0,
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 17,
+      "feature": "goal_row",
+      "value": -24.0,
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 18,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 19,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 20,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 21,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 22,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 23,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 24,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 25,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 26,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 31,
+      "feature": "goal_row",
+      "value": -25.0,
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       -22.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       26.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 5,
+      "feature": "goal_col",
+      "value": [
+       -1.0,
+       22.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": [
+       -19.0,
+       11.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": [
+       -21.0,
+       2.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 9,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 12,
+      "feature": "goal_col",
+      "value": [
+       -20.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 13,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 14,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       26.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 14,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       23.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 15,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 16,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 16,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_row",
+      "value": [
+       -26.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 18,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 19,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 19,
+      "feature": "goal_col",
+      "value": [
+       -8.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 20,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 21,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 21,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       8.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 22,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 23,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 24,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 25,
+      "feature": "goal_row",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 25,
+      "feature": "goal_col",
+      "value": [
+       -1.0,
+       20.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 26,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 27,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 28,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 29,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       11.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 30,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 30,
+      "feature": "goal_col",
+      "value": [
+       -19.0,
+       2.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 31,
+      "feature": "goal_row",
+      "value": [
+       -26.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 31,
+      "feature": "goal_col",
+      "value": [
+       -21.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D32W2-3",
+   "slug": "d32w2_3",
+   "seed": 55,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 6,
+    "rack_len": 4,
+    "rack_w": 1,
+    "aisle_w": 2,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 16,
+    "n_up": 16
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d32w2_3.json",
+   "scenario_sha256": "781f00a0b989214c17f251703f987a35387b08176b176b12f3404869693fb17d",
+   "map_sha256": "843fd1ff3542d7935eadfbe8d877c7234a1560b46863c017e90a4b6d54b448ea",
+   "grid_shape": [
+    10,
+    20
+   ],
+   "grid_rows": [
+    "00000000000000000000",
+    "00000000000000000000",
+    "00100100100100100100",
+    "00100100100100100100",
+    "00100100100100100100",
+    "00100100100100100100",
+    "00000000000000000000",
+    "00000000000000000000",
+    "00000000000000000000",
+    "00000000000000000000"
+   ],
+   "free_cells": 176,
+   "wall_cells": 24,
+   "obstacle_ratio": 0.12,
+   "num_agents": 32,
+   "density": 0.1818,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 8,
+    "station_goal": 9
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     18,
+     9,
+     8,
+     11,
+     8,
+     15,
+     14,
+     12,
+     15,
+     11,
+     22,
+     10,
+     12,
+     18,
+     16,
+     8,
+     22,
+     10,
+     13,
+     11,
+     12,
+     9,
+     14,
+     16,
+     10,
+     19,
+     10,
+     13,
+     8,
+     9,
+     22,
+     19
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 424,
+    "makespan_lower_bound": 22,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 0,
+   "il_warnings": 54,
+   "il_warning_features": [
+    "goal_col",
+    "goal_row",
+    "other_goal_count"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "CROWDED_VIEW",
+     "LONG_HORIZONTAL_GOAL_HINT",
+     "LONG_VERTICAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": -14.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": -22.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 11,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 12,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 13,
+      "feature": "goal_col",
+      "value": -18.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 21,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 26,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 27,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       27.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       -24.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -21.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -19.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 5,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       20.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       26.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       -23.0,
+       2.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": [
+       -20.0,
+       11.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 9,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       22.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 10,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       28.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 12,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 13,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 14,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 15,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       28.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 15,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       25.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 16,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 16,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_col",
+      "value": [
+       -19.0,
+       8.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 18,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 19,
+      "feature": "goal_row",
+      "value": [
+       -27.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 19,
+      "feature": "goal_col",
+      "value": [
+       -22.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 20,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 21,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 21,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 22,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 23,
+      "feature": "goal_row",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 23,
+      "feature": "goal_col",
+      "value": [
+       -7.0,
+       20.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 24,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 25,
+      "feature": "goal_row",
+      "value": [
+       -28.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 25,
+      "feature": "goal_col",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 26,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 27,
+      "feature": "goal_row",
+      "value": [
+       -27.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 27,
+      "feature": "goal_col",
+      "value": [
+       -1.0,
+       22.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 28,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 28,
+      "feature": "goal_col",
+      "value": [
+       -8.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 29,
+      "feature": "goal_row",
+      "value": [
+       -26.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 29,
+      "feature": "goal_col",
+      "value": [
+       -8.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 30,
+      "feature": "goal_row",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 30,
+      "feature": "goal_col",
+      "value": [
+       -20.0,
+       7.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 31,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       11.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D32W1-1",
+   "slug": "d32w1_1",
+   "seed": 56,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 8,
+    "rack_len": 4,
+    "rack_w": 1,
+    "aisle_w": 1,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 16,
+    "n_up": 16
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d32w1_1.json",
+   "scenario_sha256": "e684cfe1262d46ce061678ad5739997147a3a947aaa286e887c2b1df3ca14c98",
+   "map_sha256": "e4c29be6e541f4502407fb29ba2b90eedd08d07499060741854db31bef6079d6",
+   "grid_shape": [
+    10,
+    17
+   ],
+   "grid_rows": [
+    "00000000000000000",
+    "00000000000000000",
+    "01010101010101010",
+    "01010101010101010",
+    "01010101010101010",
+    "01010101010101010",
+    "00000000000000000",
+    "00000000000000000",
+    "00000000000000000",
+    "00000000000000000"
+   ],
+   "free_cells": 138,
+   "wall_cells": 32,
+   "obstacle_ratio": 0.1882,
+   "num_agents": 32,
+   "density": 0.2319,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 8,
+    "station_goal": 9
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     13,
+     19,
+     20,
+     11,
+     14,
+     11,
+     13,
+     17,
+     15,
+     14,
+     10,
+     9,
+     10,
+     16,
+     16,
+     15,
+     10,
+     9,
+     22,
+     10,
+     18,
+     14,
+     17,
+     9,
+     9,
+     8,
+     18,
+     9,
+     18,
+     10,
+     14,
+     20
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 438,
+    "makespan_lower_bound": 22,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 36,
+   "il_warnings": 56,
+   "il_warning_features": [
+    "goal_col",
+    "goal_row",
+    "other_goal_count"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "CROWDED_VIEW",
+     "LONG_HORIZONTAL_GOAL_HINT",
+     "LONG_VERTICAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": 19.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 2,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 3,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 4,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 5,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": 17.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 9,
+      "feature": "goal_col",
+      "value": -14.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 11,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 12,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 13,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 14,
+      "feature": "goal_col",
+      "value": -16.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 23,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 24,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 25,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 26,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 27,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 28,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 29,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 5,
+      "feature": "goal_col",
+      "value": [
+       -21.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       -22.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       23.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       22.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 9,
+      "feature": "goal_col",
+      "value": [
+       -20.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       20.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 12,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 13,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 14,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 15,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 16,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 16,
+      "feature": "goal_col",
+      "value": [
+       -19.0,
+       7.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_row",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_col",
+      "value": [
+       -21.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 18,
+      "feature": "goal_row",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 18,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 19,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 20,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 20,
+      "feature": "goal_col",
+      "value": [
+       -7.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 21,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 22,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 22,
+      "feature": "goal_col",
+      "value": [
+       -8.0,
+       20.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 23,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       11.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 24,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 25,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 26,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 26,
+      "feature": "goal_col",
+      "value": [
+       -20.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 27,
+      "feature": "goal_col",
+      "value": [
+       -8.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 28,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       8.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 29,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 30,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 31,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D32W1-2",
+   "slug": "d32w1_2",
+   "seed": 57,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 9,
+    "rack_len": 5,
+    "rack_w": 1,
+    "aisle_w": 1,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 16,
+    "n_up": 16
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d32w1_2.json",
+   "scenario_sha256": "4cd39303743aaae5160dc86ecc4f352b8f27638b175d4bd45c16a78eaa578f35",
+   "map_sha256": "829ad6329dac6297f170df314625822d41d218ff98b48d4af1e4ee10ccfdd3d0",
+   "grid_shape": [
+    11,
+    19
+   ],
+   "grid_rows": [
+    "0000000000000000000",
+    "0000000000000000000",
+    "0101010101010101010",
+    "0101010101010101010",
+    "0101010101010101010",
+    "0101010101010101010",
+    "0101010101010101010",
+    "0000000000000000000",
+    "0000000000000000000",
+    "0000000000000000000",
+    "0000000000000000000"
+   ],
+   "free_cells": 164,
+   "wall_cells": 45,
+   "obstacle_ratio": 0.2153,
+   "num_agents": 32,
+   "density": 0.1951,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 9,
+    "station_goal": 10
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     17,
+     10,
+     13,
+     22,
+     15,
+     18,
+     14,
+     15,
+     13,
+     11,
+     16,
+     14,
+     24,
+     19,
+     13,
+     18,
+     23,
+     24,
+     11,
+     18,
+     14,
+     13,
+     14,
+     10,
+     20,
+     18,
+     14,
+     16,
+     14,
+     12,
+     24,
+     18
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 515,
+    "makespan_lower_bound": 24,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 50,
+   "il_warnings": 64,
+   "il_warning_features": [
+    "goal_col",
+    "goal_row",
+    "other_goal_count"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "CROWDED_VIEW",
+     "LONG_HORIZONTAL_GOAL_HINT",
+     "LONG_VERTICAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": 15.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": -14.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 7,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": -13.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 8,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 9,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": -16.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 10,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": 14.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 11,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 12,
+      "feature": "goal_col",
+      "value": -24.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 14,
+      "feature": "goal_col",
+      "value": -13.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 16,
+      "feature": "goal_row",
+      "value": -23.0,
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 17,
+      "feature": "goal_row",
+      "value": -24.0,
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 18,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 19,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 20,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 26,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 30,
+      "feature": "goal_row",
+      "value": -24.0,
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       -23.0,
+       11.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -19.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       27.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       25.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 5,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       23.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       26.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       -24.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       22.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": [
+       -21.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 9,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       20.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": [
+       -22.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       28.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       26.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 12,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       28.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 12,
+      "feature": "goal_col",
+      "value": [
+       -26.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 13,
+      "feature": "goal_col",
+      "value": [
+       -20.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 14,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 15,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 16,
+      "feature": "goal_row",
+      "value": [
+       -26.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 16,
+      "feature": "goal_col",
+      "value": [
+       -8.0,
+       22.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_row",
+      "value": [
+       -28.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       24.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 18,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 19,
+      "feature": "goal_row",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 19,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 20,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 21,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 21,
+      "feature": "goal_col",
+      "value": [
+       -20.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 22,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 22,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       20.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 23,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 24,
+      "feature": "goal_row",
+      "value": [
+       -28.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 24,
+      "feature": "goal_col",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 25,
+      "feature": "goal_row",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 25,
+      "feature": "goal_col",
+      "value": [
+       -21.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 26,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 27,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 28,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 29,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 29,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 30,
+      "feature": "goal_row",
+      "value": [
+       -26.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 30,
+      "feature": "goal_col",
+      "value": [
+       -22.0,
+       8.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 31,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  },
+  {
+   "candidate_id": "D32W1-3",
+   "slug": "d32w1_3",
+   "seed": 58,
+   "tier": "DEV",
+   "params": {
+    "n_racks": 8,
+    "rack_len": 6,
+    "rack_w": 1,
+    "aisle_w": 1,
+    "cross_w": 2,
+    "station_rows": 2,
+    "n_down": 16,
+    "n_up": 16
+   },
+   "error": null,
+   "seed_reproducible": true,
+   "scenario": "scenarios/warehouse_v3_multi_dev/scenario_d32w1_3.json",
+   "scenario_sha256": "56f3ac870a0b16fb83d34ca0c2b638831ff682799818d38cdd53ef098487c3b6",
+   "map_sha256": "6d090f30c73bc7d56373649577d42803b990e3058db37dcbb145c5ee095317b4",
+   "grid_shape": [
+    12,
+    17
+   ],
+   "grid_rows": [
+    "00000000000000000",
+    "00000000000000000",
+    "01010101010101010",
+    "01010101010101010",
+    "01010101010101010",
+    "01010101010101010",
+    "01010101010101010",
+    "01010101010101010",
+    "00000000000000000",
+    "00000000000000000",
+    "00000000000000000",
+    "00000000000000000"
+   ],
+   "free_cells": 156,
+   "wall_cells": 48,
+   "obstacle_ratio": 0.2353,
+   "num_agents": 32,
+   "density": 0.2051,
+   "zone_rows": {
+    "top_goal": 0,
+    "top_start": 1,
+    "station_start": 10,
+    "station_goal": 11
+   },
+   "agent_order": [
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "top->station",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top",
+    "station->top"
+   ],
+   "agent_metrics": {
+    "bfs_distances": [
+     20,
+     12,
+     20,
+     14,
+     19,
+     10,
+     19,
+     15,
+     15,
+     12,
+     12,
+     13,
+     18,
+     23,
+     18,
+     24,
+     24,
+     24,
+     23,
+     11,
+     16,
+     14,
+     11,
+     14,
+     12,
+     13,
+     18,
+     20,
+     22,
+     18,
+     18,
+     14
+    ],
+    "all_goals_reachable": true,
+    "soc_lower_bound": 536,
+    "makespan_lower_bound": 24,
+    "agents_starting_on_another_goal": []
+   },
+   "width1_cells": 54,
+   "il_warnings": 71,
+   "il_warning_features": [
+    "goal_col",
+    "goal_row",
+    "other_goal_count"
+   ],
+   "ood": {
+    "ood_class": "OOD_TAIL",
+    "causes": [
+     "CROWDED_VIEW",
+     "LONG_HORIZONTAL_GOAL_HINT",
+     "LONG_VERTICAL_GOAL_HINT"
+    ],
+    "items": [
+     {
+      "kind": "START",
+      "agent": 3,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": 19.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 4,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 5,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": 19.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 6,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 7,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": -15.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 8,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 9,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 10,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 11,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 12,
+      "feature": "goal_col",
+      "value": -18.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 12,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 13,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 14,
+      "feature": "goal_col",
+      "value": -18.0,
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 16,
+      "feature": "goal_row",
+      "value": -24.0,
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 17,
+      "feature": "goal_row",
+      "value": -24.0,
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 18,
+      "feature": "goal_row",
+      "value": -23.0,
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "START",
+      "agent": 18,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 19,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 20,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 21,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 22,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 23,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "START",
+      "agent": 29,
+      "feature": "other_goal_count",
+      "value": 5.0,
+      "bounds": [
+       0.0,
+       4.0
+      ],
+      "training_observed": [
+       0.0,
+       7.0
+      ],
+      "severity": "TAIL",
+      "cause": "CROWDED_VIEW"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 0,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 1,
+      "feature": "goal_col",
+      "value": [
+       -22.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 2,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       27.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 3,
+      "feature": "goal_col",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 4,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       23.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 5,
+      "feature": "goal_col",
+      "value": [
+       -19.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       27.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 6,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       25.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 7,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       22.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 8,
+      "feature": "goal_col",
+      "value": [
+       -21.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 9,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 10,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       26.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 11,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       24.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 12,
+      "feature": "goal_col",
+      "value": [
+       -20.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 13,
+      "feature": "goal_row",
+      "value": [
+       0.0,
+       26.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 13,
+      "feature": "goal_col",
+      "value": [
+       -24.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 14,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 15,
+      "feature": "goal_col",
+      "value": [
+       -23.0,
+       11.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 16,
+      "feature": "goal_row",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 16,
+      "feature": "goal_col",
+      "value": [
+       -9.0,
+       21.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_row",
+      "value": [
+       -26.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 17,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       22.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 18,
+      "feature": "goal_row",
+      "value": [
+       -27.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 18,
+      "feature": "goal_col",
+      "value": [
+       0.0,
+       23.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 19,
+      "feature": "goal_col",
+      "value": [
+       -18.0,
+       12.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 20,
+      "feature": "goal_col",
+      "value": [
+       -12.0,
+       18.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 21,
+      "feature": "goal_col",
+      "value": [
+       -13.0,
+       17.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 22,
+      "feature": "goal_col",
+      "value": [
+       -15.0,
+       15.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 23,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 23,
+      "feature": "goal_col",
+      "value": [
+       -19.0,
+       11.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 24,
+      "feature": "goal_col",
+      "value": [
+       -14.0,
+       16.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 25,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 25,
+      "feature": "goal_col",
+      "value": [
+       -10.0,
+       20.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 26,
+      "feature": "goal_row",
+      "value": [
+       -24.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 26,
+      "feature": "goal_col",
+      "value": [
+       -20.0,
+       10.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 27,
+      "feature": "goal_row",
+      "value": [
+       -25.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 27,
+      "feature": "goal_col",
+      "value": [
+       -21.0,
+       9.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 28,
+      "feature": "goal_row",
+      "value": [
+       -26.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 28,
+      "feature": "goal_col",
+      "value": [
+       -22.0,
+       1.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 29,
+      "feature": "goal_col",
+      "value": [
+       -17.0,
+       13.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 30,
+      "feature": "goal_col",
+      "value": [
+       -16.0,
+       14.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 31,
+      "feature": "goal_row",
+      "value": [
+       -23.0,
+       0.0
+      ],
+      "bounds": [
+       -22.0,
+       25.0
+      ],
+      "training_observed": [
+       -42.0,
+       46.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_VERTICAL_GOAL_HINT"
+     },
+     {
+      "kind": "REACHABLE_RANGE",
+      "agent": 31,
+      "feature": "goal_col",
+      "value": [
+       -11.0,
+       19.0
+      ],
+      "bounds": [
+       -12.0,
+       13.0
+      ],
+      "training_observed": [
+       -38.0,
+       44.0
+      ],
+      "severity": "TAIL",
+      "cause": "LONG_HORIZONTAL_GOAL_HINT"
+     }
+    ],
+    "auto_fail": false,
+    "threshold_status": "PROVISIONAL (development record only): [p0.5, p99.5] and the training [min, max] describe the IL training distribution; they are not the Validation exclusion policy",
+    "reference_sha256": "425c3f2ad08b5f814053750de075ac8a5bdc41196f1d68da1e5b140b3579323d"
+   }
+  }
+ ]
+}
