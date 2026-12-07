@@ -1,0 +1,191 @@
+{
+ "base_commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+ "current_tracked_diff_sha256": "3e469bf256541e2a4a305474cdc69f57529ad2f5fc5ff862f65a4ae930cffa1b",
+ "note": "tracked_diff_sha256 hashes `git diff HEAD` of tracked files only; untracked new files are listed with sha256 and mtime. Final batches F1-F5 started 2026-12-07T20:28:37 or later; every runtime code file below was last modified before that (analysis/plot scripts afterwards, they do not affect runs). Earlier dev batches used older code (different diff sha; progress guard v0 event key).",
+ "code_files": {
+  "src/hybrid/global_hybrid.py": {
+   "sha256": "d20f56c746873588d03a0bf49ab038053aa694feb0136c89c37e1949e89b384f",
+   "mtime": "2026-12-07T20:09:15"
+  },
+  "src/compare/selective_bridge.py": {
+   "sha256": "5939eea9779ce1d28efe534bf501064934b22fd5b043e17942feaba455ed928c",
+   "mtime": "2026-12-07T20:09:27"
+  },
+  "src/compare/common_runner.py": {
+   "sha256": "37dbc7506902121d3194040701cb8bf8878451d72d5d07bbf3248f2370cda3e0",
+   "mtime": "2026-12-07T20:09:39"
+  },
+  "src/data/inventory.py": {
+   "sha256": "c48fadb053f0738bf545b22436a60c8914499f5b4a9a7de65fd6c8087cd3ba1b",
+   "mtime": "2026-12-07T20:25:39"
+  },
+  "src/hybrid/progress_recall.py": {
+   "sha256": "54297b6bcd5d71a41df7596d0d216719a463829e9837860d3d061828debec6dd",
+   "mtime": "2026-12-07T20:22:42"
+  },
+  "tests/test_progress_recall.py": {
+   "sha256": "44cf895b67dba8e9797702bb4233e525886fc8898d6761c3998dae9dc096e928",
+   "mtime": "2026-12-07T20:22:42"
+  },
+  "scripts/run_recall_policy_dev.py": {
+   "sha256": "f20245dc3b4fb5c4fdf054e4b801f52e8a139927d48b534d5eab58248388f011",
+   "mtime": "2026-12-07T20:14:31"
+  },
+  "scripts/summarize_recall_policy_dev.py": {
+   "sha256": "c67595c3a1717ce78accb3eb524247b84fa9094ae096c4f1fd3d1394dd8a0e4d",
+   "mtime": "2026-12-07T20:29:16"
+  },
+  "scripts/plot_recall_policy_dev.py": {
+   "sha256": "df682b94d3cbcd0b265a3904a0fed73ba06333b0fc90ce2f4476724bb536fffe",
+   "mtime": "2026-12-07T20:58:43"
+  },
+  "scripts/plot_poster_extra_dev.py": {
+   "sha256": "af50935d2914aa77b5e870bb7dfc315de8dedf78760a3993f8afa676ece5b544",
+   "mtime": "2026-12-07T20:59:55"
+  },
+  "scripts/analyze_wfg_groups_dev.py": {
+   "sha256": "1518084e5851b18d49ebda645a4c74286d4e7e9755e1fa12419fba91727691ca",
+   "mtime": "2026-12-07T20:57:09"
+  },
+  "scripts/warehouse_v3_scale_dev.py": {
+   "sha256": "b8f81e107a6c1cb10faf2757042a1df3df9012818a5ebc0b362f1ee07f61bebe",
+   "mtime": "2026-12-07T20:16:54"
+  }
+ },
+ "scenarios": {
+  "scenarios/warehouse_v3_scale_dev/map_wh16a.npy": "dfd299894b3ba228e4cde855ffa63145dfc4af1ca3414cc9dbd8e88e68303ef3",
+  "scenarios/warehouse_v3_scale_dev/map_wh16b.npy": "ec74b36d8c986fe5266e0686f75961673efdf0b02fc35435199e5e8c00c216ef",
+  "scenarios/warehouse_v3_scale_dev/map_wh32a.npy": "1b180b674b899231a3b2836ee1aaa412402b6d927f0c4f6af47a8ddf9e589179",
+  "scenarios/warehouse_v3_scale_dev/map_wh32b.npy": "a795034e61944bd2dd158758e9bb9e7a4ebeb183d8be42eb9772aa4b63df2aa3",
+  "scenarios/warehouse_v3_scale_dev/map_wh64a.npy": "116dbecbdf3c329235c94b19d66b895b56477ff81e8def7b48f2dd0aaee43f1d",
+  "scenarios/warehouse_v3_scale_dev/prereg_scale_v0.json": "5da9cbc8400d6acd5fb2c808c8a6d377dabd182872c5e0e27425a21fc48870af",
+  "scenarios/warehouse_v3_scale_dev/scenario_wh16a.json": "d872c91a981b820054e75c845142edeef3cb2c57a4d1d4714182ba8490c15e81",
+  "scenarios/warehouse_v3_scale_dev/scenario_wh16b.json": "64d19ecb4d196f18d35fe10f81a6deb9879b60ac6aa54797725268d93aa76a1f",
+  "scenarios/warehouse_v3_scale_dev/scenario_wh32a.json": "f7038989b08ee94a8b2e268d565ac1f0d2eccb5c0450823dcb75966f0a881fd2",
+  "scenarios/warehouse_v3_scale_dev/scenario_wh32b.json": "3078a2d080dbf574509cdb70de2ceff6dbaea1e465d4258eeb9e561934dbd14a",
+  "scenarios/warehouse_v3_scale_dev/scenario_wh64a.json": "cfa5d070dcde0fb4ec45545b95cb176d38026feda0449fd531590327acc4b4a4"
+ },
+ "checkpoint_sha256": "eb92f2f7487342d958fd8c6b23dc951cafe36f1109a2293c2e37907313cf3471",
+ "batches": {
+  "outputs/dec07_eval/3A_fixed_limit_n8": {
+   "started": "2026-12-07T20:07:01",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "c95747d6ce4a14970d4cb836f1459ff5b03a597d534d44a830028ddefa19f4d9",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 24
+  },
+  "outputs/dec07_eval/3B_defer_lowcap_n8": {
+   "started": "2026-12-07T20:11:47",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "910ea53151c9ede14aca35dd1f986f1409e06f90d4341bafa66432b04491c39d",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 12
+  },
+  "outputs/dec07_eval/3B_policy_n8": {
+   "started": "2026-12-07T20:10:22",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "910ea53151c9ede14aca35dd1f986f1409e06f90d4341bafa66432b04491c39d",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 36
+  },
+  "outputs/dec07_eval/4_compare_n2_n4_n8": {
+   "started": "2026-12-07T20:14:39",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "910ea53151c9ede14aca35dd1f986f1409e06f90d4341bafa66432b04491c39d",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 72
+  },
+  "outputs/dec07_eval/4_compare_v1_runid_collision": {
+   "started": "2026-12-07T20:12:25",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "910ea53151c9ede14aca35dd1f986f1409e06f90d4341bafa66432b04491c39d",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 71
+  },
+  "outputs/dec07_eval/5_scale_n16": {
+   "started": "2026-12-07T20:17:05",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "910ea53151c9ede14aca35dd1f986f1409e06f90d4341bafa66432b04491c39d",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 16
+  },
+  "outputs/dec07_eval/final/F1_n8_recall_sweep": {
+   "started": "2026-12-07T20:28:37",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "3e469bf256541e2a4a305474cdc69f57529ad2f5fc5ff862f65a4ae930cffa1b",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 69
+  },
+  "outputs/dec07_eval/final/F2_compare_n2_n4_n8": {
+   "started": "2026-12-07T20:30:46",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "3e469bf256541e2a4a305474cdc69f57529ad2f5fc5ff862f65a4ae930cffa1b",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 72
+  },
+  "outputs/dec07_eval/final/F3_scale_n16": {
+   "started": "2026-12-07T20:32:47",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "3e469bf256541e2a4a305474cdc69f57529ad2f5fc5ff862f65a4ae930cffa1b",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 16
+  },
+  "outputs/dec07_eval/final/F4_scale_n32": {
+   "started": "2026-12-07T20:37:25",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "3e469bf256541e2a4a305474cdc69f57529ad2f5fc5ff862f65a4ae930cffa1b",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 14
+  },
+  "outputs/dec07_eval/final/F5_stress_n64": {
+   "started": "2026-12-07T20:42:45",
+   "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+   "tracked_diff_sha256": "3e469bf256541e2a4a305474cdc69f57529ad2f5fc5ff862f65a4ae930cffa1b",
+   "solver": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+   },
+   "runs": 6
+  }
+ },
+ "zips": {
+  "dec07_followup_final_logs.zip": {
+   "files": 1677,
+   "sha256": "20cf0c9de9c107a54a0d36bef4741bc98386e449e14f1fcb9c18b1e4d75abdec"
+  },
+  "dec07_followup_dev_history_logs.zip": {
+   "files": 2204,
+   "sha256": "d3786cc6308ed45ee0cdfb44c829cd2d795fd66a9a32db1a29380d79b3e8cc15"
+  }
+ }
+}

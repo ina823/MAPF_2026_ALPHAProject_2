@@ -1,0 +1,92 @@
+WH8-A wh8a_9x8 reachable=True il=IN_RANGE ood=IN_RANGE relations=0 test_risk=NONE_FOUND_NOT_APPROVED
+wrote C:\Users\ina05\AppData\Local\Temp\tmp_xt17q2b\static_20261207_202653\static_checks.json
+no integrity problems
+REFUSED (nothing run or written):
+  - cbs.py not found under C:\Users\ina05\AppData\Local\Temp\tmp7nn4_6hr\none
+  - solver commit None != 89f69e1
+REFUSED (nothing run or written):
+  - cbs.py not found under C:\Users\ina05\AppData\Local\Temp\tmp1y26lw1l\none
+  - solver commit None != 89f69e1
+{
+  "preflight_errors": [
+    "solver root is not a git checkout: C:\\Users\\ina05\\AppData\\Local\\Temp\\tmpuodewc5k\\solver"
+  ],
+  "solver_root": "C:\\Users\\ina05\\AppData\\Local\\Temp\\tmpuodewc5k\\solver",
+  "solver_git": {
+    "commit": null,
+    "dirty": null
+  },
+  "project_git": {
+    "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+    "dirty": true
+  },
+  "cbs_timeout_sec": 30,
+  "wall_limit_sec": 300,
+  "max_steps": 160,
+  "h_exec": 3,
+  "hash_seed_mode": "FIXED_DISABLED",
+  "hash_seed_parent_verified": "VERIFIED",
+  "hash_seed_inherited": "OK"
+}
+REFUSED (no CBS call, nothing written):
+  - cbs_timeout_sec must be an int in 1..30, got 31
+  - solver root is not a git checkout: C:\Users\ina05\AppData\Local\Temp\tmp_wud6s4z\solver
+ABORTED: wall limit 0.05s reached
+======================================================================
+FAIL: test_second_subset_timeout (test_d2_second_cbs_fault_dev.TestD2SecondCbsFailure.test_second_subset_timeout)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ina05\Desktop\MAPF\MAPF_eval_selective8\tests\test_d2_second_cbs_fault_dev.py", line 14, in test_second_subset_timeout
+    self.assertTrue((solver / "cbs.py").is_file())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_global_input_sha256 (test_selective_solver_input_sha.TestSolverInputSha.test_global_input_sha256)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ina05\Desktop\MAPF\MAPF_eval_selective8\tests\test_selective_solver_input_sha.py", line 132, in test_global_input_sha256
+    self.assertIn("global_cbs/global_cbs_call_01/", s["solver_input_path"])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'global_cbs/global_cbs_call_01/' not found in 'selective_cbs\\global_cbs\\global_cbs_call_01\\outputs\\paths\\replan\\solver_input.yaml'
+
+======================================================================
+FAIL: test_l0_failure_then_l1_success (test_selective_solver_input_sha.TestSolverInputSha.test_l0_failure_then_l1_success)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ina05\Desktop\MAPF\MAPF_eval_selective8\tests\test_selective_solver_input_sha.py", line 155, in test_l0_failure_then_l1_success
+    self.assertIn("subset_cbs_call_02/", states[1]["solver_input_path"])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'subset_cbs_call_02/' not found in 'selective_cbs\\subset_cbs\\subset_cbs_call_02\\outputs\\paths\\replan\\solver_input.yaml'
+
+======================================================================
+FAIL: test_subset_input_sha256_is_raw_file_bytes (test_selective_solver_input_sha.TestSolverInputSha.test_subset_input_sha256_is_raw_file_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ina05\Desktop\MAPF\MAPF_eval_selective8\tests\test_selective_solver_input_sha.py", line 125, in test_subset_input_sha256_is_raw_file_bytes
+    self.assertEqual(s["solver_input_path"],
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+                     "selective_cbs/subset_cbs/subset_cbs_call_01/outputs/paths/replan/solver_input.yaml")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'selective_cbs\\subset_cbs\\subset_cbs_call_01\\outputs[30 chars]yaml' != 'selective_cbs/subset_cbs/subset_cbs_call_01/outputs/pa[24 chars]yaml'
+- selective_cbs\subset_cbs\subset_cbs_call_01\outputs\paths\replan\solver_input.yaml
+?              ^          ^                  ^       ^     ^      ^
++ selective_cbs/subset_cbs/subset_cbs_call_01/outputs/paths/replan/solver_input.yaml
+?              ^          ^                  ^       ^     ^      ^
+
+
+----------------------------------------------------------------------
+Ran 1204 tests in 125.369s
+
+FAILED (failures=4, skipped=23)
+REFUSED: PENDING:REAL_SUBSET_CBS -- no real subset CBS planner exists; nothing run or written.
+default_g_equals_global=True  (MOCK ONLY)
+wrote C:\Users\ina05\AppData\Local\Temp\tmpb5ng9ucg\20261207_202752_selective_mock_dev\summary.json
+REFUSED (nothing run or written):
+  - cbs.py not found under C:\Users\ina05\AppData\Local\Temp\tmp0otgznuk\nope
+  - solver commit None != 89f69e1
+  - PYTHONHASHSEED='random', need '0'
+REFUSED (nothing run or written):
+  - cbs.py not found under C:\Users\ina05\AppData\Local\Temp\tmpbuohgl35\none
+  - solver commit None != 89f69e1
+EXIT=1

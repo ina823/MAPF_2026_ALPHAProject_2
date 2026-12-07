@@ -1,0 +1,6 @@
+F1 exit 0
+F2 exit 0
+F3 exit 0
+F4 exit 0
+F5 exit 0
+ALL_DONE

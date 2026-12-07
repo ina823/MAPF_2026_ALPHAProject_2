@@ -1,0 +1,36 @@
+{
+  "prereg_schema": 1,
+  "title": "Warehouse generator v3 DEV scale pilot (16 / 32 / 64 agents): pre-registration, written before any candidate was generated or run",
+  "recorded_at": "2026-12-07",
+  "recorded_by": "Claude Code session, requested by ina823",
+  "base_commit": "b7fa608",
+  "generator": "src/data/generator_v3.py warehouse_aisles (unchanged)",
+  "split_intent": "DEV only (scale pilot). Not registered in registry/instances_v1.jsonl; no Validation / held-out Test instance is created or used.",
+  "selection_rule": {
+    "no_replacement": "Candidates are not replaced, dropped or re-seeded because of any result (including all methods failing).",
+    "failures_are_kept": "Every run, including TIMEOUT / SAFE_STOP / solver timeout / runner error, is kept.",
+    "seeds": "fixed here before generation: A-variants seed 31, B-variants seed 32"
+  },
+  "design": "A = 2-wide aisles (aisle_w=2, passing possible); B = 1-wide aisles (aisle_w=1, single-lane head-on / corridor deadlocks). Agents: half top->station, half station->top, as in WH8-A.",
+  "candidates": [
+    {"candidate_id": "WH16-A", "slug": "wh16a", "seed": 31, "tier": "DEV",
+     "params": {"n_racks": 3, "rack_len": 3, "rack_w": 1, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 8, "n_up": 8}},
+    {"candidate_id": "WH16-B", "slug": "wh16b", "seed": 32, "tier": "DEV",
+     "params": {"n_racks": 4, "rack_len": 5, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 8, "n_up": 8}},
+    {"candidate_id": "WH32-A", "slug": "wh32a", "seed": 31, "tier": "DEV",
+     "params": {"n_racks": 5, "rack_len": 4, "rack_w": 1, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 16, "n_up": 16}},
+    {"candidate_id": "WH32-B", "slug": "wh32b", "seed": 32, "tier": "DEV",
+     "params": {"n_racks": 8, "rack_len": 5, "rack_w": 1, "aisle_w": 1, "cross_w": 2, "station_rows": 2, "n_down": 16, "n_up": 16}},
+    {"candidate_id": "WH64-A", "slug": "wh64a", "seed": 31, "tier": "STRESS",
+     "params": {"n_racks": 10, "rack_len": 4, "rack_w": 1, "aisle_w": 2, "cross_w": 2, "station_rows": 2, "n_down": 32, "n_up": 32}}
+  ],
+  "planned_runs": {
+    "methods": "IL_ONLY, PURE_CBS (cbs_timeout_sec=30, timeout kept as a result), GLOBAL_N2 + matched-cap Global, SEL_N2 (baseline), fixed-cap Selective, SEL_PA (progress-aware)",
+    "max_steps": 160,
+    "note": "max_steps=160 is kept from the 2/4/8 batches; for 32/64 agents on wider maps it may bind (recorded as TIMEOUT, not changed afterwards)."
+  },
+  "predictions": {
+    "il_ood": "goal offsets on W>=14 maps can exceed the training p99.5 goal_col (13); robot_count in the local view may exceed p99.5 (4) at start rows. Recorded per instance by il_compat.check_instance + quality_gate.classify_ood.",
+    "pure_cbs": "likely solver timeout (30 s) at 32 / 64 agents; this is a result, not an exclusion."
+  }
+}

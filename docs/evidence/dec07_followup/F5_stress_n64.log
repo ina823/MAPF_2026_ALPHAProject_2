@@ -1,0 +1,6 @@
+scenario_wh64a.json                IL_ONLY      r1 TIMEOUT   steps=160 goal=0/64 req=0 att=0 groups=[] cbs_ms=0 stop=None
+scenario_wh64a.json                PURE_CBS     r1 SAFE_STOP steps=  0 goal=0/64 req=1 att=1 groups=[] cbs_ms=30124.97 stop=CBS_TIMEOUT
+scenario_wh64a.json                GLOBAL_N2    r1 SAFE_STOP steps=  4 goal=0/64 req=1 att=1 groups=[] cbs_ms=30186.529 stop=CBS_TIMEOUT
+scenario_wh64a.json                GLOBAL_PA6_DEFER r1 SAFE_STOP steps=  4 goal=0/64 req=1 att=1 groups=[] cbs_ms=30162.598 stop=CBS_TIMEOUT
+scenario_wh64a.json                SEL_N2       r1 SAFE_STOP steps=  4 goal=0/64 req=1 att=1 groups=[] cbs_ms=19690.187 stop=CBS_TIMEOUT
+scenario_wh64a.json                SEL_PA6_DEFER r1 SAFE_STOP steps=  4 goal=0/64 req=1 att=1 groups=[] cbs_ms=19686.589 stop=CBS_TIMEOUT

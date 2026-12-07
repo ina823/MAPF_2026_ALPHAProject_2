@@ -1,0 +1,16 @@
+scenario_wh16a.json                IL_ONLY      r1 TIMEOUT   steps=160 goal=2/16 req=0 att=0 groups=[] cbs_ms=0 stop=None
+scenario_wh16a.json                SAFETY_ONLY  r1 TIMEOUT   steps=160 goal=2/16 req=0 att=0 groups=[] cbs_ms=0 stop=None
+scenario_wh16a.json                PURE_CBS     r1 SAFE_STOP steps=  0 goal=0/16 req=1 att=1 groups=[] cbs_ms=30052.948 stop=CBS_TIMEOUT
+scenario_wh16a.json                GLOBAL_N2    r1 SAFE_STOP steps= 28 goal=15/16 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] cbs_ms=4954.464 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh16a.json                GLOBAL_PA6_DEFER r1 SUCCESS   steps= 32 goal=16/16 req=3 att=3 groups=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]] cbs_ms=5518.539 stop=None
+scenario_wh16a.json                SEL_N2       r1 SAFE_STOP steps= 15 goal=11/16 req=2 att=3 groups=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2, 3, 4, 9, 11]] cbs_ms=22072.983 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh16a.json                SEL_PA6_DEFER r1 SUCCESS   steps= 24 goal=16/16 req=4 att=5 groups=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2, 3, 4, 9, 11], [0, 1, 4, 8, 12], [0, 2, 13, 15]] cbs_ms=22076.372 stop=None
+scenario_wh16a.json                SEL_N6_DEFER r1 SUCCESS   steps= 24 goal=16/16 req=4 att=5 groups=[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [2, 3, 4, 9, 11], [0, 1, 4, 8, 12], [0, 2, 13, 15]] cbs_ms=24192.232 stop=None
+scenario_wh16b.json                IL_ONLY      r1 TIMEOUT   steps=160 goal=0/16 req=0 att=0 groups=[] cbs_ms=0 stop=None
+scenario_wh16b.json                SAFETY_ONLY  r1 TIMEOUT   steps=160 goal=0/16 req=0 att=0 groups=[] cbs_ms=0 stop=None
+scenario_wh16b.json                PURE_CBS     r1 SAFE_STOP steps=  0 goal=0/16 req=1 att=1 groups=[] cbs_ms=30107.473 stop=CBS_TIMEOUT
+scenario_wh16b.json                GLOBAL_N2    r1 SAFE_STOP steps=  8 goal=0/16 req=1 att=1 groups=[] cbs_ms=30059.999 stop=CBS_TIMEOUT
+scenario_wh16b.json                GLOBAL_PA6_DEFER r1 SAFE_STOP steps=  8 goal=0/16 req=1 att=1 groups=[] cbs_ms=30064.232 stop=CBS_TIMEOUT
+scenario_wh16b.json                SEL_N2       r1 SAFE_STOP steps=  2 goal=0/16 req=1 att=1 groups=[] cbs_ms=19610.899 stop=CBS_TIMEOUT
+scenario_wh16b.json                SEL_PA6_DEFER r1 SAFE_STOP steps=  2 goal=0/16 req=1 att=1 groups=[] cbs_ms=19611.727 stop=CBS_TIMEOUT
+scenario_wh16b.json                SEL_N6_DEFER r1 SAFE_STOP steps=  2 goal=0/16 req=1 att=1 groups=[] cbs_ms=19570.643 stop=CBS_TIMEOUT

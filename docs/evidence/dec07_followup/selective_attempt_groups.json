@@ -1,0 +1,621 @@
+[
+ {
+  "batch": "F2_compare_n2_n4_n8",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "n": 2,
+  "variant": "SEL_N2",
+  "termination": "SUCCESS",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 5,
+    "level": "G",
+    "group_size": 2,
+    "status": "success",
+    "latency_ms": 385.0,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   }
+  ]
+ },
+ {
+  "batch": "F2_compare_n2_n4_n8",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "n": 2,
+  "variant": "SEL_PA6_DEFER",
+  "termination": "SUCCESS",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 5,
+    "level": "G",
+    "group_size": 2,
+    "status": "success",
+    "latency_ms": 370.3,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   }
+  ]
+ },
+ {
+  "batch": "F2_compare_n2_n4_n8",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "n": 2,
+  "variant": "SEL_N6_DEFER",
+  "termination": "SUCCESS",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 5,
+    "level": "G",
+    "group_size": 2,
+    "status": "success",
+    "latency_ms": 372.6,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   }
+  ]
+ },
+ {
+  "batch": "F2_compare_n2_n4_n8",
+  "scenario": "scenario_bottleneck_n4.json",
+  "n": 4,
+  "variant": "SEL_N2",
+  "termination": "SUCCESS",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 2,
+    "level": "G",
+    "group_size": 4,
+    "status": "success",
+    "latency_ms": 2182.9,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   },
+   {
+    "req": 2,
+    "t": 7,
+    "level": "G",
+    "group_size": 4,
+    "status": "success",
+    "latency_ms": 352.7,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   }
+  ]
+ },
+ {
+  "batch": "F2_compare_n2_n4_n8",
+  "scenario": "scenario_bottleneck_n4.json",
+  "n": 4,
+  "variant": "SEL_PA6_DEFER",
+  "termination": "SUCCESS",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 2,
+    "level": "G",
+    "group_size": 4,
+    "status": "success",
+    "latency_ms": 2287.8,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   },
+   {
+    "req": 2,
+    "t": 7,
+    "level": "G",
+    "group_size": 4,
+    "status": "success",
+    "latency_ms": 374.2,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   }
+  ]
+ },
+ {
+  "batch": "F2_compare_n2_n4_n8",
+  "scenario": "scenario_bottleneck_n4.json",
+  "n": 4,
+  "variant": "SEL_N6_DEFER",
+  "termination": "SUCCESS",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 2,
+    "level": "G",
+    "group_size": 4,
+    "status": "success",
+    "latency_ms": 2296.6,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   },
+   {
+    "req": 2,
+    "t": 7,
+    "level": "G",
+    "group_size": 4,
+    "status": "success",
+    "latency_ms": 388.4,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   }
+  ]
+ },
+ {
+  "batch": "F2_compare_n2_n4_n8",
+  "scenario": "scenario_wh8a_9x8.json",
+  "n": 8,
+  "variant": "SEL_N2",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 4,
+    "level": "L0",
+    "group_size": 3,
+    "status": "success",
+    "latency_ms": 434.5,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   },
+   {
+    "req": 2,
+    "t": 12,
+    "level": "L1",
+    "group_size": 3,
+    "status": "success",
+    "latency_ms": 257.1,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L1"
+   }
+  ]
+ },
+ {
+  "batch": "F2_compare_n2_n4_n8",
+  "scenario": "scenario_wh8a_9x8.json",
+  "n": 8,
+  "variant": "SEL_PA6_DEFER",
+  "termination": "SUCCESS",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 4,
+    "level": "L0",
+    "group_size": 3,
+    "status": "success",
+    "latency_ms": 441.9,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   },
+   {
+    "req": 2,
+    "t": 12,
+    "level": "L1",
+    "group_size": 3,
+    "status": "success",
+    "latency_ms": 283.2,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L1"
+   },
+   {
+    "req": 3,
+    "t": 17,
+    "level": "L0",
+    "group_size": 2,
+    "status": "success",
+    "latency_ms": 269.1,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   },
+   {
+    "req": 4,
+    "t": 22,
+    "level": "L0",
+    "group_size": 2,
+    "status": "success",
+    "latency_ms": 277.1,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   }
+  ]
+ },
+ {
+  "batch": "F2_compare_n2_n4_n8",
+  "scenario": "scenario_wh8a_9x8.json",
+  "n": 8,
+  "variant": "SEL_N6_DEFER",
+  "termination": "SUCCESS",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 4,
+    "level": "L0",
+    "group_size": 3,
+    "status": "success",
+    "latency_ms": 475.3,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   },
+   {
+    "req": 2,
+    "t": 12,
+    "level": "L1",
+    "group_size": 3,
+    "status": "success",
+    "latency_ms": 256.1,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L1"
+   },
+   {
+    "req": 3,
+    "t": 17,
+    "level": "L0",
+    "group_size": 2,
+    "status": "success",
+    "latency_ms": 289.9,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   },
+   {
+    "req": 4,
+    "t": 22,
+    "level": "L0",
+    "group_size": 2,
+    "status": "success",
+    "latency_ms": 259.1,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   }
+  ]
+ },
+ {
+  "batch": "F3_scale_n16",
+  "scenario": "scenario_wh16a.json",
+  "n": 16,
+  "variant": "SEL_N2",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 4,
+    "level": "L0",
+    "group_size": 14,
+    "status": "timeout",
+    "latency_ms": 9559.4,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:G"
+   },
+   {
+    "req": 1,
+    "t": 4,
+    "level": "G",
+    "group_size": 16,
+    "status": "success",
+    "latency_ms": 12083.2,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   },
+   {
+    "req": 2,
+    "t": 10,
+    "level": "L0",
+    "group_size": 5,
+    "status": "success",
+    "latency_ms": 430.3,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   }
+  ]
+ },
+ {
+  "batch": "F3_scale_n16",
+  "scenario": "scenario_wh16a.json",
+  "n": 16,
+  "variant": "SEL_PA6_DEFER",
+  "termination": "SUCCESS",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 4,
+    "level": "L0",
+    "group_size": 14,
+    "status": "timeout",
+    "latency_ms": 9590.1,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:G"
+   },
+   {
+    "req": 1,
+    "t": 4,
+    "level": "G",
+    "group_size": 16,
+    "status": "success",
+    "latency_ms": 11250.5,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   },
+   {
+    "req": 2,
+    "t": 10,
+    "level": "L0",
+    "group_size": 5,
+    "status": "success",
+    "latency_ms": 388.0,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   },
+   {
+    "req": 3,
+    "t": 15,
+    "level": "L0",
+    "group_size": 5,
+    "status": "success",
+    "latency_ms": 545.7,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   },
+   {
+    "req": 4,
+    "t": 20,
+    "level": "L0",
+    "group_size": 4,
+    "status": "success",
+    "latency_ms": 302.1,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   }
+  ]
+ },
+ {
+  "batch": "F3_scale_n16",
+  "scenario": "scenario_wh16a.json",
+  "n": 16,
+  "variant": "SEL_N6_DEFER",
+  "termination": "SUCCESS",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 4,
+    "level": "L0",
+    "group_size": 14,
+    "status": "timeout",
+    "latency_ms": 9597.3,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:G"
+   },
+   {
+    "req": 1,
+    "t": 4,
+    "level": "G",
+    "group_size": 16,
+    "status": "success",
+    "latency_ms": 13525.3,
+    "timeout_ms": 20000.0,
+    "outcome": "EXECUTE:G"
+   },
+   {
+    "req": 2,
+    "t": 10,
+    "level": "L0",
+    "group_size": 5,
+    "status": "success",
+    "latency_ms": 362.1,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   },
+   {
+    "req": 3,
+    "t": 15,
+    "level": "L0",
+    "group_size": 5,
+    "status": "success",
+    "latency_ms": 372.0,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   },
+   {
+    "req": 4,
+    "t": 20,
+    "level": "L0",
+    "group_size": 4,
+    "status": "success",
+    "latency_ms": 335.5,
+    "timeout_ms": 10000.0,
+    "outcome": "EXECUTE:L0"
+   }
+  ]
+ },
+ {
+  "batch": "F3_scale_n16",
+  "scenario": "scenario_wh16b.json",
+  "n": 16,
+  "variant": "SEL_N2",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 2,
+    "level": "G",
+    "group_size": 16,
+    "status": "timeout",
+    "latency_ms": 19610.9,
+    "timeout_ms": 20000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   }
+  ]
+ },
+ {
+  "batch": "F3_scale_n16",
+  "scenario": "scenario_wh16b.json",
+  "n": 16,
+  "variant": "SEL_PA6_DEFER",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 2,
+    "level": "G",
+    "group_size": 16,
+    "status": "timeout",
+    "latency_ms": 19611.7,
+    "timeout_ms": 20000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   }
+  ]
+ },
+ {
+  "batch": "F3_scale_n16",
+  "scenario": "scenario_wh16b.json",
+  "n": 16,
+  "variant": "SEL_N6_DEFER",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 2,
+    "level": "G",
+    "group_size": 16,
+    "status": "timeout",
+    "latency_ms": 19570.6,
+    "timeout_ms": 20000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   }
+  ]
+ },
+ {
+  "batch": "F4_scale_n32",
+  "scenario": "scenario_wh32a.json",
+  "n": 32,
+  "variant": "SEL_N2",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 5,
+    "level": "L0",
+    "group_size": 30,
+    "status": "timeout",
+    "latency_ms": 9664.0,
+    "timeout_ms": 10000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   },
+   {
+    "req": 1,
+    "t": 5,
+    "level": "G",
+    "group_size": 32,
+    "status": "timeout",
+    "latency_ms": 19658.5,
+    "timeout_ms": 20000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   }
+  ]
+ },
+ {
+  "batch": "F4_scale_n32",
+  "scenario": "scenario_wh32a.json",
+  "n": 32,
+  "variant": "SEL_PA6_DEFER",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 5,
+    "level": "L0",
+    "group_size": 30,
+    "status": "timeout",
+    "latency_ms": 9615.3,
+    "timeout_ms": 10000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   },
+   {
+    "req": 1,
+    "t": 5,
+    "level": "G",
+    "group_size": 32,
+    "status": "timeout",
+    "latency_ms": 19648.9,
+    "timeout_ms": 20000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   }
+  ]
+ },
+ {
+  "batch": "F4_scale_n32",
+  "scenario": "scenario_wh32b.json",
+  "n": 32,
+  "variant": "SEL_N2",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 2,
+    "level": "G",
+    "group_size": 32,
+    "status": "timeout",
+    "latency_ms": 19653.4,
+    "timeout_ms": 20000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   }
+  ]
+ },
+ {
+  "batch": "F4_scale_n32",
+  "scenario": "scenario_wh32b.json",
+  "n": 32,
+  "variant": "SEL_PA6_DEFER",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 2,
+    "level": "G",
+    "group_size": 32,
+    "status": "timeout",
+    "latency_ms": 19637.5,
+    "timeout_ms": 20000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   }
+  ]
+ },
+ {
+  "batch": "F5_stress_n64",
+  "scenario": "scenario_wh64a.json",
+  "n": 64,
+  "variant": "SEL_N2",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 4,
+    "level": "G",
+    "group_size": 64,
+    "status": "timeout",
+    "latency_ms": 19690.2,
+    "timeout_ms": 20000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   }
+  ]
+ },
+ {
+  "batch": "F5_stress_n64",
+  "scenario": "scenario_wh64a.json",
+  "n": 64,
+  "variant": "SEL_PA6_DEFER",
+  "termination": "SAFE_STOP",
+  "attempts": [
+   {
+    "req": 1,
+    "t": 4,
+    "level": "G",
+    "group_size": 64,
+    "status": "timeout",
+    "latency_ms": 19686.6,
+    "timeout_ms": 20000.0,
+    "outcome": "SAFE_STOP:LADDER_EXHAUSTED:CBS_TIMEOUT"
+   }
+  ]
+ }
+]

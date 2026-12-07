@@ -1,0 +1,6557 @@
+[
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N2",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202841_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 6,
+  "goal_ratio": 0.75,
+  "steps": 17,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 6,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 14,
+  "wait_count": 44,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 2,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1123.586,
+  "episode_wall_ms": 6514.0,
+  "replanned_agents_per_request": [
+   3,
+   3
+  ],
+  "replanned_ratio_mean": 0.375,
+  "agents_sum_over_attempts": 6,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1"
+  ],
+  "max_cbs_calls_applied": 2,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N3",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202844_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1244.107,
+  "episode_wall_ms": 1728.8,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 3,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N4",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202846_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1171.785,
+  "episode_wall_ms": 1694.3,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 4,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N6",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202847_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1257.215,
+  "episode_wall_ms": 1769.5,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N8",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202849_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1197.902,
+  "episode_wall_ms": 2416.1,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA6",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202852_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1150.151,
+  "episode_wall_ms": 1650.9,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA8",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202853_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1099.154,
+  "episode_wall_ms": 1679.0,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N2_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202855_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 6,
+  "goal_ratio": 0.75,
+  "steps": 17,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 6,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 14,
+  "wait_count": 44,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 2,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 903.513,
+  "episode_wall_ms": 1406.0,
+  "replanned_agents_per_request": [
+   3,
+   3
+  ],
+  "replanned_ratio_mean": 0.375,
+  "agents_sum_over_attempts": 6,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1"
+  ],
+  "max_cbs_calls_applied": 2,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N3_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202857_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1394.728,
+  "episode_wall_ms": 2385.8,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 3,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N4_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202859_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1502.959,
+  "episode_wall_ms": 1990.5,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 4,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N6_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202901_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1508.663,
+  "episode_wall_ms": 2065.1,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N8_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202903_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1522.137,
+  "episode_wall_ms": 2033.2,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA6_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202905_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1504.282,
+  "episode_wall_ms": 2005.7,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 22,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 3,
+    "potential": 3,
+    "best_potential_before": 5,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     4
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA8_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261207_202907_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1438.603,
+  "episode_wall_ms": 1985.4,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 22,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 3,
+    "potential": 3,
+    "best_potential_before": 5,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     4
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N2",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 1,
+  "run_id": "20261207_202909_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 883.711,
+  "episode_wall_ms": 1428.9,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 2,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N3",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 1,
+  "run_id": "20261207_202911_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 802.903,
+  "episode_wall_ms": 1368.9,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 3,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N4",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 1,
+  "run_id": "20261207_202912_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 779.906,
+  "episode_wall_ms": 1360.9,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 4,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N6",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 1,
+  "run_id": "20261207_202913_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 934.142,
+  "episode_wall_ms": 1447.1,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N8",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 1,
+  "run_id": "20261207_202915_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 885.65,
+  "episode_wall_ms": 1371.9,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_PA6",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 1,
+  "run_id": "20261207_202916_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 822.238,
+  "episode_wall_ms": 1410.1,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 10,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 31,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 7,
+    "best_potential_before": 31,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      1,
+      2
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_PA8",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 1,
+  "run_id": "20261207_202918_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 840.174,
+  "episode_wall_ms": 1414.0,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 10,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 31,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 7,
+    "best_potential_before": 31,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      1,
+      2
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N6_DEFER",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 1,
+  "run_id": "20261207_202919_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 1135.545,
+  "episode_wall_ms": 2492.1,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_PA6_DEFER",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 1,
+  "run_id": "20261207_202922_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 845.572,
+  "episode_wall_ms": 1330.6,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 10,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 31,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 7,
+    "best_potential_before": 31,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      1,
+      2
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N2",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202923_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 6,
+  "goal_ratio": 0.75,
+  "steps": 17,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 6,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 14,
+  "wait_count": 44,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 2,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 880.93,
+  "episode_wall_ms": 1423.2,
+  "replanned_agents_per_request": [
+   3,
+   3
+  ],
+  "replanned_ratio_mean": 0.375,
+  "agents_sum_over_attempts": 6,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1"
+  ],
+  "max_cbs_calls_applied": 2,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N3",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202924_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1518.075,
+  "episode_wall_ms": 2732.0,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 3,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N4",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202927_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1106.883,
+  "episode_wall_ms": 1627.9,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 4,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N6",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202929_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1163.147,
+  "episode_wall_ms": 1697.6,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N8",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202930_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1130.874,
+  "episode_wall_ms": 1626.2,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA6",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202932_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1209.847,
+  "episode_wall_ms": 1696.7,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA8",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202934_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1179.597,
+  "episode_wall_ms": 1734.9,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N2_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202936_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 6,
+  "goal_ratio": 0.75,
+  "steps": 17,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 6,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 14,
+  "wait_count": 44,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 2,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 859.71,
+  "episode_wall_ms": 1345.2,
+  "replanned_agents_per_request": [
+   3,
+   3
+  ],
+  "replanned_ratio_mean": 0.375,
+  "agents_sum_over_attempts": 6,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1"
+  ],
+  "max_cbs_calls_applied": 2,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N3_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202937_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1200.761,
+  "episode_wall_ms": 1764.3,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 3,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N4_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202939_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1557.261,
+  "episode_wall_ms": 2095.8,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 4,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N6_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202941_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1424.659,
+  "episode_wall_ms": 1944.1,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N8_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202943_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1605.235,
+  "episode_wall_ms": 2185.6,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA6_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202945_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1590.927,
+  "episode_wall_ms": 2108.9,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 22,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 3,
+    "potential": 3,
+    "best_potential_before": 5,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     4
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA8_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 2,
+  "run_id": "20261207_202947_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1654.856,
+  "episode_wall_ms": 2222.6,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 22,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 3,
+    "potential": 3,
+    "best_potential_before": 5,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     4
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N2",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 2,
+  "run_id": "20261207_202949_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 796.037,
+  "episode_wall_ms": 1335.0,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 2,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N3",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 2,
+  "run_id": "20261207_202951_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 850.783,
+  "episode_wall_ms": 1405.1,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 3,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N4",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 2,
+  "run_id": "20261207_202952_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 820.393,
+  "episode_wall_ms": 1352.7,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 4,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N6",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 2,
+  "run_id": "20261207_202954_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 785.178,
+  "episode_wall_ms": 1315.6,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N8",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 2,
+  "run_id": "20261207_202955_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 807.735,
+  "episode_wall_ms": 1378.1,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_PA6",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 2,
+  "run_id": "20261207_202956_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 822.945,
+  "episode_wall_ms": 1306.4,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 10,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 31,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 7,
+    "best_potential_before": 31,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      1,
+      2
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_PA8",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 2,
+  "run_id": "20261207_202958_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 818.462,
+  "episode_wall_ms": 1397.8,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 10,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 31,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 7,
+    "best_potential_before": 31,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      1,
+      2
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N6_DEFER",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 2,
+  "run_id": "20261207_202959_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 838.581,
+  "episode_wall_ms": 1329.3,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_PA6_DEFER",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 2,
+  "run_id": "20261207_203000_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 854.393,
+  "episode_wall_ms": 1382.6,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 10,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 31,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 7,
+    "best_potential_before": 31,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      1,
+      2
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N2",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203002_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 6,
+  "goal_ratio": 0.75,
+  "steps": 17,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 6,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 14,
+  "wait_count": 44,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 2,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 824.888,
+  "episode_wall_ms": 1454.5,
+  "replanned_agents_per_request": [
+   3,
+   3
+  ],
+  "replanned_ratio_mean": 0.375,
+  "agents_sum_over_attempts": 6,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1"
+  ],
+  "max_cbs_calls_applied": 2,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N3",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203003_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1359.634,
+  "episode_wall_ms": 2654.4,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 3,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N4",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203006_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1204.442,
+  "episode_wall_ms": 1709.6,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 4,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N6",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203008_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1503.422,
+  "episode_wall_ms": 2585.1,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N8",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203010_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1216.542,
+  "episode_wall_ms": 1727.2,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA6",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203012_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1158.284,
+  "episode_wall_ms": 1543.9,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA8",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203014_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_COOLDOWN_ACTIVE",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1220.089,
+  "episode_wall_ms": 1752.2,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N2_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203015_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 6,
+  "goal_ratio": 0.75,
+  "steps": 17,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 6,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 14,
+  "wait_count": 44,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 2,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 855.587,
+  "episode_wall_ms": 1317.8,
+  "replanned_agents_per_request": [
+   3,
+   3
+  ],
+  "replanned_ratio_mean": 0.375,
+  "agents_sum_over_attempts": 6,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1"
+  ],
+  "max_cbs_calls_applied": 2,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N3_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203017_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SAFE_STOP",
+  "stop_reason": "RECALL_LIMIT_EXCEEDED",
+  "success": false,
+  "agents_at_goal": 7,
+  "goal_ratio": 0.875,
+  "steps": 21,
+  "makespan_success_only": null,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 7,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 15,
+  "wait_count": 71,
+  "cbs_requests": 3,
+  "cbs_requests_accepted": 3,
+  "solver_attempts": 3,
+  "solver_attempts_success": 3,
+  "subset_attempts": 3,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1438.485,
+  "episode_wall_ms": 2376.4,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2
+  ],
+  "replanned_ratio_mean": 0.3333,
+  "agents_sum_over_attempts": 8,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 3,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N4_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203019_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1586.509,
+  "episode_wall_ms": 2264.2,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 4,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N6_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203021_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1502.729,
+  "episode_wall_ms": 2098.4,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_N8_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203024_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1663.758,
+  "episode_wall_ms": 2249.9,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA6_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203026_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 2083.028,
+  "episode_wall_ms": 2875.9,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 22,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 3,
+    "potential": 3,
+    "best_potential_before": 5,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     4
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "SEL_PA8_DEFER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 3,
+  "run_id": "20261207_203029_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 25,
+  "makespan_success_only": 25,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 8,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 16,
+  "wait_count": 99,
+  "cbs_requests": 4,
+  "cbs_requests_accepted": 4,
+  "solver_attempts": 4,
+  "solver_attempts_success": 4,
+  "subset_attempts": 4,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1539.949,
+  "episode_wall_ms": 2067.4,
+  "replanned_agents_per_request": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "replanned_ratio_mean": 0.3125,
+  "agents_sum_over_attempts": 10,
+  "executed_groups": [
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "attempt_levels": [
+   "L0",
+   "L1",
+   "L0",
+   "L0"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": true,
+  "deferred_triggers": 1,
+  "guard_evaluations": [
+   {
+    "t": 4,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 55,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      2,
+      5
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 12,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 15,
+    "best_potential_before": 55,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [
+     7
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      1,
+      3
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 2,
+    "potential": 5,
+    "best_potential_before": 15,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      4,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 22,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 3,
+    "potential": 3,
+    "best_potential_before": 5,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "new_at_goal": [
+     4
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N2",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 3,
+  "run_id": "20261207_203031_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 818.005,
+  "episode_wall_ms": 1395.7,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 2,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N3",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 3,
+  "run_id": "20261207_203032_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 849.911,
+  "episode_wall_ms": 1394.7,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 3,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N4",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 3,
+  "run_id": "20261207_203034_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 781.433,
+  "episode_wall_ms": 1292.4,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 4,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N6",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 3,
+  "run_id": "20261207_203035_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 811.768,
+  "episode_wall_ms": 1373.5,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N8",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 3,
+  "run_id": "20261207_203036_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 911.155,
+  "episode_wall_ms": 1441.2,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_PA6",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 3,
+  "run_id": "20261207_203038_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 774.454,
+  "episode_wall_ms": 1280.7,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 10,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 31,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 7,
+    "best_potential_before": 31,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      1,
+      2
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_PA8",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 3,
+  "run_id": "20261207_203039_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 860.151,
+  "episode_wall_ms": 1337.6,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 8,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": false,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 10,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 31,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 7,
+    "best_potential_before": 31,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      1,
+      2
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_N6_DEFER",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 3,
+  "run_id": "20261207_203040_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 903.307,
+  "episode_wall_ms": 1427.0,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": null,
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": null
+ },
+ {
+  "scenario": "scenario_wh8a_9x8.json",
+  "num_agents": 8,
+  "variant": "GLOBAL_PA6_DEFER",
+  "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+  "repeat": 3,
+  "run_id": "20261207_203042_wh8a_9x8_GLOBAL_HYBRID_DEV_H3_REARM",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 8,
+  "goal_ratio": 1.0,
+  "steps": 21,
+  "makespan_success_only": 21,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 20,
+  "blocked_edge_conflicts": 2,
+  "blocked_agent_steps": 32,
+  "wait_count": 51,
+  "cbs_requests": 2,
+  "cbs_requests_accepted": 2,
+  "solver_attempts": 2,
+  "solver_attempts_success": 2,
+  "subset_attempts": 0,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 2,
+  "cbs_latency_ms_total": 1146.526,
+  "episode_wall_ms": 2230.9,
+  "replanned_agents_per_request": [
+   8,
+   8
+  ],
+  "replanned_ratio_mean": 1.0,
+  "agents_sum_over_attempts": 16,
+  "executed_groups": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "attempt_levels": [
+   "G",
+   "G"
+  ],
+  "max_cbs_calls_applied": 6,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2
+  },
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 10,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 31,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [
+     7
+    ],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   },
+   {
+    "t": 17,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 1,
+    "potential": 7,
+    "best_potential_before": 31,
+    "progress": true,
+    "first_call": false,
+    "no_progress_streak_before": 1,
+    "no_progress_streak_after": 0,
+    "at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "new_at_goal": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_FULL_REPEAT",
+     [
+      1,
+      2
+     ]
+    ],
+    "event_calls_before": 0,
+    "refusal": null
+   }
+  ]
+ }
+]

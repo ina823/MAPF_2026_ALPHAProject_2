@@ -1,0 +1,14 @@
+scenario_wh32a.json                IL_ONLY      r1 TIMEOUT   steps=160 goal=2/32 req=0 att=0 groups=[] cbs_ms=0 stop=None
+scenario_wh32a.json                SAFETY_ONLY  r1 TIMEOUT   steps=160 goal=2/32 req=0 att=0 groups=[] cbs_ms=0 stop=None
+scenario_wh32a.json                PURE_CBS     r1 SAFE_STOP steps=  0 goal=0/32 req=1 att=1 groups=[] cbs_ms=30144.364 stop=CBS_TIMEOUT
+scenario_wh32a.json                GLOBAL_N2    r1 SAFE_STOP steps= 15 goal=2/32 req=1 att=1 groups=[] cbs_ms=30106.728 stop=CBS_TIMEOUT
+scenario_wh32a.json                GLOBAL_PA6_DEFER r1 SAFE_STOP steps= 15 goal=2/32 req=1 att=1 groups=[] cbs_ms=30118.69 stop=CBS_TIMEOUT
+scenario_wh32a.json                SEL_N2       r1 SAFE_STOP steps=  5 goal=0/32 req=1 att=2 groups=[] cbs_ms=29322.496 stop=CBS_TIMEOUT
+scenario_wh32a.json                SEL_PA6_DEFER r1 SAFE_STOP steps=  5 goal=0/32 req=1 att=2 groups=[] cbs_ms=29264.189 stop=CBS_TIMEOUT
+scenario_wh32b.json                IL_ONLY      r1 TIMEOUT   steps=160 goal=0/32 req=0 att=0 groups=[] cbs_ms=0 stop=None
+scenario_wh32b.json                SAFETY_ONLY  r1 TIMEOUT   steps=160 goal=0/32 req=0 att=0 groups=[] cbs_ms=0 stop=None
+scenario_wh32b.json                PURE_CBS     r1 SAFE_STOP steps=  0 goal=0/32 req=1 att=1 groups=[] cbs_ms=30155.781 stop=CBS_TIMEOUT
+scenario_wh32b.json                GLOBAL_N2    r1 SAFE_STOP steps=  5 goal=0/32 req=1 att=1 groups=[] cbs_ms=30142.652 stop=CBS_TIMEOUT
+scenario_wh32b.json                GLOBAL_PA6_DEFER r1 SAFE_STOP steps=  5 goal=0/32 req=1 att=1 groups=[] cbs_ms=30119.842 stop=CBS_TIMEOUT
+scenario_wh32b.json                SEL_N2       r1 SAFE_STOP steps=  2 goal=0/32 req=1 att=1 groups=[] cbs_ms=19653.421 stop=CBS_TIMEOUT
+scenario_wh32b.json                SEL_PA6_DEFER r1 SAFE_STOP steps=  2 goal=0/32 req=1 att=1 groups=[] cbs_ms=19637.466 stop=CBS_TIMEOUT

@@ -1,0 +1,6911 @@
+[
+ {
+  "n_agents": 2,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   1
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   0,
+   1
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203057_corridor_bay_n2_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 2,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   1
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   0,
+   1
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203103_corridor_bay_n2_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 2,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   1
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   0,
+   1
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203109_corridor_bay_n2_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "contest": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203123_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 3,
+   "swap": 1
+  },
+  "edges_total": 6,
+  "components_ge2_sizes": [
+   4
+  ],
+  "groups_sizes": [
+   4
+  ],
+  "n_groups": 1,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4
+  ],
+  "counterfactual_scc_groups": [
+   4
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203123_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 7,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "contest": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203143_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 3,
+   "swap": 1
+  },
+  "edges_total": 6,
+  "components_ge2_sizes": [
+   4
+  ],
+  "groups_sizes": [
+   4
+  ],
+  "n_groups": 1,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4
+  ],
+  "counterfactual_scc_groups": [
+   4
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203143_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 7,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "contest": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203204_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 3,
+   "swap": 1
+  },
+  "edges_total": 6,
+  "components_ge2_sizes": [
+   4
+  ],
+  "groups_sizes": [
+   4
+  ],
+  "n_groups": 1,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4
+  ],
+  "counterfactual_scc_groups": [
+   4
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203204_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 7,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 8,
+  "blocked": 3,
+  "blocked_ids": [
+   1,
+   2,
+   5
+  ],
+  "wfg_nodes_in_edges": 3,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   3
+  ],
+  "groups_sizes": [
+   3
+  ],
+  "n_groups": 1,
+  "L0_size": 3,
+  "L0": [
+   1,
+   2,
+   5
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 3,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203221_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   5
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     1,
+     2,
+     5
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 7,
+  "blocked": 2,
+  "blocked_ids": [
+   1,
+   3
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   1,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_BLOCKED",
+  "L0_goal_blocked": [
+   3
+  ],
+  "L0_unreachable": [
+   3
+  ],
+  "L1_size": 3,
+  "L1_added": [
+   0
+  ],
+  "L1_viable": true,
+  "L1_skip": "",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203221_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 12,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   1,
+   3
+  ],
+  "logged_attempts": [
+   [
+    "L1",
+    [
+     0,
+     1,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 3,
+  "blocked": 2,
+  "blocked_ids": [
+   4,
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "swap": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   4,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203221_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 17,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "RECALL_LIMIT_EXCEEDED",
+  "partial_trigger_group": [
+   4,
+   6
+  ],
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 8,
+  "movers": 8,
+  "blocked": 3,
+  "blocked_ids": [
+   1,
+   2,
+   5
+  ],
+  "wfg_nodes_in_edges": 3,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   3
+  ],
+  "groups_sizes": [
+   3
+  ],
+  "n_groups": 1,
+  "L0_size": 3,
+  "L0": [
+   1,
+   2,
+   5
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 3,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203231_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   5
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     1,
+     2,
+     5
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 7,
+  "blocked": 2,
+  "blocked_ids": [
+   1,
+   3
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   1,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_BLOCKED",
+  "L0_goal_blocked": [
+   3
+  ],
+  "L0_unreachable": [
+   3
+  ],
+  "L1_size": 3,
+  "L1_added": [
+   0
+  ],
+  "L1_viable": true,
+  "L1_skip": "",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203231_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 12,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   1,
+   3
+  ],
+  "logged_attempts": [
+   [
+    "L1",
+    [
+     0,
+     1,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 3,
+  "blocked": 2,
+  "blocked_ids": [
+   4,
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "swap": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   4,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203231_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 17,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "RECALL_LIMIT_EXCEEDED",
+  "partial_trigger_group": [
+   4,
+   6
+  ],
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 8,
+  "movers": 8,
+  "blocked": 3,
+  "blocked_ids": [
+   1,
+   2,
+   5
+  ],
+  "wfg_nodes_in_edges": 3,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   3
+  ],
+  "groups_sizes": [
+   3
+  ],
+  "n_groups": 1,
+  "L0_size": 3,
+  "L0": [
+   1,
+   2,
+   5
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 3,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203241_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   5
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     1,
+     2,
+     5
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 7,
+  "blocked": 2,
+  "blocked_ids": [
+   1,
+   3
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   1,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_BLOCKED",
+  "L0_goal_blocked": [
+   3
+  ],
+  "L0_unreachable": [
+   3
+  ],
+  "L1_size": 3,
+  "L1_added": [
+   0
+  ],
+  "L1_viable": true,
+  "L1_skip": "",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203241_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 12,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   1,
+   3
+  ],
+  "logged_attempts": [
+   [
+    "L1",
+    [
+     0,
+     1,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 3,
+  "blocked": 2,
+  "blocked_ids": [
+   4,
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "swap": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   4,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203241_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 17,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "RECALL_LIMIT_EXCEEDED",
+  "partial_trigger_group": [
+   4,
+   6
+  ],
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 2,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   1
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   0,
+   1
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203059_corridor_bay_n2_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 2,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   1
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   0,
+   1
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203104_corridor_bay_n2_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 2,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   1
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   0,
+   1
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203111_corridor_bay_n2_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "contest": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203129_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 3,
+   "swap": 1
+  },
+  "edges_total": 6,
+  "components_ge2_sizes": [
+   4
+  ],
+  "groups_sizes": [
+   4
+  ],
+  "n_groups": 1,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4
+  ],
+  "counterfactual_scc_groups": [
+   4
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203129_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 7,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "contest": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203149_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 3,
+   "swap": 1
+  },
+  "edges_total": 6,
+  "components_ge2_sizes": [
+   4
+  ],
+  "groups_sizes": [
+   4
+  ],
+  "n_groups": 1,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4
+  ],
+  "counterfactual_scc_groups": [
+   4
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203149_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 7,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "contest": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203210_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 3,
+   "swap": 1
+  },
+  "edges_total": 6,
+  "components_ge2_sizes": [
+   4
+  ],
+  "groups_sizes": [
+   4
+  ],
+  "n_groups": 1,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4
+  ],
+  "counterfactual_scc_groups": [
+   4
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203210_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 7,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 8,
+  "blocked": 3,
+  "blocked_ids": [
+   1,
+   2,
+   5
+  ],
+  "wfg_nodes_in_edges": 3,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   3
+  ],
+  "groups_sizes": [
+   3
+  ],
+  "n_groups": 1,
+  "L0_size": 3,
+  "L0": [
+   1,
+   2,
+   5
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 3,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203224_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   5
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     1,
+     2,
+     5
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 7,
+  "blocked": 2,
+  "blocked_ids": [
+   1,
+   3
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   1,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_BLOCKED",
+  "L0_goal_blocked": [
+   3
+  ],
+  "L0_unreachable": [
+   3
+  ],
+  "L1_size": 3,
+  "L1_added": [
+   0
+  ],
+  "L1_viable": true,
+  "L1_skip": "",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203224_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 12,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   1,
+   3
+  ],
+  "logged_attempts": [
+   [
+    "L1",
+    [
+     0,
+     1,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 3,
+  "blocked": 2,
+  "blocked_ids": [
+   4,
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "swap": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   4,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203224_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 17,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   4,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     4,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203224_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 21,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "DEFERRED_COOLDOWN",
+  "partial_trigger_group": null,
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203224_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 22,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   5,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     5,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 8,
+  "blocked": 3,
+  "blocked_ids": [
+   1,
+   2,
+   5
+  ],
+  "wfg_nodes_in_edges": 3,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   3
+  ],
+  "groups_sizes": [
+   3
+  ],
+  "n_groups": 1,
+  "L0_size": 3,
+  "L0": [
+   1,
+   2,
+   5
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 3,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203234_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   5
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     1,
+     2,
+     5
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 7,
+  "blocked": 2,
+  "blocked_ids": [
+   1,
+   3
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   1,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_BLOCKED",
+  "L0_goal_blocked": [
+   3
+  ],
+  "L0_unreachable": [
+   3
+  ],
+  "L1_size": 3,
+  "L1_added": [
+   0
+  ],
+  "L1_viable": true,
+  "L1_skip": "",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203234_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 12,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   1,
+   3
+  ],
+  "logged_attempts": [
+   [
+    "L1",
+    [
+     0,
+     1,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 3,
+  "blocked": 2,
+  "blocked_ids": [
+   4,
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "swap": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   4,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203234_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 17,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   4,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     4,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203234_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 21,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "DEFERRED_COOLDOWN",
+  "partial_trigger_group": null,
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203234_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 22,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   5,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     5,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 8,
+  "blocked": 3,
+  "blocked_ids": [
+   1,
+   2,
+   5
+  ],
+  "wfg_nodes_in_edges": 3,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   3
+  ],
+  "groups_sizes": [
+   3
+  ],
+  "n_groups": 1,
+  "L0_size": 3,
+  "L0": [
+   1,
+   2,
+   5
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 3,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203243_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   5
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     1,
+     2,
+     5
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 7,
+  "blocked": 2,
+  "blocked_ids": [
+   1,
+   3
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   1,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_BLOCKED",
+  "L0_goal_blocked": [
+   3
+  ],
+  "L0_unreachable": [
+   3
+  ],
+  "L1_size": 3,
+  "L1_added": [
+   0
+  ],
+  "L1_viable": true,
+  "L1_skip": "",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203243_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 12,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   1,
+   3
+  ],
+  "logged_attempts": [
+   [
+    "L1",
+    [
+     0,
+     1,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 3,
+  "blocked": 2,
+  "blocked_ids": [
+   4,
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "swap": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   4,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203243_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 17,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   4,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     4,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203243_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 21,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "DEFERRED_COOLDOWN",
+  "partial_trigger_group": null,
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203243_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 22,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   5,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     5,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 2,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   1
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   0,
+   1
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203058_corridor_bay_n2_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 2,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   1
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   0,
+   1
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203103_corridor_bay_n2_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 2,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   1
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   0,
+   1
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203110_corridor_bay_n2_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_corridor_bay_n2.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "contest": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203126_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 3,
+   "swap": 1
+  },
+  "edges_total": 6,
+  "components_ge2_sizes": [
+   4
+  ],
+  "groups_sizes": [
+   4
+  ],
+  "n_groups": 1,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4
+  ],
+  "counterfactual_scc_groups": [
+   4
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203126_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 7,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "contest": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203146_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 3,
+   "swap": 1
+  },
+  "edges_total": 6,
+  "components_ge2_sizes": [
+   4
+  ],
+  "groups_sizes": [
+   4
+  ],
+  "n_groups": 1,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4
+  ],
+  "counterfactual_scc_groups": [
+   4
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203146_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 7,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "contest": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203207_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 4,
+  "movers": 4,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 3,
+   "swap": 1
+  },
+  "edges_total": 6,
+  "components_ge2_sizes": [
+   4
+  ],
+  "groups_sizes": [
+   4
+  ],
+  "n_groups": 1,
+  "L0_size": 4,
+  "L0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4
+  ],
+  "counterfactual_scc_groups": [
+   4
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203207_bottleneck_n4_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_bottleneck_n4.json",
+  "t": 7,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 8,
+  "blocked": 3,
+  "blocked_ids": [
+   1,
+   2,
+   5
+  ],
+  "wfg_nodes_in_edges": 3,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   3
+  ],
+  "groups_sizes": [
+   3
+  ],
+  "n_groups": 1,
+  "L0_size": 3,
+  "L0": [
+   1,
+   2,
+   5
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 3,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203222_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   5
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     1,
+     2,
+     5
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 7,
+  "blocked": 2,
+  "blocked_ids": [
+   1,
+   3
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   1,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_BLOCKED",
+  "L0_goal_blocked": [
+   3
+  ],
+  "L0_unreachable": [
+   3
+  ],
+  "L1_size": 3,
+  "L1_added": [
+   0
+  ],
+  "L1_viable": true,
+  "L1_skip": "",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203222_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 12,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   1,
+   3
+  ],
+  "logged_attempts": [
+   [
+    "L1",
+    [
+     0,
+     1,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 3,
+  "blocked": 2,
+  "blocked_ids": [
+   4,
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "swap": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   4,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203222_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 17,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   4,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     4,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203222_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 21,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "DEFERRED_COOLDOWN",
+  "partial_trigger_group": null,
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203222_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 22,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   5,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     5,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 8,
+  "blocked": 3,
+  "blocked_ids": [
+   1,
+   2,
+   5
+  ],
+  "wfg_nodes_in_edges": 3,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   3
+  ],
+  "groups_sizes": [
+   3
+  ],
+  "n_groups": 1,
+  "L0_size": 3,
+  "L0": [
+   1,
+   2,
+   5
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 3,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203232_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   5
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     1,
+     2,
+     5
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 7,
+  "blocked": 2,
+  "blocked_ids": [
+   1,
+   3
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   1,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_BLOCKED",
+  "L0_goal_blocked": [
+   3
+  ],
+  "L0_unreachable": [
+   3
+  ],
+  "L1_size": 3,
+  "L1_added": [
+   0
+  ],
+  "L1_viable": true,
+  "L1_skip": "",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203232_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 12,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   1,
+   3
+  ],
+  "logged_attempts": [
+   [
+    "L1",
+    [
+     0,
+     1,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 3,
+  "blocked": 2,
+  "blocked_ids": [
+   4,
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "swap": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   4,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203232_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 17,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   4,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     4,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203232_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 21,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "DEFERRED_COOLDOWN",
+  "partial_trigger_group": null,
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203232_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 22,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   5,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     5,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 8,
+  "blocked": 3,
+  "blocked_ids": [
+   1,
+   2,
+   5
+  ],
+  "wfg_nodes_in_edges": 3,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   3
+  ],
+  "groups_sizes": [
+   3
+  ],
+  "n_groups": 1,
+  "L0_size": 3,
+  "L0": [
+   1,
+   2,
+   5
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 3,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203242_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   5
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     1,
+     2,
+     5
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 7,
+  "blocked": 2,
+  "blocked_ids": [
+   1,
+   3
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "contest": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   1,
+   3
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_BLOCKED",
+  "L0_goal_blocked": [
+   3
+  ],
+  "L0_unreachable": [
+   3
+  ],
+  "L1_size": 3,
+  "L1_added": [
+   0
+  ],
+  "L1_viable": true,
+  "L1_skip": "",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203242_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 12,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   1,
+   3
+  ],
+  "logged_attempts": [
+   [
+    "L1",
+    [
+     0,
+     1,
+     3
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 3,
+  "blocked": 2,
+  "blocked_ids": [
+   4,
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "swap": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   4,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 0,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203242_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 17,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   4,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     4,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203242_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 21,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "DEFERRED_COOLDOWN",
+  "partial_trigger_group": null,
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 8,
+  "movers": 1,
+  "blocked": 1,
+  "blocked_ids": [
+   6
+  ],
+  "wfg_nodes_in_edges": 2,
+  "edge_counts": {
+   "occupy": 1
+  },
+  "edges_total": 1,
+  "components_ge2_sizes": [
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   5,
+   6
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F2_compare_n2_n4_n8",
+  "run_id": "20261207_203242_wh8a_9x8_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh8a_9x8.json",
+  "t": 22,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   5,
+   6
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     5,
+     6
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 16,
+  "blocked": 14,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15
+  ],
+  "wfg_nodes_in_edges": 14,
+  "edge_counts": {
+   "contest": 5,
+   "swap": 2,
+   "occupy_moving_occupant": 2
+  },
+  "edges_total": 9,
+  "components_ge2_sizes": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "n_groups": 6,
+  "L0_size": 14,
+  "L0": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 14,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203336_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh16a.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   5,
+   13
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     0,
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15
+    ],
+    "timeout"
+   ],
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 15,
+  "blocked": 5,
+  "blocked_ids": [
+   2,
+   3,
+   4,
+   9,
+   11
+  ],
+  "wfg_nodes_in_edges": 9,
+  "edge_counts": {
+   "occupy_moving_occupant": 3,
+   "contest": 1,
+   "swap": 1
+  },
+  "edges_total": 5,
+  "components_ge2_sizes": [
+   3,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   3,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 5,
+  "L0": [
+   2,
+   3,
+   4,
+   9,
+   11
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 5,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203336_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh16a.json",
+  "t": 10,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   4
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     2,
+     3,
+     4,
+     9,
+     11
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 5,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   4,
+   8
+  ],
+  "wfg_nodes_in_edges": 5,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1,
+   "occupy": 1
+  },
+  "edges_total": 3,
+  "components_ge2_sizes": [
+   3,
+   2
+  ],
+  "groups_sizes": [
+   3,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 5,
+  "L0": [
+   0,
+   1,
+   4,
+   8,
+   12
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 5,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203336_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh16a.json",
+  "t": 15,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "RECALL_LIMIT_EXCEEDED",
+  "partial_trigger_group": [
+   0,
+   4
+  ],
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 16,
+  "movers": 16,
+  "blocked": 2,
+  "blocked_ids": [
+   3,
+   4
+  ],
+  "wfg_nodes_in_edges": 6,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 1
+  },
+  "edges_total": 3,
+  "components_ge2_sizes": [
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   3,
+   4
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_UNREACHABLE_WITH_OUTSIDE_HELD",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [
+   3,
+   4
+  ],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203624_wh16b_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh16b.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   3,
+   4
+  ],
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "timeout"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 16,
+  "blocked": 14,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15
+  ],
+  "wfg_nodes_in_edges": 14,
+  "edge_counts": {
+   "contest": 5,
+   "swap": 2,
+   "occupy_moving_occupant": 2
+  },
+  "edges_total": 9,
+  "components_ge2_sizes": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "n_groups": 6,
+  "L0_size": 14,
+  "L0": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 14,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203422_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh16a.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   5,
+   13
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     0,
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15
+    ],
+    "timeout"
+   ],
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 15,
+  "blocked": 5,
+  "blocked_ids": [
+   2,
+   3,
+   4,
+   9,
+   11
+  ],
+  "wfg_nodes_in_edges": 9,
+  "edge_counts": {
+   "occupy_moving_occupant": 3,
+   "contest": 1,
+   "swap": 1
+  },
+  "edges_total": 5,
+  "components_ge2_sizes": [
+   3,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   3,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 5,
+  "L0": [
+   2,
+   3,
+   4,
+   9,
+   11
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 5,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203422_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh16a.json",
+  "t": 10,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   4
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     2,
+     3,
+     4,
+     9,
+     11
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 5,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   4,
+   8
+  ],
+  "wfg_nodes_in_edges": 5,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1,
+   "occupy": 1
+  },
+  "edges_total": 3,
+  "components_ge2_sizes": [
+   3,
+   2
+  ],
+  "groups_sizes": [
+   3,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 5,
+  "L0": [
+   0,
+   1,
+   4,
+   8,
+   12
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 5,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203422_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh16a.json",
+  "t": 15,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   0,
+   4
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     0,
+     1,
+     4,
+     8,
+     12
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   15
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   2,
+   13,
+   15
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203422_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh16a.json",
+  "t": 19,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "DEFERRED_COOLDOWN",
+  "partial_trigger_group": null,
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 16,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   15
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   2,
+   13,
+   15
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203422_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh16a.json",
+  "t": 20,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   0,
+   2
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     0,
+     2,
+     13,
+     15
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 16,
+  "blocked": 2,
+  "blocked_ids": [
+   3,
+   4
+  ],
+  "wfg_nodes_in_edges": 6,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 1
+  },
+  "edges_total": 3,
+  "components_ge2_sizes": [
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   3,
+   4
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_UNREACHABLE_WITH_OUTSIDE_HELD",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [
+   3,
+   4
+  ],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203704_wh16b_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N6_DEFER",
+  "scenario": "scenario_wh16b.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   3,
+   4
+  ],
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "timeout"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 16,
+  "blocked": 14,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15
+  ],
+  "wfg_nodes_in_edges": 14,
+  "edge_counts": {
+   "contest": 5,
+   "swap": 2,
+   "occupy_moving_occupant": 2
+  },
+  "edges_total": 9,
+  "components_ge2_sizes": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "n_groups": 6,
+  "L0_size": 14,
+  "L0": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 14,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203359_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh16a.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   5,
+   13
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     0,
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15
+    ],
+    "timeout"
+   ],
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 15,
+  "blocked": 5,
+  "blocked_ids": [
+   2,
+   3,
+   4,
+   9,
+   11
+  ],
+  "wfg_nodes_in_edges": 9,
+  "edge_counts": {
+   "occupy_moving_occupant": 3,
+   "contest": 1,
+   "swap": 1
+  },
+  "edges_total": 5,
+  "components_ge2_sizes": [
+   3,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   3,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 5,
+  "L0": [
+   2,
+   3,
+   4,
+   9,
+   11
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 5,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203359_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh16a.json",
+  "t": 10,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   2,
+   4
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     2,
+     3,
+     4,
+     9,
+     11
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 5,
+  "blocked": 4,
+  "blocked_ids": [
+   0,
+   1,
+   4,
+   8
+  ],
+  "wfg_nodes_in_edges": 5,
+  "edge_counts": {
+   "occupy_moving_occupant": 1,
+   "contest": 1,
+   "occupy": 1
+  },
+  "edges_total": 3,
+  "components_ge2_sizes": [
+   3,
+   2
+  ],
+  "groups_sizes": [
+   3,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 5,
+  "L0": [
+   0,
+   1,
+   4,
+   8,
+   12
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 5,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203359_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh16a.json",
+  "t": 15,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   0,
+   4
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     0,
+     1,
+     4,
+     8,
+     12
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   15
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   2,
+   13,
+   15
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203359_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh16a.json",
+  "t": 19,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "DEFERRED_COOLDOWN",
+  "partial_trigger_group": null,
+  "logged_attempts": []
+ },
+ {
+  "n_agents": 16,
+  "movers": 2,
+  "blocked": 2,
+  "blocked_ids": [
+   0,
+   15
+  ],
+  "wfg_nodes_in_edges": 4,
+  "edge_counts": {
+   "occupy": 2
+  },
+  "edges_total": 2,
+  "components_ge2_sizes": [
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   0,
+   2,
+   13,
+   15
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203359_wh16a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh16a.json",
+  "t": 20,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   0,
+   2
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     0,
+     2,
+     13,
+     15
+    ],
+    "success"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 16,
+  "movers": 16,
+  "blocked": 2,
+  "blocked_ids": [
+   3,
+   4
+  ],
+  "wfg_nodes_in_edges": 6,
+  "edge_counts": {
+   "occupy_moving_occupant": 2,
+   "contest": 1
+  },
+  "edges_total": 3,
+  "components_ge2_sizes": [
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2
+  ],
+  "n_groups": 1,
+  "L0_size": 2,
+  "L0": [
+   3,
+   4
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_UNREACHABLE_WITH_OUTSIDE_HELD",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [
+   3,
+   4
+  ],
+  "L1_size": 2,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2
+  ],
+  "batch": "F3_scale_n16",
+  "run_id": "20261207_203644_wh16b_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh16b.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   3,
+   4
+  ],
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "timeout"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 32,
+  "movers": 32,
+  "blocked": 30,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "wfg_nodes_in_edges": 32,
+  "edge_counts": {
+   "swap": 10,
+   "occupy_moving_occupant": 9,
+   "contest": 8
+  },
+  "edges_total": 27,
+  "components_ge2_sizes": [
+   4,
+   4,
+   4,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   4,
+   4,
+   4,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "n_groups": 11,
+  "L0_size": 30,
+  "L0": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 30,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4,
+   4,
+   4,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   4,
+   4,
+   4,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "batch": "F4_scale_n32",
+  "run_id": "20261207_203920_wh32a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh32a.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   6,
+   23
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "timeout"
+   ],
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "timeout"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 32,
+  "movers": 32,
+  "blocked": 4,
+  "blocked_ids": [
+   3,
+   5,
+   7,
+   9
+  ],
+  "wfg_nodes_in_edges": 10,
+  "edge_counts": {
+   "occupy_moving_occupant": 3,
+   "contest": 2
+  },
+  "edges_total": 5,
+  "components_ge2_sizes": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   3,
+   5,
+   7,
+   9
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_UNREACHABLE_WITH_OUTSIDE_HELD",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [
+   3,
+   5,
+   7,
+   9
+  ],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F4_scale_n32",
+  "run_id": "20261207_204203_wh32b_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh32b.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   7,
+   9
+  ],
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "timeout"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 32,
+  "movers": 32,
+  "blocked": 30,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "wfg_nodes_in_edges": 32,
+  "edge_counts": {
+   "swap": 10,
+   "occupy_moving_occupant": 9,
+   "contest": 8
+  },
+  "edges_total": 27,
+  "components_ge2_sizes": [
+   4,
+   4,
+   4,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   4,
+   4,
+   4,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "n_groups": 11,
+  "L0_size": 30,
+  "L0": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "L0_viable": true,
+  "L0_skip": "",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 30,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4,
+   4,
+   4,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   4,
+   4,
+   4,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "batch": "F4_scale_n32",
+  "run_id": "20261207_203950_wh32a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh32a.json",
+  "t": 5,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   6,
+   23
+  ],
+  "logged_attempts": [
+   [
+    "L0",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "timeout"
+   ],
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "timeout"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 32,
+  "movers": 32,
+  "blocked": 4,
+  "blocked_ids": [
+   3,
+   5,
+   7,
+   9
+  ],
+  "wfg_nodes_in_edges": 10,
+  "edge_counts": {
+   "occupy_moving_occupant": 3,
+   "contest": 2
+  },
+  "edges_total": 5,
+  "components_ge2_sizes": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   2,
+   2
+  ],
+  "n_groups": 2,
+  "L0_size": 4,
+  "L0": [
+   3,
+   5,
+   7,
+   9
+  ],
+  "L0_viable": false,
+  "L0_skip": "GOAL_UNREACHABLE_WITH_OUTSIDE_HELD",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [
+   3,
+   5,
+   7,
+   9
+  ],
+  "L1_size": 4,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "SAME_AS_PREVIOUS_LEVEL",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   2,
+   2
+  ],
+  "batch": "F4_scale_n32",
+  "run_id": "20261207_204223_wh32b_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh32b.json",
+  "t": 2,
+  "trigger_reason": "TRIGGER_PARTIAL_CANDIDATE",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": [
+   7,
+   9
+  ],
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "timeout"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 64,
+  "movers": 64,
+  "blocked": 64,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "wfg_nodes_in_edges": 64,
+  "edge_counts": {
+   "swap": 22,
+   "occupy_moving_occupant": 20,
+   "contest": 20
+  },
+  "edges_total": 62,
+  "components_ge2_sizes": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "n_groups": 22,
+  "L0_size": 64,
+  "L0": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 64,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "batch": "F5_stress_n64",
+  "run_id": "20261207_204428_wh64a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_N2",
+  "scenario": "scenario_wh64a.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63
+    ],
+    "timeout"
+   ]
+  ],
+  "matches_log": true
+ },
+ {
+  "n_agents": 64,
+  "movers": 64,
+  "blocked": 64,
+  "blocked_ids": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "wfg_nodes_in_edges": 64,
+  "edge_counts": {
+   "swap": 22,
+   "occupy_moving_occupant": 20,
+   "contest": 20
+  },
+  "edges_total": 62,
+  "components_ge2_sizes": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "groups_sizes": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "n_groups": 22,
+  "L0_size": 64,
+  "L0": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "L0_viable": false,
+  "L0_skip": "EQUALS_ALL_AGENTS",
+  "L0_goal_blocked": [],
+  "L0_unreachable": [],
+  "L1_size": 64,
+  "L1_added": [],
+  "L1_viable": false,
+  "L1_skip": "EQUALS_ALL_AGENTS",
+  "longest_occupy_chain": 1,
+  "counterfactual_drop_moving_occupy_groups": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "counterfactual_scc_groups": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "batch": "F5_stress_n64",
+  "run_id": "20261207_204448_wh64a_SELECTIVE_HYBRID_DEV",
+  "variant": "SEL_PA6_DEFER",
+  "scenario": "scenario_wh64a.json",
+  "t": 4,
+  "trigger_reason": "TRIGGER_FULL_REPEAT",
+  "trigger_outcome": "CBS_REQUEST",
+  "partial_trigger_group": null,
+  "logged_attempts": [
+   [
+    "G",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63
+    ],
+    "timeout"
+   ]
+  ],
+  "matches_log": true
+ }
+]

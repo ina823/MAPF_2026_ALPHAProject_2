@@ -1,0 +1,229 @@
+{
+  "agents": [
+    {
+      "agent_id": 0,
+      "goal": [
+        5,
+        10
+      ],
+      "start": [
+        0,
+        1
+      ]
+    },
+    {
+      "agent_id": 1,
+      "goal": [
+        3,
+        10
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "agent_id": 2,
+      "goal": [
+        8,
+        10
+      ],
+      "start": [
+        2,
+        1
+      ]
+    },
+    {
+      "agent_id": 3,
+      "goal": [
+        6,
+        10
+      ],
+      "start": [
+        3,
+        1
+      ]
+    },
+    {
+      "agent_id": 4,
+      "goal": [
+        1,
+        10
+      ],
+      "start": [
+        5,
+        1
+      ]
+    },
+    {
+      "agent_id": 5,
+      "goal": [
+        7,
+        10
+      ],
+      "start": [
+        6,
+        1
+      ]
+    },
+    {
+      "agent_id": 6,
+      "goal": [
+        4,
+        10
+      ],
+      "start": [
+        7,
+        1
+      ]
+    },
+    {
+      "agent_id": 7,
+      "goal": [
+        2,
+        10
+      ],
+      "start": [
+        8,
+        1
+      ]
+    },
+    {
+      "agent_id": 8,
+      "goal": [
+        1,
+        0
+      ],
+      "start": [
+        0,
+        9
+      ]
+    },
+    {
+      "agent_id": 9,
+      "goal": [
+        8,
+        0
+      ],
+      "start": [
+        1,
+        9
+      ]
+    },
+    {
+      "agent_id": 10,
+      "goal": [
+        0,
+        0
+      ],
+      "start": [
+        2,
+        9
+      ]
+    },
+    {
+      "agent_id": 11,
+      "goal": [
+        2,
+        0
+      ],
+      "start": [
+        3,
+        9
+      ]
+    },
+    {
+      "agent_id": 12,
+      "goal": [
+        7,
+        0
+      ],
+      "start": [
+        4,
+        9
+      ]
+    },
+    {
+      "agent_id": 13,
+      "goal": [
+        3,
+        0
+      ],
+      "start": [
+        5,
+        9
+      ]
+    },
+    {
+      "agent_id": 14,
+      "goal": [
+        6,
+        0
+      ],
+      "start": [
+        6,
+        9
+      ]
+    },
+    {
+      "agent_id": 15,
+      "goal": [
+        4,
+        0
+      ],
+      "start": [
+        8,
+        9
+      ]
+    }
+  ],
+  "generator": {
+    "base_generator_sha256": "a2e103190800d0d84d5e479ee998bbc98d2ac5cce2b7803ce54bd0a408f5837d",
+    "candidate_id": "WH16-B",
+    "code_sha256": "b303dced97e3d78203440bddad408234d0f34e55b3000009ee1419874408924a",
+    "descriptor": {
+      "agent_order": [
+        "top->station",
+        "top->station",
+        "top->station",
+        "top->station",
+        "top->station",
+        "top->station",
+        "top->station",
+        "top->station",
+        "station->top",
+        "station->top",
+        "station->top",
+        "station->top",
+        "station->top",
+        "station->top",
+        "station->top",
+        "station->top"
+      ],
+      "aisle_w": 1,
+      "cross_w": 2,
+      "generator": "alpha2_warehouse",
+      "generator_version": 3,
+      "n_down": 8,
+      "n_racks": 4,
+      "n_up": 8,
+      "rack_len": 5,
+      "rack_w": 1,
+      "station_rows": 2,
+      "structure": "warehouse_aisles",
+      "zone_rows": {
+        "station_goal": 10,
+        "station_start": 9,
+        "top_goal": 0,
+        "top_start": 1
+      }
+    },
+    "name": "alpha2_warehouse",
+    "prereg_sha256": "5da9cbc8400d6acd5fb2c808c8a6d377dabd182872c5e0e27425a21fc48870af",
+    "seed": 32,
+    "version": 3
+  },
+  "map_file": "map_wh16b.npy",
+  "map_id": "wh16b",
+  "scenario_id": "scen_wh16b"
+}

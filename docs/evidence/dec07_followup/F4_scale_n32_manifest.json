@@ -1,0 +1,136 @@
+{
+ "created": "2026-12-07T20:37:25",
+ "command": [
+  "C:\\Users\\ina05\\Desktop\\MAPF\\alpha2_test_env\\Scripts\\python.exe",
+  "-m",
+  "scripts.run_recall_policy_dev",
+  "--solver-root",
+  "C:/Users/ina05/Desktop/MAPF/MAPF_ALPHA2_CBS_CHECK/third_party/multi_agent_path_planning/centralized/cbs",
+  "--scenario",
+  "scenarios/warehouse_v3_scale_dev/scenario_wh32a.json",
+  "--scenario",
+  "scenarios/warehouse_v3_scale_dev/scenario_wh32b.json",
+  "--variant",
+  "IL_ONLY",
+  "--variant",
+  "SAFETY_ONLY",
+  "--variant",
+  "PURE_CBS",
+  "--variant",
+  "GLOBAL_N2",
+  "--variant",
+  "GLOBAL_PA6_DEFER",
+  "--variant",
+  "SEL_N2",
+  "--variant",
+  "SEL_PA6_DEFER",
+  "--repeats",
+  "1",
+  "--out-dir",
+  "outputs/dec07_eval/final/F4_scale_n32"
+ ],
+ "data_role": "DEV",
+ "note": "DEV evidence. Repeats of one instance are not independent samples.",
+ "project_git": {
+  "commit": "b7fa608b1edf39645c5b3d9c95d441ad052df30b",
+  "dirty_files": [
+   "M src/compare/common_runner.py",
+   " M src/compare/selective_bridge.py",
+   " M src/data/inventory.py",
+   " M src/hybrid/global_hybrid.py"
+  ],
+  "diff_sha256": "3e469bf256541e2a4a305474cdc69f57529ad2f5fc5ff862f65a4ae930cffa1b"
+ },
+ "solver_git": {
+  "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+  "dirty": false
+ },
+ "solver_root": "C:/Users/ina05/Desktop/MAPF/MAPF_ALPHA2_CBS_CHECK/third_party/multi_agent_path_planning/centralized/cbs",
+ "checkpoint_sha256": "eb92f2f7487342d958fd8c6b23dc951cafe36f1109a2293c2e37907313cf3471",
+ "scenarios": {
+  "scenarios/warehouse_v3_scale_dev/scenario_wh32a.json": "f7038989b08ee94a8b2e268d565ac1f0d2eccb5c0450823dcb75966f0a881fd2",
+  "scenarios/warehouse_v3_scale_dev/scenario_wh32b.json": "3078a2d080dbf574509cdb70de2ceff6dbaea1e465d4258eeb9e561934dbd14a"
+ },
+ "max_steps": 160,
+ "cbs_timeout_sec_default_methods": 30,
+ "pythonhashseed": "0",
+ "python": "3.14.6",
+ "variants": {
+  "IL_ONLY": {
+   "method": "IL_ONLY",
+   "rearm_overrides": null,
+   "progress_recall": null,
+   "defer_cooldown": false,
+   "description": "IL only"
+  },
+  "SAFETY_ONLY": {
+   "method": "SAFETY_ONLY_DEV_K2",
+   "rearm_overrides": null,
+   "progress_recall": null,
+   "defer_cooldown": false,
+   "description": "IL + Safety-only K2"
+  },
+  "PURE_CBS": {
+   "method": "PURE_CBS_DEV_SINGLE_PLAN",
+   "rearm_overrides": null,
+   "progress_recall": null,
+   "defer_cooldown": false,
+   "description": "one global CBS at t=0"
+  },
+  "GLOBAL_N2": {
+   "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+   "rearm_overrides": null,
+   "progress_recall": null,
+   "defer_cooldown": false,
+   "description": "Global Hybrid H3_REARM, shared default (max_cbs_calls=2)"
+  },
+  "GLOBAL_PA6_DEFER": {
+   "method": "GLOBAL_HYBRID_DEV_H3_REARM",
+   "rearm_overrides": {
+    "max_cbs_calls": 6
+   },
+   "progress_recall": {
+    "max_no_progress_calls": 2,
+    "max_calls_per_event": 2
+   },
+   "defer_cooldown": true,
+   "description": "Global progress-aware: abs cap 6, no-progress streak<=2, per-event<=2 + cooldown deferral (separate option)"
+  },
+  "SEL_N2": {
+   "method": "SELECTIVE_HYBRID_DEV",
+   "rearm_overrides": null,
+   "progress_recall": null,
+   "defer_cooldown": false,
+   "description": "Selective DEV, shared default (max_cbs_calls=2) = baseline"
+  },
+  "SEL_PA6_DEFER": {
+   "method": "SELECTIVE_HYBRID_DEV",
+   "rearm_overrides": {
+    "max_cbs_calls": 6
+   },
+   "progress_recall": {
+    "max_no_progress_calls": 2,
+    "max_calls_per_event": 2
+   },
+   "defer_cooldown": true,
+   "description": "Selective progress-aware: abs cap 6, no-progress streak<=2, per-event<=2 + cooldown deferral (separate option)"
+  }
+ },
+ "repeats": 1,
+ "runs": [
+  "20261207_203729_wh32a_IL_ONLY",
+  "20261207_203735_wh32a_SAFETY_ONLY_DEV_K2",
+  "20261207_203748_wh32a_PURE_CBS_DEV_SINGLE_PLAN",
+  "20261207_203818_wh32a_GLOBAL_HYBRID_DEV_H3_REARM",
+  "20261207_203849_wh32a_GLOBAL_HYBRID_DEV_H3_REARM",
+  "20261207_203920_wh32a_SELECTIVE_HYBRID_DEV",
+  "20261207_203950_wh32a_SELECTIVE_HYBRID_DEV",
+  "20261207_204020_wh32b_IL_ONLY",
+  "20261207_204026_wh32b_SAFETY_ONLY_DEV_K2",
+  "20261207_204031_wh32b_PURE_CBS_DEV_SINGLE_PLAN",
+  "20261207_204102_wh32b_GLOBAL_HYBRID_DEV_H3_REARM",
+  "20261207_204133_wh32b_GLOBAL_HYBRID_DEV_H3_REARM",
+  "20261207_204203_wh32b_SELECTIVE_HYBRID_DEV",
+  "20261207_204223_wh32b_SELECTIVE_HYBRID_DEV"
+ ]
+}

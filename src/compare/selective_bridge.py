@@ -103,8 +103,16 @@ def run_selective_compare_episode(
     max_attempts,
     monitor,
     logger=None,
+    rearm_overrides=None,
+    recall_guard=None,
+    defer_cooldown=False,
 ):
-    """Common Runner entry point: build the DEV budget and run Selective Hybrid."""
+    """Common Runner entry point: build the DEV budget and run Selective Hybrid.
+
+    ``rearm_overrides`` / ``recall_guard`` (DEV opt-in, default None = unchanged):
+    keyword overrides for ``dev_rearm_config`` (Selective run only -- the shared
+    defaults are not modified) and a progress-aware recall guard.
+    """
     from src.hybrid.selective_safety import TriggerBudget
 
     budget = TriggerBudget(
@@ -126,6 +134,9 @@ def run_selective_compare_episode(
         monitor=monitor,
         partial_k=PARTIAL_TRIGGER_K,
         logger=logger,
+        rearm_overrides=rearm_overrides,
+        recall_guard=recall_guard,
+        defer_cooldown=defer_cooldown,
     )
 
 
@@ -186,6 +197,9 @@ def run_selective_dev_episode(
     monitor,
     partial_k=None,
     logger=None,
+    rearm_overrides=None,
+    recall_guard=None,
+    defer_cooldown=False,
 ):
     """Run Selective Hybrid on a preloaded scenario (DEV only)."""
 
@@ -232,7 +246,7 @@ def run_selective_dev_episode(
             allow_partial_trigger=True,
         )
 
-    config = dev_rearm_config(h_exec)
+    config = dev_rearm_config(h_exec, **dict(rearm_overrides or {}))
     raw = run_global_hybrid_episode(
         NavHintPolicy(checkpoint),
         grid,
@@ -245,6 +259,8 @@ def run_selective_dev_episode(
         monitor=shadow,
         logger=logger,
         extra_trigger=source,
+        recall_guard=recall_guard,
+        defer_cooldown=defer_cooldown,
     )
     # the Runner's result has no h_exec; keep the value of the config object
     # it actually ran with (read by selective_applied_settings)

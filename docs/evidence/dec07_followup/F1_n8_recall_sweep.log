@@ -1,0 +1,69 @@
+scenario_wh8a_9x8.json             SEL_N2       r1 SAFE_STOP steps= 17 goal=6/8 req=2 att=2 groups=[[1, 2, 5], [0, 1, 3]] cbs_ms=1123.586 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N3       r1 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1244.107 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N4       r1 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1171.785 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_N6       r1 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1257.215 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_N8       r1 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1197.902 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_PA6      r1 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1150.151 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_PA8      r1 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1099.154 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_N2_DEFER r1 SAFE_STOP steps= 17 goal=6/8 req=2 att=2 groups=[[1, 2, 5], [0, 1, 3]] cbs_ms=903.513 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N3_DEFER r1 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1394.728 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N4_DEFER r1 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1502.959 stop=None
+scenario_wh8a_9x8.json             SEL_N6_DEFER r1 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1508.663 stop=None
+scenario_wh8a_9x8.json             SEL_N8_DEFER r1 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1522.137 stop=None
+scenario_wh8a_9x8.json             SEL_PA6_DEFER r1 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1504.282 stop=None
+scenario_wh8a_9x8.json             SEL_PA8_DEFER r1 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1438.603 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N2    r1 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=883.711 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N3    r1 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=802.903 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N4    r1 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=779.906 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N6    r1 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=934.142 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N8    r1 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=885.65 stop=None
+scenario_wh8a_9x8.json             GLOBAL_PA6   r1 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=822.238 stop=None
+scenario_wh8a_9x8.json             GLOBAL_PA8   r1 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=840.174 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N6_DEFER r1 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=1135.545 stop=None
+scenario_wh8a_9x8.json             GLOBAL_PA6_DEFER r1 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=845.572 stop=None
+scenario_wh8a_9x8.json             SEL_N2       r2 SAFE_STOP steps= 17 goal=6/8 req=2 att=2 groups=[[1, 2, 5], [0, 1, 3]] cbs_ms=880.93 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N3       r2 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1518.075 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N4       r2 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1106.883 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_N6       r2 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1163.147 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_N8       r2 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1130.874 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_PA6      r2 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1209.847 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_PA8      r2 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1179.597 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_N2_DEFER r2 SAFE_STOP steps= 17 goal=6/8 req=2 att=2 groups=[[1, 2, 5], [0, 1, 3]] cbs_ms=859.71 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N3_DEFER r2 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1200.761 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N4_DEFER r2 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1557.261 stop=None
+scenario_wh8a_9x8.json             SEL_N6_DEFER r2 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1424.659 stop=None
+scenario_wh8a_9x8.json             SEL_N8_DEFER r2 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1605.235 stop=None
+scenario_wh8a_9x8.json             SEL_PA6_DEFER r2 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1590.927 stop=None
+scenario_wh8a_9x8.json             SEL_PA8_DEFER r2 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1654.856 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N2    r2 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=796.037 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N3    r2 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=850.783 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N4    r2 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=820.393 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N6    r2 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=785.178 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N8    r2 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=807.735 stop=None
+scenario_wh8a_9x8.json             GLOBAL_PA6   r2 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=822.945 stop=None
+scenario_wh8a_9x8.json             GLOBAL_PA8   r2 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=818.462 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N6_DEFER r2 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=838.581 stop=None
+scenario_wh8a_9x8.json             GLOBAL_PA6_DEFER r2 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=854.393 stop=None
+scenario_wh8a_9x8.json             SEL_N2       r3 SAFE_STOP steps= 17 goal=6/8 req=2 att=2 groups=[[1, 2, 5], [0, 1, 3]] cbs_ms=824.888 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N3       r3 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1359.634 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N4       r3 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1204.442 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_N6       r3 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1503.422 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_N8       r3 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1216.542 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_PA6      r3 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1158.284 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_PA8      r3 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1220.089 stop=RECALL_COOLDOWN_ACTIVE
+scenario_wh8a_9x8.json             SEL_N2_DEFER r3 SAFE_STOP steps= 17 goal=6/8 req=2 att=2 groups=[[1, 2, 5], [0, 1, 3]] cbs_ms=855.587 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N3_DEFER r3 SAFE_STOP steps= 21 goal=7/8 req=3 att=3 groups=[[1, 2, 5], [0, 1, 3], [4, 6]] cbs_ms=1438.485 stop=RECALL_LIMIT_EXCEEDED
+scenario_wh8a_9x8.json             SEL_N4_DEFER r3 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1586.509 stop=None
+scenario_wh8a_9x8.json             SEL_N6_DEFER r3 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1502.729 stop=None
+scenario_wh8a_9x8.json             SEL_N8_DEFER r3 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1663.758 stop=None
+scenario_wh8a_9x8.json             SEL_PA6_DEFER r3 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=2083.028 stop=None
+scenario_wh8a_9x8.json             SEL_PA8_DEFER r3 SUCCESS   steps= 25 goal=8/8 req=4 att=4 groups=[[1, 2, 5], [0, 1, 3], [4, 6], [5, 6]] cbs_ms=1539.949 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N2    r3 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=818.005 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N3    r3 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=849.911 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N4    r3 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=781.433 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N6    r3 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=811.768 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N8    r3 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=911.155 stop=None
+scenario_wh8a_9x8.json             GLOBAL_PA6   r3 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=774.454 stop=None
+scenario_wh8a_9x8.json             GLOBAL_PA8   r3 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=860.151 stop=None
+scenario_wh8a_9x8.json             GLOBAL_N6_DEFER r3 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=903.307 stop=None
+scenario_wh8a_9x8.json             GLOBAL_PA6_DEFER r3 SUCCESS   steps= 21 goal=8/8 req=2 att=2 groups=[[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]] cbs_ms=1146.526 stop=None

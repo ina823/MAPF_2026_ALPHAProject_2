@@ -164,6 +164,8 @@ def run_global_hybrid_episode(
     logger=None,
     simulator_cls=MAPFStepSimulator,
     extra_trigger=None,
+    recall_guard=None,
+    defer_cooldown=False,
 ):
     """Run one Global Hybrid episode. starts/goals: {agent_id: (row, col)}.
 
@@ -188,6 +190,25 @@ def run_global_hybrid_episode(
         if getattr(extra, "bound_planner", None) is not planner or getattr(extra, "bound_monitor", None) is not monitor:
             raise ValueError("extra_trigger must be bound to this run's planner and monitor")
         extra.reset()
+    guard = recall_guard
+    if guard is not None:
+        # DEV opt-in (progress-aware recall). It can only ADD refusals after the
+        # unchanged MonitorRearmConfig checks; it never allows a call they refuse.
+        if config.rearm is None:
+            raise ValueError("recall_guard needs the rearm / bounded-recall contract (config.rearm)")
+        for attr in ("reset", "evaluate", "commit", "describe"):
+            if not callable(getattr(guard, attr, None)):
+                raise ValueError(f"recall_guard must provide {attr}()")
+        guard.reset(goals, grid)
+    if defer_cooldown is not False:
+        # DEV opt-in: a Trigger refused ONLY by the cooldown is kept pending and
+        # re-checked once (all checks, unchanged) at the first IL step where the
+        # cooldown has elapsed, instead of SAFE_STOP. No call inside the cooldown.
+        if defer_cooldown is not True:
+            raise ValueError("defer_cooldown must be a bool")
+        if config.rearm is None:
+            raise ValueError("defer_cooldown needs the rearm / bounded-recall contract (config.rearm)")
+    deferred = None          # pending Trigger record (defer_cooldown only)
 
     sim = simulator_cls(cbs_solver_root=None, max_steps=max_steps)
     obs = sim.reset(grid, starts, goals)
@@ -316,6 +337,14 @@ def run_global_hybrid_episode(
                 extra_event = extra.poll(t)
                 if extra_event is not None:
                     fresh_trigger, trigger_reason = True, extra.reason
+            from_deferred = None
+            if fresh_trigger:
+                deferred = None      # a new Trigger supersedes a pending one
+            elif (deferred is not None and t not in handled_triggers
+                  and last_resume_t is not None and t - last_resume_t >= rearm_cfg.cooldown_steps):
+                from_deferred, deferred = deferred, None
+                fresh_trigger = True
+                trigger_reason = from_deferred.get("reason", "TRIGGER_FULL_REPEAT")
             if fresh_trigger and rearm_cfg is not None:
                 handled_triggers.add(t)
                 record = {"t": t, "first_seen": r.first_seen, "period": r.period,
@@ -324,11 +353,23 @@ def run_global_hybrid_episode(
                 if extra is not None:
                     record["reason"] = trigger_reason
                     record["extra_event"] = None if extra_event is None else extra.describe(extra_event)
+                if from_deferred is not None:
+                    record["deferred_from_t"] = from_deferred["t"]
+                    record["extra_event"] = from_deferred.get("extra_event")
                 triggers.append(record)
                 if r.overlap_integrity_status != "CLEAN":
                     record["outcome"] = "OVERLAP_NOT_CLEAN"
                     continue
                 refusal = recall_refusal(t)
+                if refusal == RECALL_COOLDOWN_ACTIVE and defer_cooldown:
+                    record["outcome"] = "DEFERRED_COOLDOWN"
+                    deferred = record
+                    continue
+                guard_eval = None
+                if refusal is None and guard is not None:
+                    guard_eval = guard.evaluate(t, current_positions(), record, len(cbs_calls))
+                    record["recall_guard"] = guard_eval
+                    refusal = guard_eval.get("refusal")
                 if refusal is not None:
                     record["outcome"] = refusal
                     stop_reason = refusal
@@ -336,6 +377,8 @@ def run_global_hybrid_episode(
                     continue
                 if config.recall_policy.allow_call(len(cbs_calls), t):
                     record["outcome"] = "CBS_REQUEST"
+                    if guard_eval is not None:
+                        guard.commit(guard_eval)
                     move_to(TRIGGER, trigger_reason)
                 else:
                     record["outcome"] = "RECALL_POLICY_DENIED"
@@ -488,4 +531,8 @@ def run_global_hybrid_episode(
         result["monitor_rearms"] = monitor_rearms
         result["triggers"] = triggers
         result["monitor_trigger_history"] = [asdict(h) for h in monitor.trigger_history]
+    if guard is not None:
+        result["recall_guard"] = guard.describe()
+    if defer_cooldown:
+        result["defer_cooldown"] = True
     return result

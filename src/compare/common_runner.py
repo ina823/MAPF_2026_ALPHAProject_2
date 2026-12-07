@@ -70,6 +70,7 @@ CBS_METHODS = (PURE_CBS_DEV_SINGLE_PLAN, GLOBAL_HYBRID_DEV_FULL, GLOBAL_HYBRID_D
 IL_METHODS = (IL_ONLY, SAFETY_ONLY_DEV_K2, GLOBAL_HYBRID_DEV_FULL, GLOBAL_HYBRID_DEV_H3,
               GLOBAL_HYBRID_DEV_H3_REARM,SELECTIVE_HYBRID_DEV,)
 NOT_IMPLEMENTED = ("SELECTIVE_HYBRID", "SELECTIVE_WFG", "WFG")
+RECALL_VARIANT_METHODS = (GLOBAL_HYBRID_DEV_H3_REARM, SELECTIVE_HYBRID_DEV)
 
 DEFAULT_MAX_STEPS = 160
 DEFAULT_CBS_TIMEOUT_SEC = 30
@@ -132,6 +133,17 @@ class RunSpec:
     ckpt: Optional[Path] = None              # None -> scripts/run_il.DEFAULT_CKPT
     solver_root: Optional[Path] = None       # required by CBS methods
     cbs_timeout_sec: int = DEFAULT_CBS_TIMEOUT_SEC
+    # DEV opt-in recall variants (default None = the unchanged method). Accepted
+    # only for GLOBAL_HYBRID_DEV_H3_REARM / SELECTIVE_HYBRID_DEV:
+    #   rearm_overrides  keyword overrides of dev_rearm_config for THIS run only
+    #                    (max_cbs_calls / cooldown_steps / cbs_time_budget_ms)
+    #   progress_recall  {"max_no_progress_calls": int, "max_calls_per_event": int}
+    #                    -> src.hybrid.progress_recall.ProgressAwareRecallGuard
+    rearm_overrides: Optional[Dict[str, Any]] = None
+    progress_recall: Optional[Dict[str, Any]] = None
+    #   defer_cooldown   True -> a Trigger refused only by the cooldown is re-checked
+    #                    once when the cooldown elapses instead of SAFE_STOP
+    defer_cooldown: bool = False
 
 
 @dataclass
@@ -290,6 +302,14 @@ def _check_spec(spec):
             raise ValueError(f"{spec.method} needs solver_root")
         if not isinstance(spec.cbs_timeout_sec, int) or spec.cbs_timeout_sec < 1:
             raise ValueError("cbs_timeout_sec must be an int >= 1")
+    if not isinstance(spec.defer_cooldown, bool):
+        raise ValueError("defer_cooldown must be a bool")
+    if spec.rearm_overrides is not None or spec.progress_recall is not None or spec.defer_cooldown:
+        if spec.method not in RECALL_VARIANT_METHODS:
+            raise ValueError(f"rearm_overrides / progress_recall apply only to {RECALL_VARIANT_METHODS}")
+        unknown = set(spec.rearm_overrides or {}) - {"max_cbs_calls", "cooldown_steps", "cbs_time_budget_ms"}
+        if unknown:
+            raise ValueError(f"unknown rearm_overrides keys: {sorted(unknown)}")
 
 
 def method_dev_settings(method):
@@ -341,6 +361,12 @@ def run_method(spec: RunSpec) -> EpisodeRecord:
         return CbsRuntimePlanner(solver_root=spec.solver_root, work_root=run_dir / "cbs",
                                  timeout_sec=spec.cbs_timeout_sec)
 
+    recall_guard = None
+    if spec.progress_recall is not None:
+        from src.hybrid.progress_recall import ProgressAwareRecallGuard, ProgressRecallConfig
+        recall_guard = ProgressAwareRecallGuard(ProgressRecallConfig(**spec.progress_recall))
+    rearm_overrides = dict(spec.rearm_overrides or {})
+
     safety = None
     planner = (
         cbs_planner()
@@ -374,6 +400,9 @@ def run_method(spec: RunSpec) -> EpisodeRecord:
             max_attempts=settings["max_attempts"],
             monitor=monitor,
             logger=logger,
+            rearm_overrides=rearm_overrides,
+            recall_guard=recall_guard,
+            defer_cooldown=spec.defer_cooldown,
         )
     else:
         if spec.method == GLOBAL_HYBRID_DEV_FULL:
@@ -381,10 +410,11 @@ def run_method(spec: RunSpec) -> EpisodeRecord:
         elif spec.method == GLOBAL_HYBRID_DEV_H3:
             config = dev_resume_config(H_EXEC_DEV)
         else:
-            config = dev_rearm_config(H_EXEC_DEV)
+            config = dev_rearm_config(H_EXEC_DEV, **rearm_overrides)
         raw = run_global_hybrid_episode(il_policy(), grid, starts, goals, spec.max_steps,
                                         planner=planner, path_validator=PathGuardValidator(),
-                                        config=config, monitor=monitor, logger=logger)
+                                        config=config, monitor=monitor, logger=logger,
+                                        recall_guard=recall_guard, defer_cooldown=spec.defer_cooldown)
 
     if "termination" in raw:
         termination, source = raw["termination"], "RUNNER"
@@ -430,6 +460,17 @@ def run_method(spec: RunSpec) -> EpisodeRecord:
 
     if spec.method == GLOBAL_HYBRID_DEV_H3_REARM:
         dev_settings["rearm_limits"] = dict(raw["rearm_config"])
+    if spec.method in RECALL_VARIANT_METHODS:
+        dev_settings["recall_variant"] = {
+            "rearm_overrides": dict(spec.rearm_overrides) if spec.rearm_overrides is not None else None,
+            "progress_recall": dict(spec.progress_recall) if spec.progress_recall is not None else None,
+            "defer_cooldown": spec.defer_cooldown,
+            "triggers": raw.get("triggers"),
+            "monitor_rearms": raw.get("monitor_rearms"),
+            "rearm_config_applied": dict(raw["rearm_config"]),
+        }
+        if "recall_guard" in raw:
+            dev_settings["recall_variant"]["recall_guard"] = raw["recall_guard"]
     if spec.method == SELECTIVE_HYBRID_DEV:
         from src.compare.selective_bridge import (check_selective_settings, selective_applied_settings,
                                                   selective_cbs_calls)

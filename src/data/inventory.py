@@ -48,6 +48,7 @@ SPLIT_TO_ROLE = {"DEV": DEV, "PILOT": DEV, "EXTERNAL_REF": DEV, "VAL": VALIDATIO
 PREREGISTRATIONS = (
     ("scenarios/pilot_v2/", "registry/pilot_v2_prereg_v0.json"),
     ("scenarios/warehouse_v3_dev/", "scenarios/warehouse_v3_dev/prereg_wh8a_v0.json"),
+    ("scenarios/warehouse_v3_scale_dev/", "scenarios/warehouse_v3_scale_dev/prereg_scale_v0.json"),
 )
 
 # DEV instances that exist only in memory, built by DEV-only scripts
