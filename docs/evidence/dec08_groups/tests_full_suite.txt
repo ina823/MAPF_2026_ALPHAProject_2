@@ -1,0 +1,57 @@
+
+Subset runtime calls: 2
+Subset adapter calls: [{'planner': 'subset', 'call_index': 1, 'called': True, 'status': 'success', 'error': None, 'timeout_ms': 10000.0, 'solver_timeout_sec': 9.5, 'latency_ms': 355.2113000769168, 'solver_latency_ms': 350.2155999885872, 'budget_overrun_ms': 0.0, 'group': (0, 2), 'outside': (1, 3), 'paths': {0: [(4, 2), (3, 2), (3, 3), (3, 4), (2, 4), (1, 4), (1, 5), (1, 6), (1, 7), (2, 7), (3, 7), (4, 7), (4, 8)], 2: [(3, 3), (4, 3), (4, 2), (4, 1), (5, 1), (6, 1), (7, 1), (8, 1), (8, 2), (8, 3), (8, 4), (8, 4), (8, 4)]}, 'work_dir': WindowsPath('C:/Users/ina05/AppData/Local/Temp/tmpch3v88oj/subset_cbs/subset_cbs_call_01'), 'solver_input_agents': [('agent0', [2, 4], [8, 4]), ('agent1', [3, 3], [4, 8])], 'solver_input_obstacles_xy': [[1, 1], [2, 1], [1, 2], [2, 2], [5, 2], [6, 2], [5, 3], [6, 3], [4, 4], [2, 5], [3, 5], [5, 5], [2, 6], [3, 6], [6, 6], [7, 6], [6, 7], [7, 7]], 'pythonhashseed_env': '0'}, {'planner': 'subset', 'call_index': 2, 'called': True, 'status': 'timeout', 'error': 'DEV_INJECTED_SECOND_SUBSET_TIMEOUT', 'timeout_ms': 10000.0, 'solver_timeout_sec': 9.5, 'latency_ms': 2.1769999293610454, 'solver_latency_ms': 0.0, 'budget_overrun_ms': 0.0, 'group': (0, 3), 'outside': (1, 2), 'paths': None, 'work_dir': WindowsPath('C:/Users/ina05/AppData/Local/Temp/tmpch3v88oj/subset_cbs/subset_cbs_call_02'), 'solver_input_agents': None, 'solver_input_obstacles_xy': None, 'pythonhashseed_env': '0'}]
+Termination: SUCCESS
+Stop reason: None
+Safety scan: {'vertex_overlap_steps': [], 'edge_swaps': []}
+Transitions: [(5, 'TRIGGER', 'TRIGGER_PARTIAL_CANDIDATE'), (5, 'CBS_REQUEST', ''), (5, 'CBS_EXEC', ''), (8, 'IL_RESUME', 'EXEC_WINDOW_END'), (8, 'IL', ''), (10, 'TRIGGER', 'TRIGGER_PARTIAL_CANDIDATE'), (10, 'CBS_REQUEST', ''), (10, 'CBS_EXEC', ''), (13, 'IL_RESUME', 'EXEC_WINDOW_END'), (13, 'IL', '')]
+Selective outcomes: [(5, 'EXECUTE:L0', [('L0', 'success', 'success')]), (10, 'EXECUTE:G', [('L0', 'timeout', 'timeout'), ('G', 'success', 'success')])]
+CBS step indices: [5, 6, 7, 10, 11, 12]
+WH8-A wh8a_9x8 reachable=True il=IN_RANGE ood=IN_RANGE relations=0 test_risk=NONE_FOUND_NOT_APPROVED
+wrote C:\Users\ina05\AppData\Local\Temp\tmpzyu8kx6e\static_20261207_214201\static_checks.json
+no integrity problems
+REFUSED (nothing run or written):
+  - cbs.py not found under C:\Users\ina05\AppData\Local\Temp\tmp9_0fulq5\none
+  - solver commit None != 89f69e1
+REFUSED (nothing run or written):
+  - cbs.py not found under C:\Users\ina05\AppData\Local\Temp\tmpux3b_csf\none
+  - solver commit None != 89f69e1
+{
+  "preflight_errors": [
+    "solver root is not a git checkout: C:\\Users\\ina05\\AppData\\Local\\Temp\\tmp0qsr9bqb\\solver"
+  ],
+  "solver_root": "C:\\Users\\ina05\\AppData\\Local\\Temp\\tmp0qsr9bqb\\solver",
+  "solver_git": {
+    "commit": null,
+    "dirty": null
+  },
+  "project_git": {
+    "commit": "d815d143217e1ff1b542fe4289a37c42cbfef06b",
+    "dirty": true
+  },
+  "cbs_timeout_sec": 30,
+  "wall_limit_sec": 300,
+  "max_steps": 160,
+  "h_exec": 3,
+  "hash_seed_mode": "FIXED_DISABLED",
+  "hash_seed_parent_verified": "VERIFIED",
+  "hash_seed_inherited": "OK"
+}
+REFUSED (no CBS call, nothing written):
+  - cbs_timeout_sec must be an int in 1..30, got 31
+  - solver root is not a git checkout: C:\Users\ina05\AppData\Local\Temp\tmpr7pn98md\solver
+ABORTED: wall limit 0.05s reached
+----------------------------------------------------------------------
+Ran 1217 tests in 166.737s
+
+OK (skipped=23)
+REFUSED: PENDING:REAL_SUBSET_CBS -- no real subset CBS planner exists; nothing run or written.
+default_g_equals_global=True  (MOCK ONLY)
+wrote C:\Users\ina05\AppData\Local\Temp\tmpwmb4386d\20261207_214300_selective_mock_dev\summary.json
+REFUSED (nothing run or written):
+  - cbs.py not found under C:\Users\ina05\AppData\Local\Temp\tmplutyk9aq\nope
+  - solver commit None != 89f69e1
+  - PYTHONHASHSEED='random', need '0'
+REFUSED (nothing run or written):
+  - cbs.py not found under C:\Users\ina05\AppData\Local\Temp\tmppyliikv6\none
+  - solver commit None != 89f69e1

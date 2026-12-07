@@ -171,3 +171,22 @@ $PY -m scripts.warehouse_v3_scale_dev --out outputs/<새_폴더>
 - 반복 실행을 표본 수로 세기
 - 실패한 실행을 빼기
 - "Selective가 확장성이 좋다"거나 "계산량이 줄었다"고 쓰기 (이번 데이터는 반대 사례를 포함함)
+
+---
+
+## 9. 2차 작업 추가 (2026-12-08): Component 기반 Selective
+
+자세한 내용은 `docs/evidence/dec08_component_selective_report.md`를 보세요. 이 문서의 §8 작업 순서 중 1번(커밋), 2번(기존 테스트 실패 수정), 4번(L0 선택 단위 옵션), 5번(DEV 다중 인스턴스), 6번(같은 예산 비교)은 완료했습니다.
+
+- **브랜치**: `feature/ina-selective-component-dev`
+- **새 옵션** (`SelectiveConfig`, 기본값 = 기존 방식)
+  - `group_policy` = `UNION` | `TRIGGER_COMPONENT` | `PRIORITY_PACKING`
+  - `max_group_size`
+  - `blocker_expansion`, `blocker_depth`
+- **실험 실행**: `scripts/run_recall_policy_dev.py`의 `SEL_{COMP,PACK,COMPB,PACKB}_PA{6,12}_DEFER` 변형, `--h-exec {N|FULL}`, `--cbs-calibration K`
+- **집계와 그래프**: `scripts/summarize_groups_dev.py`, `scripts/plot_groups_dev.py` (그래프는 시스템 Python의 matplotlib으로)
+- **정식 실행 레시피**: `docs/evidence/dec08_groups/run_formal.sh`. 반드시 clean tree에서 실행하고, 출력은 저장소 밖에 두세요.
+- **핵심 결과 (DEV)**
+  - 16대 통로 폭 2: packing(호출 한도 12)이 4/4 성공, 같은 예산 Global은 2/4. 대신 packing은 Makespan이 더 길었습니다.
+  - 통로 폭 1(16·32대)과 32·64대: 모든 방법이 실패했습니다.
+- **우선 작업**: 보고서 §6 (요청당 그룹 수 민감도 → 사건당 상한 재검토 → 통로 폭 1 대책 → 적응형 실행 길이 → Validation 사전 등록)
