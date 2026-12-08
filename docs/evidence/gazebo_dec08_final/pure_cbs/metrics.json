@@ -1,0 +1,21 @@
+{
+  "method": "Pure CBS / 2 robots",
+  "source": "/workspace/MAPF_2026_ALPHAProject_2/docs/evidence/mapf_gazebo_final",
+  "outcome": "PASS: staged CBS run, final poses and stops, and NO ROBOT-TO-ROBOT CONTACT OBSERVED in 8 monitored contact topics",
+  "gazebo_pass": true,
+  "position_errors_m": {
+    "vehicle_blue": 0.005153,
+    "vehicle_green": 0.049369
+  },
+  "robot_to_robot_contacts": 0,
+  "contact_packets": 846310,
+  "python_all_at_goal": null,
+  "trigger": null,
+  "cbs_calls": null,
+  "cbs_group": null,
+  "outside_group": null,
+  "il_steps": null,
+  "cbs_steps": null,
+  "video": "/workspace/MAPF_2026_ALPHAProject_2/MAPF_Pure_CBS_Gazebo_2Robots.mp4",
+  "captured_frames": []
+}

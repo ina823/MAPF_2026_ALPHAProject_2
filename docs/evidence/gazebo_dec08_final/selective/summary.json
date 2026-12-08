@@ -1,0 +1,30 @@
+{
+  "outcome": "PASS",
+  "mode": "real Selective Hybrid P3F offline -> 3-robot Gazebo staged replay",
+  "no_map_walls_in_gazebo": true,
+  "physical_controller_online": false,
+  "selective": {
+    "class": "D",
+    "reason": "OUTSIDE_AT_GOAL_OR_NEVER_MOVED (not a P3 case)",
+    "steps": 11,
+    "outcome": "EXECUTE:L0",
+    "subset": [
+      0,
+      1
+    ],
+    "outside": [
+      2
+    ]
+  },
+  "contacts": {
+    "mode": "gazebo_transport13",
+    "topics": 12,
+    "packets": 2683046,
+    "ground_contacts": 2683046,
+    "robot_to_robot_contacts": 0,
+    "other_contacts": 0,
+    "collision_examples": [],
+    "errors": []
+  },
+  "state_tlog_bytes": 367173632
+}

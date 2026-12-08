@@ -1,0 +1,23 @@
+{
+  "method": "Selective Hybrid P3F DEV / 3 robots",
+  "source": "/workspace/mapf_results/selective_video_latest",
+  "outcome": "PASS",
+  "gazebo_pass": true,
+  "position_errors_m": null,
+  "robot_to_robot_contacts": 0,
+  "contact_packets": 2683046,
+  "python_all_at_goal": true,
+  "trigger": 7,
+  "cbs_calls": 1,
+  "cbs_group": [
+    0,
+    1
+  ],
+  "outside_group": [
+    2
+  ],
+  "il_steps": 8,
+  "cbs_steps": 3,
+  "video": "/workspace/MAPF_2026_ALPHAProject_2/\tMAPF_Selective_Hybrid_Gazebo_3Robots.mp4",
+  "captured_frames": []
+}

@@ -1,0 +1,24 @@
+{
+  "method": "Global Hybrid DEV / 2 robots",
+  "source": "/workspace/mapf_results/hybrid_video_latest",
+  "outcome": "PASS",
+  "gazebo_pass": true,
+  "position_errors_m": {
+    "vehicle_blue": 0.041715,
+    "vehicle_green": 0.04766
+  },
+  "robot_to_robot_contacts": 0,
+  "contact_packets": 1083637,
+  "python_all_at_goal": true,
+  "trigger": {
+    "t": 2,
+    "reason": "TRIGGER_FULL_REPEAT"
+  },
+  "cbs_calls": 1,
+  "cbs_group": null,
+  "outside_group": null,
+  "il_steps": 2,
+  "cbs_steps": 4,
+  "video": "/workspace/MAPF_2026_ALPHAProject_2/MAPF_Global_Hybrid_Gazebo_2Robots.mp4",
+  "captured_frames": []
+}

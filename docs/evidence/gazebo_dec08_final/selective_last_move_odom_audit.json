@@ -1,0 +1,25 @@
+{
+  "measurement": "last_logged_move_odometry",
+  "ground_truth": false,
+  "final_goal_error_confirmed": false,
+  "robots": {
+    "vehicle_blue": {
+      "last_move_t": 11,
+      "last_move_target": "(16.0, 0.0)",
+      "last_move_final_odom": "(15.957, 0.000)",
+      "last_move_position_error_m": 0.0435
+    },
+    "vehicle_green": {
+      "last_move_t": 10,
+      "last_move_target": "(0.0, -16.0)",
+      "last_move_final_odom": "(-0.018, -15.955)",
+      "last_move_position_error_m": 0.0485
+    },
+    "vehicle_yellow": {
+      "last_move_t": 6,
+      "last_move_target": "(0.0, -24.0)",
+      "last_move_final_odom": "(-0.018, -23.955)",
+      "last_move_position_error_m": 0.0485
+    }
+  }
+}

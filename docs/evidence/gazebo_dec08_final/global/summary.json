@@ -1,0 +1,108 @@
+{
+  "outcome": "PASS",
+  "experiment": "Global Hybrid DEV offline trace replay in Gazebo",
+  "method": "actual IL+DeadlockMonitor+CBS+PathGuard trace; staged physical waypoint replay",
+  "world": "open floor with 2 physical diff_drive robots",
+  "folder": "/workspace/mapf_results/hybrid_video_20261207_204549",
+  "hybrid_episode": {
+    "mode": "GLOBAL_HYBRID_DEV",
+    "verdict": "PASS",
+    "trigger": {
+      "t": 2,
+      "reason": "TRIGGER_FULL_REPEAT"
+    },
+    "sources": [
+      "IL",
+      "IL",
+      "CBS",
+      "CBS",
+      "CBS",
+      "CBS"
+    ],
+    "transitions": [
+      {
+        "t": 2,
+        "from": "IL",
+        "to": "TRIGGER",
+        "reason": "TRIGGER_FULL_REPEAT"
+      },
+      {
+        "t": 2,
+        "from": "TRIGGER",
+        "to": "CBS_REQUEST",
+        "reason": ""
+      },
+      {
+        "t": 2,
+        "from": "CBS_REQUEST",
+        "to": "CBS_EXEC",
+        "reason": ""
+      }
+    ]
+  },
+  "robots": {
+    "vehicle_blue": {
+      "odom_position": [
+        15.958285162226817,
+        7.797144898643735e-13
+      ],
+      "odom_target": [
+        16.0,
+        0.0
+      ],
+      "position_error_m": 0.041715,
+      "velocity_xyz_angular_xyz": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "watchdog": {
+        "state": "READY",
+        "fault": null,
+        "health": "OK",
+        "stop_check": "CONFIRMED"
+      }
+    },
+    "vehicle_green": {
+      "odom_position": [
+        -0.017427073172038482,
+        -15.95563997330903
+      ],
+      "odom_target": [
+        0.0,
+        -16.0
+      ],
+      "position_error_m": 0.04766,
+      "velocity_xyz_angular_xyz": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "watchdog": {
+        "state": "READY",
+        "fault": null,
+        "health": "OK",
+        "stop_check": "CONFIRMED"
+      }
+    }
+  },
+  "contacts": {
+    "mode": "gazebo_transport13",
+    "topics": 8,
+    "packets": 1083637,
+    "ground_contacts": 1083637,
+    "robot_to_robot_contacts": 0,
+    "other_contacts": 0,
+    "collision_examples": [],
+    "errors": []
+  },
+  "gazebo_log_exists": true,
+  "gazebo_state_log": "/workspace/mapf_results/hybrid_video_20261207_204549/gazebo_log/state.tlog",
+  "gazebo_log_bytes": 202768384
+}

@@ -1,0 +1,78 @@
+{
+  "outcome": "PASS: staged CBS run, final poses and stops, and NO ROBOT-TO-ROBOT CONTACT OBSERVED in 8 monitored contact topics",
+  "source": "CBS staged barrier runner",
+  "world": "intersection_2robots_contacts.sdf",
+  "sensor_topics": [
+    "/world/diff_drive/model/vehicle_blue/link/chassis/sensor/mapf_contact_monitor/contact",
+    "/world/diff_drive/model/vehicle_blue/link/left_wheel/sensor/mapf_contact_monitor/contact",
+    "/world/diff_drive/model/vehicle_blue/link/right_wheel/sensor/mapf_contact_monitor/contact",
+    "/world/diff_drive/model/vehicle_blue/link/caster/sensor/mapf_contact_monitor/contact",
+    "/world/diff_drive/model/vehicle_green/link/chassis/sensor/mapf_contact_monitor/contact",
+    "/world/diff_drive/model/vehicle_green/link/left_wheel/sensor/mapf_contact_monitor/contact",
+    "/world/diff_drive/model/vehicle_green/link/right_wheel/sensor/mapf_contact_monitor/contact",
+    "/world/diff_drive/model/vehicle_green/link/caster/sensor/mapf_contact_monitor/contact"
+  ],
+  "robots": {
+    "vehicle_blue": {
+      "odom_position": [
+        15.994846829167356,
+        2.776516982925564e-13
+      ],
+      "odom_target": [
+        16.0,
+        0.0
+      ],
+      "position_error_m": 0.005153,
+      "velocity_xyz_angular_xyz": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "watchdog": {
+        "state": "READY",
+        "fault": null,
+        "health": "OK",
+        "stop_check": "CONFIRMED"
+      }
+    },
+    "vehicle_green": {
+      "odom_position": [
+        -0.018003027823080064,
+        -15.954030051371204
+      ],
+      "odom_target": [
+        0.0,
+        -16.0
+      ],
+      "position_error_m": 0.049369,
+      "velocity_xyz_angular_xyz": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "watchdog": {
+        "state": "READY",
+        "fault": null,
+        "health": "OK",
+        "stop_check": "CONFIRMED"
+      }
+    }
+  },
+  "collision_monitor": {
+    "mode": "gazebo_transport13",
+    "topics": 8,
+    "packets": 846310,
+    "ground_contacts": 846310,
+    "robot_to_robot_contacts": 0,
+    "other_contacts": 0,
+    "collision_examples": [],
+    "errors": []
+  },
+  "execution_returncode": 0
+}

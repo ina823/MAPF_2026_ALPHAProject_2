@@ -1,0 +1,400 @@
+{
+  "mode": "GLOBAL_HYBRID_DEV",
+  "dev_only_policies": {
+    "h_exec": "max_steps=80 (whole CBS path, DEV only)",
+    "resume": "SAFE_STOP after the path (no IL resume, DEV only)",
+    "recall": "first Trigger only (DEV only)"
+  },
+  "verdict": "PASS",
+  "first_failed_check": null,
+  "checks": [
+    {
+      "name": "cbs_called_once_on_trigger",
+      "ok": true
+    },
+    {
+      "name": "s_t_equals_simulator_state",
+      "ok": true
+    },
+    {
+      "name": "cbs_status_success",
+      "ok": true
+    },
+    {
+      "name": "boundary_path_guard_accepted",
+      "ok": true
+    },
+    {
+      "name": "path0_equals_s_t",
+      "ok": true
+    },
+    {
+      "name": "first_cbs_step_reaches_path1",
+      "ok": true
+    },
+    {
+      "name": "whole_path_executed",
+      "ok": true
+    },
+    {
+      "name": "expected_equals_actual_every_step",
+      "ok": true
+    },
+    {
+      "name": "no_overlap_any_step",
+      "ok": true
+    },
+    {
+      "name": "all_at_goal",
+      "ok": true
+    },
+    {
+      "name": "termination_success",
+      "ok": true
+    }
+  ],
+  "reproduce": "/workspace/.venv-mapf/bin/python3 -m scripts.run_corridor_hybrid_e2e --solver-root /workspace/third_party/multi_agent_path_planning/centralized/cbs --scenario /workspace/MAPF_2026_ALPHAProject_2/scenarios/controlled/scenario_intersection_n2.json --out-root /workspace/mapf_results/hybrid_video_20261207_204549/episodes --timeout-sec 30 --max-steps 80",
+  "scenario": "/workspace/MAPF_2026_ALPHAProject_2/scenarios/controlled/scenario_intersection_n2.json",
+  "checkpoint": "/workspace/MAPF_2026_ALPHAProject_2/checkpoints/cnn_navhint.pt",
+  "max_steps": 80,
+  "solver_root": "/workspace/third_party/multi_agent_path_planning/centralized/cbs",
+  "solver_git": {
+    "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+    "dirty": false
+  },
+  "project_git": {
+    "commit": "ba58683ebfb1cc8358865244624d9c6798140417",
+    "dirty": true
+  },
+  "first_trigger": {
+    "t": 2,
+    "reason": "TRIGGER_FULL_REPEAT"
+  },
+  "s_t": {
+    "0": [
+      3,
+      2
+    ],
+    "1": [
+      2,
+      3
+    ]
+  },
+  "cbs_calls": [
+    {
+      "trigger_timestep": 2,
+      "agent_order": [
+        0,
+        1
+      ],
+      "s_t": {
+        "0": [
+          3,
+          2
+        ],
+        "1": [
+          2,
+          3
+        ]
+      },
+      "status": "success",
+      "accepted": true,
+      "reason": "",
+      "error": null,
+      "latency_ms": 109.57413199867005,
+      "artifacts_dir": "/workspace/mapf_results/hybrid_video_20261207_204549/episodes/20261207_204554_intersection_n2_GLOBAL_HYBRID_DEV/cbs/cbs_call_01/outputs/paths/replan",
+      "paths": {
+        "0": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "1": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    }
+  ],
+  "path1": {
+    "0": [
+      3,
+      2
+    ],
+    "1": [
+      3,
+      3
+    ]
+  },
+  "cbs_exec_trace": [
+    {
+      "t": 3,
+      "k": 1,
+      "expected": {
+        "0": [
+          3,
+          2
+        ],
+        "1": [
+          3,
+          3
+        ]
+      },
+      "actual": {
+        "0": [
+          3,
+          2
+        ],
+        "1": [
+          3,
+          3
+        ]
+      },
+      "match": true,
+      "overlap": false
+    },
+    {
+      "t": 4,
+      "k": 2,
+      "expected": {
+        "0": [
+          3,
+          3
+        ],
+        "1": [
+          4,
+          3
+        ]
+      },
+      "actual": {
+        "0": [
+          3,
+          3
+        ],
+        "1": [
+          4,
+          3
+        ]
+      },
+      "match": true,
+      "overlap": false
+    },
+    {
+      "t": 5,
+      "k": 3,
+      "expected": {
+        "0": [
+          3,
+          4
+        ],
+        "1": [
+          5,
+          3
+        ]
+      },
+      "actual": {
+        "0": [
+          3,
+          4
+        ],
+        "1": [
+          5,
+          3
+        ]
+      },
+      "match": true,
+      "overlap": false
+    },
+    {
+      "t": 6,
+      "k": 4,
+      "expected": {
+        "0": [
+          3,
+          5
+        ],
+        "1": [
+          5,
+          3
+        ]
+      },
+      "actual": {
+        "0": [
+          3,
+          5
+        ],
+        "1": [
+          5,
+          3
+        ]
+      },
+      "match": true,
+      "overlap": false
+    }
+  ],
+  "exec_mismatch": null,
+  "overlap_any_step": false,
+  "all_at_goal": true,
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "safe_stop": null,
+  "last_state": {
+    "t": 6,
+    "positions": {
+      "0": [
+        3,
+        5
+      ],
+      "1": [
+        5,
+        3
+      ]
+    }
+  },
+  "goals": {
+    "0": [
+      3,
+      5
+    ],
+    "1": [
+      5,
+      3
+    ]
+  },
+  "steps": 6,
+  "action_sources": [
+    "IL",
+    "IL",
+    "CBS",
+    "CBS",
+    "CBS",
+    "CBS"
+  ],
+  "transitions": [
+    {
+      "t": 2,
+      "from": "IL",
+      "to": "TRIGGER",
+      "reason": "TRIGGER_FULL_REPEAT"
+    },
+    {
+      "t": 2,
+      "from": "TRIGGER",
+      "to": "CBS_REQUEST",
+      "reason": ""
+    },
+    {
+      "t": 2,
+      "from": "CBS_REQUEST",
+      "to": "CBS_EXEC",
+      "reason": ""
+    }
+  ],
+  "trajectory": [
+    {
+      "0": [
+        3,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ]
+    },
+    {
+      "0": [
+        3,
+        2
+      ],
+      "1": [
+        2,
+        3
+      ]
+    },
+    {
+      "0": [
+        3,
+        2
+      ],
+      "1": [
+        2,
+        3
+      ]
+    },
+    {
+      "0": [
+        3,
+        2
+      ],
+      "1": [
+        3,
+        3
+      ]
+    },
+    {
+      "0": [
+        3,
+        3
+      ],
+      "1": [
+        4,
+        3
+      ]
+    },
+    {
+      "0": [
+        3,
+        4
+      ],
+      "1": [
+        5,
+        3
+      ]
+    },
+    {
+      "0": [
+        3,
+        5
+      ],
+      "1": [
+        5,
+        3
+      ]
+    }
+  ]
+}
