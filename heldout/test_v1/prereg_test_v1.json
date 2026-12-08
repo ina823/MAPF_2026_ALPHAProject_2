@@ -1,0 +1,513 @@
+{
+  "prereg_schema": 1,
+  "title": "Alpha2 held-out Test set v1 (warehouse, 8/16/32 agents x aisle 1/2 x 5 layouts) and Test protocol: written AFTER the policy freeze 2da2533 and BEFORE generation",
+  "recorded_at": "2026-12-08",
+  "recorded_by": "Claude Code session, requested by ina823",
+  "split_intent": "TEST (held-out): generated after the V4 freeze, run once, never used to change the policy.",
+  "policy_freeze": "heldout/validation_v1/policy_freeze_v1.json @ commit 2da2533 (selected C4 = SEL_PACK_N48_G4_SF_ER)",
+  "separation": {
+    "seed_range": "2000-2029",
+    "parameter_range": "station_rows = 3 for every Test instance (DEV and Validation use 2; Validation uses cross_w = 3)",
+    "map_check": "normalized maps must differ from every DEV and Validation instance before any run",
+    "location": "heldout/test_v1"
+  },
+  "reduced_scope": "planned ~75 Test instances over 3 structure types; this Test has 30 instances of one generator type -- reported as a reduced held-out Test",
+  "methods": [
+    "IL_ONLY",
+    "SAFETY_ONLY",
+    "PURE_CBS",
+    "GLOBAL_N2 (existing Global Hybrid)",
+    "GLOBAL_PA48_DEFER (Global with the frozen policy's recall budget)",
+    "SEL_N2 (existing Selective)",
+    "SEL_PA6_DEFER (recall-improved Selective)",
+    "SEL_PACK_PA12_DEFER (component-based packing)",
+    "SEL_PACK_N48_G4_SF_ER (frozen adaptive Selective)"
+  ],
+  "conditions": "identical to Validation: h_exec 3, cooldown 2 (+deferral where the method has it), cumulative CBS 60 s, Selective 30 s / request, Pure / Global 30 s per call, max_steps 160, PYTHONHASHSEED 0, one run per instance, guarded sequential driver, output outside the repository",
+  "reporting": "success counted per instance; every run kept; environment-invalid units are marked and re-run once with the same frozen code, never replaced by a different policy",
+  "selection_rule": {
+    "no_replacement": "no instance is replaced or dropped after generation"
+  },
+  "candidates": [
+    {
+      "candidate_id": "T8W2-1",
+      "slug": "t8w2_1",
+      "seed": 2000,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 2,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "T8W2-2",
+      "slug": "t8w2_2",
+      "seed": 2001,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 2,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "T8W2-3",
+      "slug": "t8w2_3",
+      "seed": 2002,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 1,
+        "rack_len": 3,
+        "rack_w": 2,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "T8W2-4",
+      "slug": "t8w2_4",
+      "seed": 2003,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 2,
+        "rack_len": 2,
+        "rack_w": 2,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "T8W2-5",
+      "slug": "t8w2_5",
+      "seed": 2004,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 1,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "T8W1-1",
+      "slug": "t8w1_1",
+      "seed": 2005,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 3,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "T8W1-2",
+      "slug": "t8w1_2",
+      "seed": 2006,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 3,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "T8W1-3",
+      "slug": "t8w1_3",
+      "seed": 2007,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "T8W1-4",
+      "slug": "t8w1_4",
+      "seed": 2008,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 3,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "T8W1-5",
+      "slug": "t8w1_5",
+      "seed": 2009,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 4,
+        "n_up": 4
+      }
+    },
+    {
+      "candidate_id": "T16W2-1",
+      "slug": "t16w2_1",
+      "seed": 2010,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 3,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "T16W2-2",
+      "slug": "t16w2_2",
+      "seed": 2011,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 3,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "T16W2-3",
+      "slug": "t16w2_3",
+      "seed": 2012,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 3,
+        "rack_len": 3,
+        "rack_w": 2,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "T16W2-4",
+      "slug": "t16w2_4",
+      "seed": 2013,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "T16W2-5",
+      "slug": "t16w2_5",
+      "seed": 2014,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "T16W1-1",
+      "slug": "t16w1_1",
+      "seed": 2015,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "T16W1-2",
+      "slug": "t16w1_2",
+      "seed": 2016,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 5,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "T16W1-3",
+      "slug": "t16w1_3",
+      "seed": 2017,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 6,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "T16W1-4",
+      "slug": "t16w1_4",
+      "seed": 2018,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 4,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "T16W1-5",
+      "slug": "t16w1_5",
+      "seed": 2019,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 5,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 8,
+        "n_up": 8
+      }
+    },
+    {
+      "candidate_id": "T32W2-1",
+      "slug": "t32w2_1",
+      "seed": 2020,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 5,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "T32W2-2",
+      "slug": "t32w2_2",
+      "seed": 2021,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 5,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "T32W2-3",
+      "slug": "t32w2_3",
+      "seed": 2022,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 6,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "T32W2-4",
+      "slug": "t32w2_4",
+      "seed": 2023,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 5,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "T32W2-5",
+      "slug": "t32w2_5",
+      "seed": 2024,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 6,
+        "rack_len": 3,
+        "rack_w": 1,
+        "aisle_w": 2,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "T32W1-1",
+      "slug": "t32w1_1",
+      "seed": 2025,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 8,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "T32W1-2",
+      "slug": "t32w1_2",
+      "seed": 2026,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 9,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "T32W1-3",
+      "slug": "t32w1_3",
+      "seed": 2027,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 8,
+        "rack_len": 6,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "T32W1-4",
+      "slug": "t32w1_4",
+      "seed": 2028,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 8,
+        "rack_len": 5,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 16,
+        "n_up": 16
+      }
+    },
+    {
+      "candidate_id": "T32W1-5",
+      "slug": "t32w1_5",
+      "seed": 2029,
+      "tier": "TEST",
+      "params": {
+        "n_racks": 9,
+        "rack_len": 4,
+        "rack_w": 1,
+        "aisle_w": 1,
+        "cross_w": 2,
+        "station_rows": 3,
+        "n_down": 16,
+        "n_up": 16
+      }
+    }
+  ]
+}
