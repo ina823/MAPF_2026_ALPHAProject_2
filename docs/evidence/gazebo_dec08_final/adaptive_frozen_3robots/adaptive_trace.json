@@ -1,0 +1,950 @@
+{
+  "method": "SELECTIVE_HYBRID_DEV",
+  "dev_settings": {
+    "h_exec": 3,
+    "ladder": [
+      "L0",
+      "L1",
+      "G"
+    ],
+    "total_budget_ms": 30000.0,
+    "max_attempts": 3,
+    "outside_wait_policy": "DEV_UNVERIFIED",
+    "status": "development setting, not an agreed project policy",
+    "partial_trigger_k": 2,
+    "level_timeout_ms": {
+      "L0": 10000.0,
+      "L1": 10000.0,
+      "G": 20000.0
+    },
+    "reserve_ms": 500.0,
+    "recall_variant": {
+      "rearm_overrides": {
+        "max_cbs_calls": 48
+      },
+      "progress_recall": {
+        "max_no_progress_calls": 2,
+        "max_calls_per_event": 2,
+        "event_reset_on_progress": true
+      },
+      "defer_cooldown": true,
+      "triggers": [
+        {
+          "t": 3,
+          "first_seen": null,
+          "period": null,
+          "blocking_type": "NONE",
+          "positions": {
+            "0": [
+              3,
+              2
+            ],
+            "1": [
+              2,
+              3
+            ],
+            "2": [
+              3,
+              10
+            ]
+          },
+          "cbs_calls_before": 0,
+          "reason": "TRIGGER_PARTIAL_CANDIDATE",
+          "extra_event": {
+            "t": 3,
+            "group": [
+              0,
+              1
+            ],
+            "key_kind": "vertex",
+            "key_cells": [
+              [
+                3,
+                3
+              ]
+            ],
+            "conflict_streak": 2,
+            "no_progress": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "parked_in_group": [],
+            "conflicted_outside_key": [],
+            "group_smaller_than_all": true,
+            "rule_version": "partial-trigger-candidate-v0"
+          },
+          "recall_guard": {
+            "t": 3,
+            "rule_version": "progress-recall-v0",
+            "cbs_calls_before": 0,
+            "potential": 9,
+            "best_potential_before": null,
+            "progress": false,
+            "first_call": true,
+            "no_progress_streak_before": 0,
+            "no_progress_streak_after": 1,
+            "at_goal": [],
+            "new_at_goal": [],
+            "lost_goal": [],
+            "event_key": [
+              "TRIGGER_PARTIAL_CANDIDATE",
+              [
+                0,
+                1
+              ]
+            ],
+            "event_calls_before": 0,
+            "event_counts_reset": false,
+            "refusal": null
+          },
+          "outcome": "CBS_REQUEST"
+        }
+      ],
+      "monitor_rearms": [
+        {
+          "t": 6,
+          "positions": {
+            "0": [
+              3,
+              4
+            ],
+            "1": [
+              5,
+              3
+            ],
+            "2": [
+              3,
+              10
+            ]
+          },
+          "after_call": 1,
+          "resume_reason": "EXEC_WINDOW_END"
+        }
+      ],
+      "h_exec": null,
+      "selective_groups": {
+        "group_policy": "PRIORITY_PACKING",
+        "pack_max_groups": 4,
+        "pack_order": "SMALL_FIRST"
+      },
+      "rearm_config_applied": {
+        "max_cbs_calls": 48,
+        "cooldown_steps": 2,
+        "cbs_time_budget_ms": 60000.0
+      },
+      "recall_guard": {
+        "rule_version": "progress-recall-v0",
+        "config": {
+          "max_no_progress_calls": 2,
+          "max_calls_per_event": 2,
+          "event_reset_on_progress": true
+        },
+        "evaluations": [
+          {
+            "t": 3,
+            "rule_version": "progress-recall-v0",
+            "cbs_calls_before": 0,
+            "potential": 9,
+            "best_potential_before": null,
+            "progress": false,
+            "first_call": true,
+            "no_progress_streak_before": 0,
+            "no_progress_streak_after": 1,
+            "at_goal": [],
+            "new_at_goal": [],
+            "lost_goal": [],
+            "event_key": [
+              "TRIGGER_PARTIAL_CANDIDATE",
+              [
+                0,
+                1
+              ]
+            ],
+            "event_calls_before": 0,
+            "event_counts_reset": false,
+            "refusal": null
+          }
+        ],
+        "committed": 1
+      },
+      "selective_requests": [
+        {
+          "call_index": 1,
+          "trigger_t": 3,
+          "outcome": "EXECUTE:L0_PACKED",
+          "wfg_groups": [
+            [
+              0,
+              1
+            ]
+          ],
+          "levels": [
+            {
+              "level": "L0",
+              "group": [
+                0,
+                1
+              ],
+              "viable": true,
+              "skip_reason": "",
+              "goal_blocked": [],
+              "unreachable": []
+            },
+            {
+              "level": "L1",
+              "group": [],
+              "viable": false,
+              "skip_reason": "NOT_IN_LADDER",
+              "goal_blocked": [],
+              "unreachable": []
+            },
+            {
+              "level": "G",
+              "group": [
+                0,
+                1,
+                2
+              ],
+              "viable": true,
+              "skip_reason": "",
+              "goal_blocked": [],
+              "unreachable": []
+            }
+          ],
+          "attempts": [
+            {
+              "level": "L0",
+              "group": [
+                0,
+                1
+              ],
+              "status": "success",
+              "latency_ms": 1012.7190639977925,
+              "timeout_ms": 10000.0,
+              "full_check_ok": true,
+              "full_check_reason": ""
+            }
+          ],
+          "executed_group": [
+            0,
+            1
+          ],
+          "group_policy": "PRIORITY_PACKING",
+          "trigger_agents": [
+            0,
+            1
+          ],
+          "group_choice": "PACKING",
+          "group_candidates": [
+            [
+              [
+                0,
+                1
+              ],
+              {
+                "max_stall": 2,
+                "skipped_before": 0,
+                "blocked_in_group": 2,
+                "score": 2
+              }
+            ]
+          ],
+          "packing": [
+            {
+              "group": [
+                0,
+                1
+              ],
+              "level": "L0",
+              "solved_group": [
+                0,
+                1
+              ],
+              "status": "success",
+              "latency_ms": 1012.7190639977925,
+              "outcome": "KEPT"
+            }
+          ],
+          "blocker_expansion": null,
+          "analysis_error": null
+        }
+      ]
+    },
+    "applied": {
+      "h_exec": 3,
+      "ladder": [
+        "L0",
+        "L1",
+        "G"
+      ],
+      "total_budget_ms": 30000.0,
+      "max_attempts": 3,
+      "level_timeout_ms": {
+        "L0": 10000.0,
+        "L1": 10000.0,
+        "G": 20000.0
+      },
+      "reserve_ms": {
+        "subset": 500.0,
+        "global": 500.0
+      },
+      "acknowledge_unverified_outside_policy": true,
+      "partial_trigger_detectors": {
+        "K2": {
+          "k_conflict": 2,
+          "k_no_progress": 2
+        }
+      },
+      "deadlock_monitor": {
+        "class": "DeadlockMonitor",
+        "config": {
+          "no_progress_window": null,
+          "k_label_window": null
+        }
+      },
+      "rearm": {
+        "max_cbs_calls": 48,
+        "cooldown_steps": 2,
+        "cbs_time_budget_ms": 60000.0
+      },
+      "unobserved": []
+    }
+  },
+  "run_id": "20261208_090503_scenario_SELECTIVE_HYBRID_DEV",
+  "run_dir": "/workspace/mapf_results/adaptive_gazebo_20261208_090438/python_run/runs/SEL_PACK_N48_G4_SF_ER/20261208_090503_scenario_SELECTIVE_HYBRID_DEV",
+  "scenario": "/workspace/mapf_results/adaptive_gazebo_20261208_090438/scenario.json",
+  "scenario_sha256": "0c9bc4e53c7fd5a333f22bd7c8adb07a1d312fa3ad8065b0bd8b36d1a9c2e30e",
+  "grid_sha256": "bea48e45612237d8c1d41a1d005b2283177909663ec4959fff9714cec0485439",
+  "checkpoint": "/workspace/mapf_results/adaptive_code_1cc8e1f/checkpoints/cnn_navhint.pt",
+  "checkpoint_sha256": "eb92f2f7487342d958fd8c6b23dc951cafe36f1109a2293c2e37907313cf3471",
+  "max_steps": 160,
+  "cbs_timeout_sec": 30,
+  "agent_ids": [
+    0,
+    1,
+    2
+  ],
+  "starts": {
+    "0": [
+      3,
+      1
+    ],
+    "1": [
+      1,
+      3
+    ],
+    "2": [
+      0,
+      10
+    ]
+  },
+  "goals": {
+    "0": [
+      3,
+      5
+    ],
+    "1": [
+      5,
+      3
+    ],
+    "2": [
+      6,
+      10
+    ]
+  },
+  "termination": "SUCCESS",
+  "termination_source": "RUNNER",
+  "stop_reason": null,
+  "all_at_goal": true,
+  "timed_out": false,
+  "steps": 9,
+  "trajectory": [
+    {
+      "0": [
+        3,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        0,
+        10
+      ]
+    },
+    {
+      "0": [
+        3,
+        2
+      ],
+      "1": [
+        2,
+        3
+      ],
+      "2": [
+        1,
+        10
+      ]
+    },
+    {
+      "0": [
+        3,
+        2
+      ],
+      "1": [
+        2,
+        3
+      ],
+      "2": [
+        2,
+        10
+      ]
+    },
+    {
+      "0": [
+        3,
+        2
+      ],
+      "1": [
+        2,
+        3
+      ],
+      "2": [
+        3,
+        10
+      ]
+    },
+    {
+      "0": [
+        3,
+        2
+      ],
+      "1": [
+        3,
+        3
+      ],
+      "2": [
+        3,
+        10
+      ]
+    },
+    {
+      "0": [
+        3,
+        3
+      ],
+      "1": [
+        4,
+        3
+      ],
+      "2": [
+        3,
+        10
+      ]
+    },
+    {
+      "0": [
+        3,
+        4
+      ],
+      "1": [
+        5,
+        3
+      ],
+      "2": [
+        3,
+        10
+      ]
+    },
+    {
+      "0": [
+        3,
+        5
+      ],
+      "1": [
+        5,
+        3
+      ],
+      "2": [
+        4,
+        10
+      ]
+    },
+    {
+      "0": [
+        3,
+        5
+      ],
+      "1": [
+        5,
+        3
+      ],
+      "2": [
+        5,
+        10
+      ]
+    },
+    {
+      "0": [
+        3,
+        5
+      ],
+      "1": [
+        5,
+        3
+      ],
+      "2": [
+        6,
+        10
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "0": 3,
+      "1": 1,
+      "2": 1
+    },
+    {
+      "0": 3,
+      "1": 1,
+      "2": 1
+    },
+    {
+      "0": 3,
+      "1": 1,
+      "2": 1
+    },
+    {
+      "0": 4,
+      "1": 1,
+      "2": 4
+    },
+    {
+      "0": 3,
+      "1": 1,
+      "2": 4
+    },
+    {
+      "0": 3,
+      "1": 1,
+      "2": 4
+    },
+    {
+      "0": 3,
+      "1": 4,
+      "2": 1
+    },
+    {
+      "0": 4,
+      "1": 4,
+      "2": 1
+    },
+    {
+      "0": 4,
+      "1": 4,
+      "2": 1
+    }
+  ],
+  "action_sources": [
+    "IL",
+    "IL",
+    "IL",
+    "CBS",
+    "CBS",
+    "CBS",
+    "IL",
+    "IL",
+    "IL"
+  ],
+  "overlap_any_step": false,
+  "first_overlap_t": null,
+  "overlap_checked_at_runtime": true,
+  "integrity_unhandled": false,
+  "cbs_calls": [
+    {
+      "trigger_timestep": 3,
+      "agent_order": [
+        0,
+        1,
+        2
+      ],
+      "s_t": {
+        "0": [
+          3,
+          2
+        ],
+        "1": [
+          2,
+          3
+        ],
+        "2": [
+          3,
+          10
+        ]
+      },
+      "status": "success",
+      "accepted": true,
+      "reason": "",
+      "error": null,
+      "latency_ms": 1012.7190639977925
+    }
+  ],
+  "planner_calls": [
+    {
+      "request_index": 1,
+      "attempt_index": 1,
+      "solver_root": "/workspace/third_party/multi_agent_path_planning/centralized/cbs",
+      "work_dir": "/workspace/mapf_results/adaptive_gazebo_20261208_090438/python_run/runs/SEL_PACK_N48_G4_SF_ER/20261208_090503_scenario_SELECTIVE_HYBRID_DEV/selective_cbs/subset_cbs/subset_cbs_call_01",
+      "timeout_sec": 9.5,
+      "status": "success",
+      "ladder_status": "success",
+      "level": "L0",
+      "group": [
+        0,
+        1
+      ],
+      "called": true,
+      "solver_invoked": true,
+      "request_trigger_t": 3,
+      "request_outcome": "EXECUTE:L0_PACKED",
+      "request_returned_status": "success",
+      "request_attempt_count": 1,
+      "returned_plan": false,
+      "timeout_ms": 10000.0,
+      "latency_ms": 1012.7190639977925,
+      "pythonhashseed_env": "0",
+      "solver_input_path": "/workspace/mapf_results/adaptive_gazebo_20261208_090438/python_run/runs/SEL_PACK_N48_G4_SF_ER/20261208_090503_scenario_SELECTIVE_HYBRID_DEV/selective_cbs/subset_cbs/subset_cbs_call_01/outputs/paths/replan/solver_input.yaml",
+      "solver_input_sha256": "b4b057b0cbc9b88b24b56c6b1c174cfea8626a4f91889ae49590eded4bea8a08",
+      "solver_input_status": "RECORDED",
+      "paths": {
+        "0": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "1": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    }
+  ],
+  "cbs_exec_trace": [
+    {
+      "t": 4,
+      "k": 1,
+      "expected": {
+        "0": [
+          3,
+          2
+        ],
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          10
+        ]
+      },
+      "actual": {
+        "0": [
+          3,
+          2
+        ],
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          10
+        ]
+      },
+      "match": true,
+      "overlap": false
+    },
+    {
+      "t": 5,
+      "k": 2,
+      "expected": {
+        "0": [
+          3,
+          3
+        ],
+        "1": [
+          4,
+          3
+        ],
+        "2": [
+          3,
+          10
+        ]
+      },
+      "actual": {
+        "0": [
+          3,
+          3
+        ],
+        "1": [
+          4,
+          3
+        ],
+        "2": [
+          3,
+          10
+        ]
+      },
+      "match": true,
+      "overlap": false
+    },
+    {
+      "t": 6,
+      "k": 3,
+      "expected": {
+        "0": [
+          3,
+          4
+        ],
+        "1": [
+          5,
+          3
+        ],
+        "2": [
+          3,
+          10
+        ]
+      },
+      "actual": {
+        "0": [
+          3,
+          4
+        ],
+        "1": [
+          5,
+          3
+        ],
+        "2": [
+          3,
+          10
+        ]
+      },
+      "match": true,
+      "overlap": false
+    }
+  ],
+  "transitions": [
+    {
+      "t": 3,
+      "from": "IL",
+      "to": "TRIGGER",
+      "reason": "TRIGGER_PARTIAL_CANDIDATE"
+    },
+    {
+      "t": 3,
+      "from": "TRIGGER",
+      "to": "CBS_REQUEST",
+      "reason": ""
+    },
+    {
+      "t": 3,
+      "from": "CBS_REQUEST",
+      "to": "CBS_EXEC",
+      "reason": ""
+    },
+    {
+      "t": 6,
+      "from": "CBS_EXEC",
+      "to": "IL_RESUME",
+      "reason": "EXEC_WINDOW_END"
+    },
+    {
+      "t": 6,
+      "from": "IL_RESUME",
+      "to": "IL",
+      "reason": ""
+    }
+  ],
+  "safety_holds": [],
+  "safety_armed_t": null,
+  "monitor": {
+    "trigger_type": "NONE",
+    "trigger_reason_code": "TRIGGER_NONE",
+    "trigger_timestep": null,
+    "first_seen": null,
+    "period": null,
+    "overlap_integrity_status": "CLEAN"
+  },
+  "environment": {
+    "hash_seed": {
+      "startup_env_value": "0",
+      "current_env_value": "0",
+      "mode": "FIXED_DISABLED",
+      "hash_randomization": 0,
+      "probe_hash": 2791976093180267985,
+      "note": "PYTHONHASHSEED applies at interpreter start-up; '0' = hash randomization disabled (fixed)"
+    },
+    "python": "3.12.3",
+    "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.39",
+    "torch": "2.15.0+cpu",
+    "numpy": "1.26.4",
+    "pyyaml": "6.0.1",
+    "project_git": {
+      "commit": "1cc8e1f3832853e5e7bf07d70014f95158de4b28",
+      "dirty": false
+    },
+    "solver_git": {
+      "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+      "dirty": false
+    },
+    "command": "/workspace/mapf_results/adaptive_code_1cc8e1f/scripts/run_recall_policy_dev.py --solver-root /workspace/third_party/multi_agent_path_planning/centralized/cbs --scenario /workspace/mapf_results/adaptive_gazebo_20261208_090438/scenario.json --variant SEL_PACK_N48_G4_SF_ER --max-steps 160 --repeats 1 --data-role DEV --out-dir /workspace/mapf_results/adaptive_gazebo_20261208_090438/python_run"
+  },
+  "selective_records": [
+    {
+      "call_index": 1,
+      "trigger_t": 3,
+      "outcome": "EXECUTE:L0_PACKED",
+      "wfg_groups": [
+        [
+          0,
+          1
+        ]
+      ],
+      "levels": [
+        {
+          "level": "L0",
+          "group": [
+            0,
+            1
+          ],
+          "viable": true,
+          "skip_reason": "",
+          "goal_blocked": [],
+          "unreachable": []
+        },
+        {
+          "level": "L1",
+          "group": [],
+          "viable": false,
+          "skip_reason": "NOT_IN_LADDER",
+          "goal_blocked": [],
+          "unreachable": []
+        },
+        {
+          "level": "G",
+          "group": [
+            0,
+            1,
+            2
+          ],
+          "viable": true,
+          "skip_reason": "",
+          "goal_blocked": [],
+          "unreachable": []
+        }
+      ],
+      "attempts": [
+        {
+          "level": "L0",
+          "group": [
+            0,
+            1
+          ],
+          "status": "success",
+          "latency_ms": 1012.7190639977925,
+          "timeout_ms": 10000.0,
+          "full_check_ok": true,
+          "full_check_reason": ""
+        }
+      ],
+      "executed_group": [
+        0,
+        1
+      ],
+      "group_policy": "PRIORITY_PACKING",
+      "trigger_agents": [
+        0,
+        1
+      ],
+      "group_choice": "PACKING",
+      "group_candidates": [
+        [
+          [
+            0,
+            1
+          ],
+          {
+            "max_stall": 2,
+            "skipped_before": 0,
+            "blocked_in_group": 2,
+            "score": 2
+          }
+        ]
+      ],
+      "packing": [
+        {
+          "group": [
+            0,
+            1
+          ],
+          "level": "L0",
+          "solved_group": [
+            0,
+            1
+          ],
+          "status": "success",
+          "latency_ms": 1012.7190639977925,
+          "outcome": "KEPT"
+        }
+      ],
+      "blocker_expansion": null,
+      "analysis_error": null,
+      "outside_held": [
+        2
+      ]
+    }
+  ]
+}

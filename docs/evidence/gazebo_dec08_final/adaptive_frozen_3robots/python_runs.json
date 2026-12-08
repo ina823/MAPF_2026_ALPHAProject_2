@@ -1,0 +1,97 @@
+[
+ {
+  "scenario": "scenario.json",
+  "num_agents": 3,
+  "variant": "SEL_PACK_N48_G4_SF_ER",
+  "method": "SELECTIVE_HYBRID_DEV",
+  "repeat": 1,
+  "run_id": "20261208_090503_scenario_SELECTIVE_HYBRID_DEV",
+  "termination": "SUCCESS",
+  "stop_reason": null,
+  "success": true,
+  "agents_at_goal": 3,
+  "goal_ratio": 1.0,
+  "steps": 9,
+  "makespan_success_only": 9,
+  "executed_vertex_collisions": 0,
+  "executed_edge_collisions": 0,
+  "blocked_vertex_conflicts": 2,
+  "blocked_edge_conflicts": 0,
+  "blocked_agent_steps": 4,
+  "wait_count": 9,
+  "cbs_requests": 1,
+  "cbs_requests_accepted": 1,
+  "solver_attempts": 1,
+  "solver_attempts_success": 1,
+  "subset_attempts": 1,
+  "g_level_attempts": 0,
+  "full_agent_solver_calls": 0,
+  "cbs_latency_ms_total": 1012.719,
+  "episode_wall_ms": 10129.8,
+  "replanned_agents_per_request": [
+   2
+  ],
+  "replanned_ratio_mean": 0.6667,
+  "agents_sum_over_attempts": 2,
+  "executed_groups": [
+   [
+    0,
+    1
+   ]
+  ],
+  "attempt_levels": [
+   "L0"
+  ],
+  "max_cbs_calls_applied": 48,
+  "cooldown_steps_applied": 2,
+  "cbs_time_budget_ms_applied": 60000.0,
+  "progress_recall": {
+   "max_no_progress_calls": 2,
+   "max_calls_per_event": 2,
+   "event_reset_on_progress": true
+  },
+  "defer_cooldown": true,
+  "deferred_triggers": 0,
+  "guard_evaluations": [
+   {
+    "t": 3,
+    "rule_version": "progress-recall-v0",
+    "cbs_calls_before": 0,
+    "potential": 9,
+    "best_potential_before": null,
+    "progress": false,
+    "first_call": true,
+    "no_progress_streak_before": 0,
+    "no_progress_streak_after": 1,
+    "at_goal": [],
+    "new_at_goal": [],
+    "lost_goal": [],
+    "event_key": [
+     "TRIGGER_PARTIAL_CANDIDATE",
+     [
+      0,
+      1
+     ]
+    ],
+    "event_calls_before": 0,
+    "event_counts_reset": false,
+    "refusal": null
+   }
+  ],
+  "h_exec_applied": 3,
+  "group_policy": "PRIORITY_PACKING",
+  "blocker_expansion": false,
+  "sum_of_costs_success_only": 22,
+  "outside_wait_agent_steps": 3,
+  "group_size_mean": 2.0,
+  "group_size_max": 2,
+  "retriggers_after_first_request": 0,
+  "retriggers_on_replanned_agents": 0,
+  "level_outcomes": {
+   "L0:success": 1
+  },
+  "packing_requests": 1,
+  "packing_groups_kept": 1,
+  "g_fallback_after_subset": 0
+ }
+]

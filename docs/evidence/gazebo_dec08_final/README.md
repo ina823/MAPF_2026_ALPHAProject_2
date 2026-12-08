@@ -40,5 +40,5 @@ Unknown measurements are labeled 미측정. Values are not inferred from video a
 ## Provenance
 GitHub code branch used earlier: feature/ina-ros2-gz-bridge; Pure CBS audit commit ba58683.
 Latest Adaptive policy is DIFFERENT: feature/ina-selective-adaptive-dev, frozen at 2da2533, final report 1cc8e1f.
-Adaptive Gazebo execution status: 미실행/미측정 until separately validated.
+Adaptive at original audit: 미실행/미측정. Supplemental frozen Adaptive 3-robot Gazebo run: PASS; see ADAPTIVE_GAZEBO_ADDENDUM.md.
 All generated snapshots are copies; original experiment directories and logs were not modified.

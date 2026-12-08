@@ -1,0 +1,67 @@
+{
+ "created": "2026-12-08T09:04:54",
+ "command": [
+  "/workspace/.venv-mapf/bin/python3",
+  "-m",
+  "scripts.run_recall_policy_dev",
+  "--solver-root",
+  "/workspace/third_party/multi_agent_path_planning/centralized/cbs",
+  "--scenario",
+  "/workspace/mapf_results/adaptive_gazebo_20261208_090438/scenario.json",
+  "--variant",
+  "SEL_PACK_N48_G4_SF_ER",
+  "--max-steps",
+  "160",
+  "--repeats",
+  "1",
+  "--data-role",
+  "DEV",
+  "--out-dir",
+  "/workspace/mapf_results/adaptive_gazebo_20261208_090438/python_run"
+ ],
+ "data_role": "DEV",
+ "note": "DEV evidence. Repeats of one instance are not independent samples.",
+ "project_git": {
+  "commit": "1cc8e1f3832853e5e7bf07d70014f95158de4b28",
+  "dirty_files": [],
+  "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "solver_git": {
+  "commit": "89f69e11944b172e11c3bcbbecc57344eaa4be9c",
+  "dirty": false
+ },
+ "solver_root": "/workspace/third_party/multi_agent_path_planning/centralized/cbs",
+ "checkpoint_sha256": "eb92f2f7487342d958fd8c6b23dc951cafe36f1109a2293c2e37907313cf3471",
+ "scenarios": {
+  "/workspace/mapf_results/adaptive_gazebo_20261208_090438/scenario.json": "0c9bc4e53c7fd5a333f22bd7c8adb07a1d312fa3ad8065b0bd8b36d1a9c2e30e"
+ },
+ "max_steps": 160,
+ "cbs_timeout_sec_default_methods": 30,
+ "pythonhashseed": "0",
+ "python": "3.12.3",
+ "variants": {
+  "SEL_PACK_N48_G4_SF_ER": {
+   "method": "SELECTIVE_HYBRID_DEV",
+   "rearm_overrides": {
+    "max_cbs_calls": 48
+   },
+   "progress_recall": {
+    "max_no_progress_calls": 2,
+    "max_calls_per_event": 2,
+    "event_reset_on_progress": true
+   },
+   "defer_cooldown": true,
+   "selective_groups": {
+    "group_policy": "PRIORITY_PACKING",
+    "pack_max_groups": 4,
+    "pack_order": "SMALL_FIRST"
+   },
+   "description": "packing: request cap 48, 4 groups/request, small-first, event reset on progress"
+  }
+ },
+ "repeats": 1,
+ "h_exec_override": null,
+ "runs": [
+  "20261208_090503_scenario_SELECTIVE_HYBRID_DEV"
+ ]
+}

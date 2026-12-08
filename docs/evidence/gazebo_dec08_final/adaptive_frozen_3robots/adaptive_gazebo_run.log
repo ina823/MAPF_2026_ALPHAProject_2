@@ -1,0 +1,222 @@
+SELECTIVE RECOVERY GROUP: [0, 1] OUTSIDE WAIT: [2]
+--- t=1 SOURCE=IL movers=['0', '1', '2'] ---
+MOVE t=1 vehicle_blue: (0.0, 0.0) -> (4.0, 0.0)
+[INFO] [1796720757.096420168] [mapf_cbs_vehicle_blue_step1]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_blue/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (0.000, 0.000)
+Start yaw: 0.00 deg
+vehicle_blue t=1: start=(0.000,0.000), expected=(0.000,0.000), drift=0.000m
+[INFO] [1796720784.242733019] [mapf_cbs_vehicle_blue_step1]: TARGET_REACHED
+Target: (4.000, 0.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (6 samples over 1.000 s)
+Final: (3.958, 0.000)
+Position error: 0.0418 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+MOVE t=1 vehicle_green: (0.0, 0.0) -> (0.0, -4.0)
+[INFO] [1796720788.445215681] [mapf_cbs_vehicle_green_step1]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_green/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (0.000, -0.000)
+Start yaw: -0.00 deg
+vehicle_green t=1: start=(0.000,-0.000), expected=(0.000,0.000), drift=0.000m
+[INFO] [1796720825.991261128] [mapf_cbs_vehicle_green_step1]: TARGET_REACHED
+Target: (0.000, -4.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (32 samples over 1.000 s)
+Final: (0.018, -3.956)
+Position error: 0.0476 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+MOVE t=1 vehicle_yellow: (0.0, 0.0) -> (0.0, -4.0)
+[INFO] [1796720830.509354403] [mapf_cbs_vehicle_yellow_step1]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_yellow/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (0.000, 0.000)
+Start yaw: 0.00 deg
+vehicle_yellow t=1: start=(0.000,0.000), expected=(0.000,0.000), drift=0.000m
+[INFO] [1796720865.163670126] [mapf_cbs_vehicle_yellow_step1]: TARGET_REACHED
+Target: (0.000, -4.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (31 samples over 1.000 s)
+Final: (0.018, -3.955)
+Position error: 0.0482 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+--- t=2 SOURCE=IL movers=['2'] ---
+MOVE t=2 vehicle_yellow: (0.0, -4.0) -> (0.0, -8.0)
+[INFO] [1796720869.883621155] [mapf_cbs_vehicle_yellow_step2]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_yellow/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (0.018, -3.955)
+Start yaw: -106.56 deg
+vehicle_yellow t=2: start=(0.018,-3.955), expected=(0.000,-4.000), drift=0.048m
+[INFO] [1796720900.155769626] [mapf_cbs_vehicle_yellow_step2]: TARGET_REACHED
+Target: (0.000, -8.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (33 samples over 1.020 s)
+Final: (-0.018, -7.954)
+Position error: 0.0497 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+--- t=3 SOURCE=IL movers=['2'] ---
+MOVE t=3 vehicle_yellow: (0.0, -8.0) -> (0.0, -12.0)
+[INFO] [1796720904.911750726] [mapf_cbs_vehicle_yellow_step3]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_yellow/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (-0.018, -7.954)
+Start yaw: -73.38 deg
+vehicle_yellow t=3: start=(-0.018,-7.954), expected=(0.000,-8.000), drift=0.050m
+[INFO] [1796720934.921781812] [mapf_cbs_vehicle_yellow_step3]: TARGET_REACHED
+Target: (0.000, -12.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (32 samples over 1.000 s)
+Final: (0.017, -11.956)
+Position error: 0.0475 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+*** REAL SELECTIVE TRIGGER t=3 ***
+--- t=4 SOURCE=CBS movers=['1'] ---
+MOVE t=4 vehicle_green: (0.0, -4.0) -> (0.0, -8.0)
+[INFO] [1796720941.897278074] [mapf_cbs_vehicle_green_step4]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_green/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (0.018, -3.956)
+Start yaw: -106.75 deg
+vehicle_green t=4: start=(0.018,-3.956), expected=(0.000,-4.000), drift=0.048m
+[INFO] [1796720972.513772993] [mapf_cbs_vehicle_green_step4]: TARGET_REACHED
+Target: (0.000, -8.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (32 samples over 1.000 s)
+Final: (-0.018, -7.955)
+Position error: 0.0482 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+--- t=5 SOURCE=CBS movers=['0', '1'] ---
+MOVE t=5 vehicle_green: (0.0, -8.0) -> (0.0, -12.0)
+[INFO] [1796720978.216206167] [mapf_cbs_vehicle_green_step5]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_green/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (-0.018, -7.955)
+Start yaw: -73.48 deg
+vehicle_green t=5: start=(-0.018,-7.955), expected=(0.000,-8.000), drift=0.048m
+[INFO] [1796721010.828715409] [mapf_cbs_vehicle_green_step5]: TARGET_REACHED
+Target: (0.000, -12.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (33 samples over 1.020 s)
+Final: (0.018, -11.955)
+Position error: 0.0482 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+MOVE t=5 vehicle_blue: (4.0, 0.0) -> (8.0, 0.0)
+[INFO] [1796721015.920492495] [mapf_cbs_vehicle_blue_step5]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_blue/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (3.958, 0.000)
+Start yaw: -0.00 deg
+vehicle_blue t=5: start=(3.958,0.000), expected=(4.000,0.000), drift=0.042m
+[INFO] [1796721042.015905365] [mapf_cbs_vehicle_blue_step5]: TARGET_REACHED
+Target: (8.000, 0.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (6 samples over 1.000 s)
+Final: (7.959, -0.000)
+Position error: 0.0411 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+--- t=6 SOURCE=CBS movers=['0', '1'] ---
+MOVE t=6 vehicle_blue: (8.0, 0.0) -> (12.0, 0.0)
+[INFO] [1796721046.894929490] [mapf_cbs_vehicle_blue_step6]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_blue/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (7.959, -0.000)
+Start yaw: -0.00 deg
+vehicle_blue t=6: start=(7.959,-0.000), expected=(8.000,0.000), drift=0.041m
+[INFO] [1796721073.958517409] [mapf_cbs_vehicle_blue_step6]: TARGET_REACHED
+Target: (12.000, 0.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (6 samples over 1.000 s)
+Final: (11.957, 0.000)
+Position error: 0.0429 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+MOVE t=6 vehicle_green: (0.0, -12.0) -> (0.0, -16.0)
+[INFO] [1796721078.501846095] [mapf_cbs_vehicle_green_step6]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_green/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (0.018, -11.955)
+Start yaw: -106.70 deg
+vehicle_green t=6: start=(0.018,-11.955), expected=(0.000,-12.000), drift=0.048m
+[INFO] [1796721110.177210499] [mapf_cbs_vehicle_green_step6]: TARGET_REACHED
+Target: (0.000, -16.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (34 samples over 1.000 s)
+Final: (-0.018, -15.955)
+Position error: 0.0479 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+--- t=7 SOURCE=IL movers=['0', '2'] ---
+MOVE t=7 vehicle_blue: (12.0, 0.0) -> (16.0, 0.0)
+[INFO] [1796721114.667452650] [mapf_cbs_vehicle_blue_step7]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_blue/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (11.957, 0.000)
+Start yaw: 0.00 deg
+vehicle_blue t=7: start=(11.957,0.000), expected=(12.000,0.000), drift=0.043m
+[INFO] [1796721142.897425826] [mapf_cbs_vehicle_blue_step7]: TARGET_REACHED
+Target: (16.000, 0.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (6 samples over 1.000 s)
+Final: (15.960, 0.000)
+Position error: 0.0402 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+MOVE t=7 vehicle_yellow: (0.0, -12.0) -> (0.0, -16.0)
+[INFO] [1796721147.532752432] [mapf_cbs_vehicle_yellow_step7]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_yellow/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (0.017, -11.956)
+Start yaw: -106.60 deg
+vehicle_yellow t=7: start=(0.017,-11.956), expected=(0.000,-12.000), drift=0.047m
+[INFO] [1796721179.472751578] [mapf_cbs_vehicle_yellow_step7]: TARGET_REACHED
+Target: (0.000, -16.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (33 samples over 1.000 s)
+Final: (-0.018, -15.955)
+Position error: 0.0483 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+--- t=8 SOURCE=IL movers=['2'] ---
+MOVE t=8 vehicle_yellow: (0.0, -16.0) -> (0.0, -20.0)
+[INFO] [1796721184.313315295] [mapf_cbs_vehicle_yellow_step8]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_yellow/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (-0.018, -15.955)
+Start yaw: -73.53 deg
+vehicle_yellow t=8: start=(-0.018,-15.955), expected=(0.000,-16.000), drift=0.048m
+[INFO] [1796721215.554039142] [mapf_cbs_vehicle_yellow_step8]: TARGET_REACHED
+Target: (0.000, -20.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (32 samples over 1.000 s)
+Final: (0.017, -19.956)
+Position error: 0.0474 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+--- t=9 SOURCE=IL movers=['2'] ---
+MOVE t=9 vehicle_yellow: (0.0, -20.0) -> (0.0, -24.0)
+[INFO] [1796721220.376815839] [mapf_cbs_vehicle_yellow_step9]: Gazebo Executor initialized (safety config: demo_vehicle_blue_1hz, request topic: /mapf/vehicle_yellow/cmd_vel_request)
+Waiting for /clock, odometry and watchdog...
+Start: (0.017, -19.956)
+Start yaw: -106.33 deg
+vehicle_yellow t=9: start=(0.017,-19.956), expected=(0.000,-20.000), drift=0.047m
+[INFO] [1796721255.835367099] [mapf_cbs_vehicle_yellow_step9]: TARGET_REACHED
+Target: (0.000, -24.000)
+STOP_COMMAND_PUBLISHED (via watchdog request)
+Verifying physical stop from fresh odometry twist...
+STOP_CONFIRMED (41 samples over 1.000 s)
+Final: (-0.018, -23.955)
+Position error: 0.0483 m (odometry, not ground truth)
+PASS: Target reached
+EXECUTOR_STOP_REQUESTS_PUBLISHED: 10 (physical stop not verified here)
+SELECTIVE GAZEBO WAYPOINTS FINISHED

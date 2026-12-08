@@ -1,0 +1,38 @@
+{
+  "outcome": "PASS",
+  "mode": "frozen Adaptive Selective offline Python -> 3-robot Gazebo staged replay",
+  "policy_freeze_commit": "2da2533",
+  "runtime_commit": "1cc8e1f",
+  "variant": "SEL_PACK_N48_G4_SF_ER",
+  "scenario_role": "SUPPLEMENTAL_3_ROBOT_DEMO_NOT_HELDOUT_TEST",
+  "real_time_il_cbs": false,
+  "map_walls_in_gazebo": false,
+  "source_repo": "/workspace/mapf_results/adaptive_code_1cc8e1f",
+  "python_termination": "SUCCESS",
+  "python_all_at_goal": true,
+  "python_steps": 9,
+  "partial_groups": [
+    [
+      0,
+      1
+    ]
+  ],
+  "adaptive_requests": 1,
+  "source_result": "/workspace/mapf_results/adaptive_gazebo_20261208_090438/python_run/runs/SEL_PACK_N48_G4_SF_ER/20261208_090503_scenario_SELECTIVE_HYBRID_DEV/result.json",
+  "final_odom_errors_m": {
+    "vehicle_blue": 0.040244,
+    "vehicle_green": 0.047915,
+    "vehicle_yellow": 0.048256
+  },
+  "contacts": {
+    "mode": "gazebo_transport13",
+    "topics": 12,
+    "packets": 2699702,
+    "ground_contacts": 2699702,
+    "robot_to_robot_contacts": 0,
+    "other_contacts": 0,
+    "collision_examples": [],
+    "errors": []
+  },
+  "state_tlog_bytes": 369426432
+}

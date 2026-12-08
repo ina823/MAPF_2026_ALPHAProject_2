@@ -1,0 +1,40 @@
+{
+  "scenario_id": "adaptive_gazebo_P3F_3robots_demo",
+  "map_id": "P3F_development_map",
+  "map_file": "/workspace/mapf_results/adaptive_gazebo_20261208_090438/map.npy",
+  "agents": [
+    {
+      "agent_id": 0,
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        5,
+        3
+      ]
+    },
+    {
+      "agent_id": 1,
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        3,
+        5
+      ]
+    },
+    {
+      "agent_id": 2,
+      "start": [
+        10,
+        0
+      ],
+      "goal": [
+        10,
+        6
+      ]
+    }
+  ]
+}

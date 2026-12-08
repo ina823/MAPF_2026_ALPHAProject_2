@@ -128,8 +128,11 @@ Policy freeze:
 Final report commit:
 1cc8e1f
 
-Adaptive Gazebo execution:
+Adaptive at original audit:
 NOT RUN / NOT MEASURED
+
+Later supplemental 3-robot Gazebo run: PASS.
+See ADAPTIVE_GAZEBO_ADDENDUM.md.
 
 No Adaptive Gazebo result is inferred
 from the older Selective Hybrid DEV experiment.
@@ -142,7 +145,7 @@ from the older Selective Hybrid DEV experiment.
 4. Position errors are odometry-based.
 5. Zero detected contacts does not prove safety in all conditions.
 6. The Selective experiment is Class D, not a moving-outside P3 case.
-7. Adaptive Selective Gazebo validation remains untested.
+7. Adaptive was untested at the initial audit; a later supplemental 3-robot Gazebo run passed.
 
 ## 8. Conclusion
 
