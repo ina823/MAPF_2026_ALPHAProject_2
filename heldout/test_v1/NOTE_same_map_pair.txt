@@ -1,0 +1,5 @@
+Disclosed after generation (pre-registration oversight, instances kept per the no-replacement rule):
+T8W1-5 (scenario_t8w1_5) and T16W1-1 (scenario_t16w1_1) use the same layout parameters
+(n_racks 4, rack_len 4, rack_w 1, aisle_w 1) and therefore the same normalized map (SAME_MAP:
+same family), with different robot counts and start / goal sets. They are reported as related
+instances; no Test map equals any DEV or Validation map.
