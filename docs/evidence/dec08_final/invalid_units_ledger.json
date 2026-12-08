@@ -1,0 +1,11 @@
+{
+ "ledger_schema": 1,
+ "note": "Environment-invalid units (NOT algorithm failures). Originals kept under <unit>__ENV_INVALID_<kind>_<n>. Each is re-run once with the same code and arguments.",
+ "entries": [
+  {"kind": "PARALLEL", "window": ["2026-12-08T13:58:04", "2026-12-08T14:06:19"],
+   "cause": "operator sequencing error: the Test driver's wait condition matched a stale 'driver exit 1' line from the failed first launch (12:51), so it started while the DEV-rerun driver was still running; CPU contention invalidates wall-clock solver limits and budgets",
+   "results_viewed_before_marking": "no Test outcome was looked at",
+   "units": ["TEST_t8w2_1", "TEST_t8w2_2", "TEST_t8w2_3", "TEST_t8w2_4", "TEST_t8w2_5", "TEST_t8w1_1", "TEST_t8w1_2", "TEST_t8w1_3", "TEST_t8w1_4",
+             "RERUN_G2_d16w1_2", "RERUN_G2_d16w1_1", "RERUN_G3h5_d16w1_3", "RERUN_G3h8_d16w2_3", "RERUN_A2_d32w2_2", "RERUN_A3_d32w2_2_sfer_r3"]}
+ ]
+}

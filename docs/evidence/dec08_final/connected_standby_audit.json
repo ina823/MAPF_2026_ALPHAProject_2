@@ -1,0 +1,296 @@
+{
+ "standby_windows": [
+  [
+   "2026-12-08T13:05:00",
+   "2026-12-08T13:25:01"
+  ],
+  [
+   "2026-12-08T13:39:56",
+   "2026-12-08T13:40:03"
+  ],
+  [
+   "2026-12-08T14:26:38",
+   "2026-12-08T14:27:26"
+  ],
+  [
+   "2026-12-08T14:31:45",
+   "2026-12-08T14:39:34"
+  ],
+  [
+   "2026-12-08T14:43:42",
+   "2026-12-08T14:44:33"
+  ]
+ ],
+ "units": [
+  {
+   "unit": "VAL_v8w2_1",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 227.74560004472733
+  },
+  {
+   "unit": "VAL_v8w2_2",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 637.3057999880984
+  },
+  {
+   "unit": "VAL_v8w2_3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 175.65669992472976
+  },
+  {
+   "unit": "VAL_v8w1_1",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 279.01850000489503
+  },
+  {
+   "unit": "VAL_v8w1_2",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 330.5470000486821
+  },
+  {
+   "unit": "VAL_v8w1_3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 156.29120008088648
+  },
+  {
+   "unit": "VAL_v16w2_1",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 165.51459999755025
+  },
+  {
+   "unit": "VAL_v16w2_2",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 182.49010003637522
+  },
+  {
+   "unit": "VAL_v16w2_3",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 174.18430000543594
+  },
+  {
+   "unit": "VAL_v16w1_1",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 156.96569997817278
+  },
+  {
+   "unit": "VAL_v16w1_2",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 165.04650004208088
+  },
+  {
+   "unit": "VAL_v16w1_3",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 161.51150001678616
+  },
+  {
+   "unit": "VAL_v32w2_1",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 161.33060003630817
+  },
+  {
+   "unit": "VAL_v32w2_2",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 170.5177000258118
+  },
+  {
+   "unit": "VAL_v32w2_3",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 236.58429994247854
+  },
+  {
+   "unit": "VAL_v32w1_1",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 272.59910001885146
+  },
+  {
+   "unit": "VAL_v32w1_2",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 284.93369999341667
+  },
+  {
+   "unit": "VAL_v32w1_3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 161.26870003063232
+  },
+  {
+   "unit": "RERUN_G2_d16w1_2",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 304.6643000561744
+  },
+  {
+   "unit": "RERUN_G2_d16w1_1",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 193.2203999022022
+  },
+  {
+   "unit": "RERUN_G3h5_d16w1_3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 243.87140001635998
+  },
+  {
+   "unit": "RERUN_G3h8_d16w2_3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 266.9050000840798
+  },
+  {
+   "unit": "RERUN_A2_d32w2_2",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 268.9829000737518
+  },
+  {
+   "unit": "RERUN_A3_d32w2_2_sfer_r3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 282.00810006819665
+  },
+  {
+   "unit": "TEST_t8w2_1",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 270.11480007786304
+  },
+  {
+   "unit": "TEST_t8w2_2",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 219.40589998848736
+  },
+  {
+   "unit": "TEST_t8w2_3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 228.1074000056833
+  },
+  {
+   "unit": "TEST_t8w2_4",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 202.45039998553693
+  },
+  {
+   "unit": "TEST_t8w2_5",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 262.43819994851947
+  },
+  {
+   "unit": "TEST_t8w1_1",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 281.4739999594167
+  },
+  {
+   "unit": "TEST_t8w1_2",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 253.7616000045091
+  },
+  {
+   "unit": "TEST_t8w1_3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 255.94549998641014
+  },
+  {
+   "unit": "TEST_t8w1_4",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 257.8094999771565
+  },
+  {
+   "unit": "TEST_t8w1_5",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 274.0905999671668
+  },
+  {
+   "unit": "TEST_t16w2_1",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 261.9243999943137
+  },
+  {
+   "unit": "TEST_t16w2_2",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 269.4735999684781
+  },
+  {
+   "unit": "TEST_t16w2_3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 263.62750004045665
+  },
+  {
+   "unit": "TEST_t16w2_4",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 260.3771999711171
+  },
+  {
+   "unit": "TEST_t16w2_5",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 260.90609992388636
+  },
+  {
+   "unit": "TEST_t16w1_1",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 256.3590999925509
+  },
+  {
+   "unit": "TEST_t16w1_2",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 255.5784999858588
+  },
+  {
+   "unit": "TEST_t16w1_3",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 256.128300097771
+  },
+  {
+   "unit": "TEST_t16w1_4",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 239.52089995145798
+  },
+  {
+   "unit": "TEST_t16w1_5",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 268.92429997678846
+  },
+  {
+   "unit": "TEST_t32w2_1",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 254.33799996972084
+  },
+  {
+   "unit": "TEST_t32w2_2",
+   "overlaps_display_off_standby": true,
+   "calibration_ms": 288.205899996683
+  },
+  {
+   "unit": "TEST_t32w2_3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 311.4659999264404
+  },
+  {
+   "unit": "TEST_t32w2_4",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 260.89669996872544
+  },
+  {
+   "unit": "TEST_t32w2_5",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 322.07869994454086
+  },
+  {
+   "unit": "TEST_t32w1_1",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 261.5011999150738
+  },
+  {
+   "unit": "TEST_t32w1_2",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 285.08180007338524
+  },
+  {
+   "unit": "TEST_t32w1_3",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 216.79950004909188
+  },
+  {
+   "unit": "TEST_t32w1_4",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 275.98789997864515
+  },
+  {
+   "unit": "TEST_t32w1_5",
+   "overlaps_display_off_standby": false,
+   "calibration_ms": 261.6997000295669
+  }
+ ]
+}

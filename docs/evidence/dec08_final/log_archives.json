@@ -1,0 +1,12 @@
+{
+ "dec08_final_compact_logs.zip": {
+  "files": 2141,
+  "MB": 8.15,
+  "sha256": "0b82a6d551cf736b39ac0fc51a1030749476f23323e0f9c6d9dbd212c263e271"
+ },
+ "dec08_final_full_logs.zip": {
+  "files": 26660,
+  "MB": 27.36,
+  "sha256": "c613f56878b4a871e686ce6c9deefc4a527f20a67b85942277a77d67a5b1ca9a"
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "units": {
+  "VAL_v8w2_1": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T12:51:58",
+   "ended": "2026-12-08T12:52:33",
+   "wall_s": 35.0,
+   "min_free_mb": 1893,
+   "min_free_virtual_mb": 5757,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v8w2_2": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T12:52:34",
+   "ended": "2026-12-08T12:53:44",
+   "wall_s": 70.1,
+   "min_free_mb": 1905,
+   "min_free_virtual_mb": 5732,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v8w2_3": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T12:53:44",
+   "ended": "2026-12-08T12:54:34",
+   "wall_s": 50.0,
+   "min_free_mb": 2581,
+   "min_free_virtual_mb": 6459,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v8w1_1": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T12:54:35",
+   "ended": "2026-12-08T12:56:15",
+   "wall_s": 100.1,
+   "min_free_mb": 2537,
+   "min_free_virtual_mb": 6418,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v8w1_2": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T12:56:15",
+   "ended": "2026-12-08T12:58:40",
+   "wall_s": 145.1,
+   "min_free_mb": 2146,
+   "min_free_virtual_mb": 6070,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v8w1_3": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T12:58:41",
+   "ended": "2026-12-08T12:59:21",
+   "wall_s": 40.0,
+   "min_free_mb": 2692,
+   "min_free_virtual_mb": 6180,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v16w2_1": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T12:59:21",
+   "ended": "2026-12-08T13:03:31",
+   "wall_s": 250.2,
+   "min_free_mb": 2251,
+   "min_free_virtual_mb": 5789,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v16w2_2": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:03:32",
+   "ended": "2026-12-08T13:06:27",
+   "wall_s": 175.0,
+   "min_free_mb": 2898,
+   "min_free_virtual_mb": 6804,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v16w2_3": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:06:27",
+   "ended": "2026-12-08T13:08:12",
+   "wall_s": 105.0,
+   "min_free_mb": 3497,
+   "min_free_virtual_mb": 6953,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v16w1_1": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:08:13",
+   "ended": "2026-12-08T13:12:13",
+   "wall_s": 240.0,
+   "min_free_mb": 3538,
+   "min_free_virtual_mb": 6990,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v16w1_2": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:12:13",
+   "ended": "2026-12-08T13:16:53",
+   "wall_s": 280.1,
+   "min_free_mb": 3746,
+   "min_free_virtual_mb": 7012,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v16w1_3": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:16:54",
+   "ended": "2026-12-08T13:21:14",
+   "wall_s": 260.1,
+   "min_free_mb": 3781,
+   "min_free_virtual_mb": 7044,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v32w2_1": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:21:14",
+   "ended": "2026-12-08T13:27:59",
+   "wall_s": 405.1,
+   "min_free_mb": 2664,
+   "min_free_virtual_mb": 6049,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v32w2_2": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:28:00",
+   "ended": "2026-12-08T13:35:35",
+   "wall_s": 455.1,
+   "min_free_mb": 2505,
+   "min_free_virtual_mb": 5697,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v32w2_3": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:35:35",
+   "ended": "2026-12-08T13:43:25",
+   "wall_s": 470.1,
+   "min_free_mb": 2272,
+   "min_free_virtual_mb": 6256,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v32w1_1": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:43:26",
+   "ended": "2026-12-08T13:47:41",
+   "wall_s": 255.1,
+   "min_free_mb": 2186,
+   "min_free_virtual_mb": 6061,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v32w1_2": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:47:41",
+   "ended": "2026-12-08T13:51:57",
+   "wall_s": 255.1,
+   "min_free_mb": 2481,
+   "min_free_virtual_mb": 6247,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "VAL_v32w1_3": {
+   "head": "2088d6812cc880233554a7863e9ad76dcaafbf17",
+   "started": "2026-12-08T13:51:57",
+   "ended": "2026-12-08T13:56:07",
+   "wall_s": 250.1,
+   "min_free_mb": 1981,
+   "min_free_virtual_mb": 5701,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "RERUN_G2_d16w1_2__attempt1": {
+   "head": "57c25b71171dea7be8cdb7e1990446fd27817c0f",
+   "started": "2026-12-08T13:56:07",
+   "ended": "2026-12-08T14:01:17",
+   "wall_s": 310.1,
+   "min_free_mb": 1803,
+   "min_free_virtual_mb": 5123,
+   "returncode": 0,
+   "status": "ENV_INVALID_PARALLEL",
+   "why": "two guarded drivers overlapped 13:58:04-14:06:19 (operator sequencing error: the wait matched a stale 'driver exit' line); CPU contention invalidates wall-clock limits",
+   "kept_as": "C:\\Users\\ina05\\Desktop\\MAPF\\alpha2_runs\\dec08c\\RERUN_standby\\RERUN_G2_d16w1_2__ENV_INVALID_PARALLEL_1"
+  },
+  "RERUN_G2_d16w1_1__attempt1": {
+   "head": "57c25b71171dea7be8cdb7e1990446fd27817c0f",
+   "started": "2026-12-08T14:01:18",
+   "ended": "2026-12-08T14:01:58",
+   "wall_s": 40.1,
+   "min_free_mb": 2606,
+   "min_free_virtual_mb": 5863,
+   "returncode": 0,
+   "status": "ENV_INVALID_PARALLEL",
+   "why": "two guarded drivers overlapped 13:58:04-14:06:19 (operator sequencing error: the wait matched a stale 'driver exit' line); CPU contention invalidates wall-clock limits",
+   "kept_as": "C:\\Users\\ina05\\Desktop\\MAPF\\alpha2_runs\\dec08c\\RERUN_standby\\RERUN_G2_d16w1_1__ENV_INVALID_PARALLEL_1"
+  },
+  "RERUN_G3h5_d16w1_3__attempt1": {
+   "head": "57c25b71171dea7be8cdb7e1990446fd27817c0f",
+   "started": "2026-12-08T14:01:58",
+   "ended": "2026-12-08T14:02:38",
+   "wall_s": 40.0,
+   "min_free_mb": 2515,
+   "min_free_virtual_mb": 5705,
+   "returncode": 0,
+   "status": "ENV_INVALID_PARALLEL",
+   "why": "two guarded drivers overlapped 13:58:04-14:06:19 (operator sequencing error: the wait matched a stale 'driver exit' line); CPU contention invalidates wall-clock limits",
+   "kept_as": "C:\\Users\\ina05\\Desktop\\MAPF\\alpha2_runs\\dec08c\\RERUN_standby\\RERUN_G3h5_d16w1_3__ENV_INVALID_PARALLEL_1"
+  },
+  "RERUN_G3h8_d16w2_3__attempt1": {
+   "head": "57c25b71171dea7be8cdb7e1990446fd27817c0f",
+   "started": "2026-12-08T14:02:38",
+   "ended": "2026-12-08T14:03:13",
+   "wall_s": 35.0,
+   "min_free_mb": 2578,
+   "min_free_virtual_mb": 5656,
+   "returncode": 0,
+   "status": "ENV_INVALID_PARALLEL",
+   "why": "two guarded drivers overlapped 13:58:04-14:06:19 (operator sequencing error: the wait matched a stale 'driver exit' line); CPU contention invalidates wall-clock limits",
+   "kept_as": "C:\\Users\\ina05\\Desktop\\MAPF\\alpha2_runs\\dec08c\\RERUN_standby\\RERUN_G3h8_d16w2_3__ENV_INVALID_PARALLEL_1"
+  },
+  "RERUN_A2_d32w2_2__attempt1": {
+   "head": "36405de4236403bf6e34cea5bc599c28910cbde4",
+   "started": "2026-12-08T14:03:14",
+   "ended": "2026-12-08T14:05:24",
+   "wall_s": 130.0,
+   "min_free_mb": 2634,
+   "min_free_virtual_mb": 5822,
+   "returncode": 0,
+   "status": "ENV_INVALID_PARALLEL",
+   "why": "two guarded drivers overlapped 13:58:04-14:06:19 (operator sequencing error: the wait matched a stale 'driver exit' line); CPU contention invalidates wall-clock limits",
+   "kept_as": "C:\\Users\\ina05\\Desktop\\MAPF\\alpha2_runs\\dec08c\\RERUN_standby\\RERUN_A2_d32w2_2__ENV_INVALID_PARALLEL_1"
+  },
+  "RERUN_A3_d32w2_2_sfer_r3__attempt1": {
+   "head": "36405de4236403bf6e34cea5bc599c28910cbde4",
+   "started": "2026-12-08T14:05:24",
+   "ended": "2026-12-08T14:06:19",
+   "wall_s": 55.1,
+   "min_free_mb": 2833,
+   "min_free_virtual_mb": 5967,
+   "returncode": 0,
+   "status": "ENV_INVALID_PARALLEL",
+   "why": "two guarded drivers overlapped 13:58:04-14:06:19 (operator sequencing error: the wait matched a stale 'driver exit' line); CPU contention invalidates wall-clock limits",
+   "kept_as": "C:\\Users\\ina05\\Desktop\\MAPF\\alpha2_runs\\dec08c\\RERUN_standby\\RERUN_A3_d32w2_2_sfer_r3__ENV_INVALID_PARALLEL_1"
+  },
+  "RERUN_G2_d16w1_2": {
+   "head": "57c25b71171dea7be8cdb7e1990446fd27817c0f",
+   "started": "2026-12-08T15:24:00",
+   "ended": "2026-12-08T15:29:10",
+   "wall_s": 310.1,
+   "min_free_mb": 3025,
+   "min_free_virtual_mb": 6140,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "RERUN_G2_d16w1_1": {
+   "head": "57c25b71171dea7be8cdb7e1990446fd27817c0f",
+   "started": "2026-12-08T15:29:10",
+   "ended": "2026-12-08T15:29:45",
+   "wall_s": 35.1,
+   "min_free_mb": 3098,
+   "min_free_virtual_mb": 6257,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "RERUN_G3h5_d16w1_3": {
+   "head": "57c25b71171dea7be8cdb7e1990446fd27817c0f",
+   "started": "2026-12-08T15:29:45",
+   "ended": "2026-12-08T15:30:25",
+   "wall_s": 40.0,
+   "min_free_mb": 3193,
+   "min_free_virtual_mb": 6295,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "RERUN_G3h8_d16w2_3": {
+   "head": "57c25b71171dea7be8cdb7e1990446fd27817c0f",
+   "started": "2026-12-08T15:30:26",
+   "ended": "2026-12-08T15:31:06",
+   "wall_s": 40.1,
+   "min_free_mb": 3379,
+   "min_free_virtual_mb": 6567,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "RERUN_A2_d32w2_2": {
+   "head": "36405de4236403bf6e34cea5bc599c28910cbde4",
+   "started": "2026-12-08T15:31:06",
+   "ended": "2026-12-08T15:33:16",
+   "wall_s": 130.1,
+   "min_free_mb": 3153,
+   "min_free_virtual_mb": 6347,
+   "returncode": 0,
+   "status": "OK"
+  },
+  "RERUN_A3_d32w2_2_sfer_r3": {
+   "head": "36405de4236403bf6e34cea5bc599c28910cbde4",
+   "started": "2026-12-08T15:33:16",
+   "ended": "2026-12-08T15:34:11",
+   "wall_s": 55.0,
+   "min_free_mb": 3366,
+   "min_free_virtual_mb": 6602,
+   "returncode": 0,
+   "status": "OK"
+  }
+ }
+}

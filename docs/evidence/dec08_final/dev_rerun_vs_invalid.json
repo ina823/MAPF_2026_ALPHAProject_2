@@ -1,0 +1,369 @@
+[
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_1.json",
+  "variant": "SEL_PACKB_PA12_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "GLOBAL_N2",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "GLOBAL_PA12_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "GLOBAL_PA6_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "IL_ONLY",
+  "invalid_original": [
+   "TIMEOUT",
+   null,
+   0
+  ],
+  "rerun": [
+   [
+    "TIMEOUT",
+    null,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "PURE_CBS",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "SAFETY_ONLY",
+  "invalid_original": [
+   "TIMEOUT",
+   null,
+   0
+  ],
+  "rerun": [
+   [
+    "TIMEOUT",
+    null,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "SEL_COMP_PA12_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "SEL_COMP_PA6_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "SEL_N2",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "SEL_PA12_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "SEL_PA6_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "SEL_PACKB_PA6_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "SEL_PACK_PA12_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G2_multi_n16",
+  "scenario": "scenario_d16w1_2.json",
+  "variant": "SEL_PACK_PA6_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "G3_hexec_5",
+  "scenario": "scenario_d16w1_3.json",
+  "variant": "GLOBAL_PA12_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   1
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    1
+   ]
+  ]
+ },
+ {
+  "batch": "G3_hexec_8",
+  "scenario": "scenario_d16w2_3.json",
+  "variant": "SEL_PA6_DEFER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "CBS_TIMEOUT",
+    0
+   ]
+  ]
+ },
+ {
+  "batch": "A2_n32w2_ablation",
+  "scenario": "scenario_d32w2_2.json",
+  "variant": "SEL_PACK_N24_G4_ER",
+  "invalid_original": [
+   "SUCCESS",
+   null,
+   32
+  ],
+  "rerun": [
+   [
+    "SUCCESS",
+    null,
+    32
+   ]
+  ]
+ },
+ {
+  "batch": "A2_n32w2_ablation",
+  "scenario": "scenario_d32w2_2.json",
+  "variant": "SEL_PACK_N24_G4_SF",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "RECALL_SAME_EVENT_LIMIT",
+    9
+   ]
+  ]
+ },
+ {
+  "batch": "A2_n32w2_ablation",
+  "scenario": "scenario_d32w2_2.json",
+  "variant": "SEL_PACK_N24_G4_SF_ER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   0
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "RECALL_SAME_STATE",
+    18
+   ],
+   [
+    "SAFE_STOP",
+    "RECALL_SAME_STATE",
+    18
+   ]
+  ]
+ },
+ {
+  "batch": "A3_timing_repeat_d32w2_2",
+  "scenario": "scenario_d32w2_2.json",
+  "variant": "SEL_PACK_N24_G4_SF_ER",
+  "invalid_original": [
+   "SAFE_STOP",
+   "CBS_TIMEOUT",
+   8
+  ],
+  "rerun": [
+   [
+    "SAFE_STOP",
+    "RECALL_SAME_STATE",
+    18
+   ],
+   [
+    "SAFE_STOP",
+    "RECALL_SAME_STATE",
+    18
+   ]
+  ]
+ }
+]

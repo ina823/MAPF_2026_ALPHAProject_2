@@ -1,0 +1,1417 @@
+[
+ {
+  "robots": 8,
+  "aisle_w": 2,
+  "variant": "GLOBAL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W2-1",
+   "T8W2-2",
+   "T8W2-3",
+   "T8W2-4",
+   "T8W2-5"
+  ],
+  "success_instances": 1,
+  "terminations": {
+   "SAFE_STOP": 4,
+   "SUCCESS": 1
+  },
+  "goal_ratio_mean": 0.9,
+  "makespan_success_median": 16,
+  "cbs_ms_median_over_instances": 805.0,
+  "group_size_mean_over_instances": 8.0,
+  "group_size_max": 8,
+  "cbs_requests_mean": 2,
+  "solver_attempts_mean": 2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 2,
+  "variant": "GLOBAL_PA48_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W2-1",
+   "T8W2-2",
+   "T8W2-3",
+   "T8W2-4",
+   "T8W2-5"
+  ],
+  "success_instances": 5,
+  "terminations": {
+   "SUCCESS": 5
+  },
+  "goal_ratio_mean": 1.0,
+  "makespan_success_median": 27,
+  "cbs_ms_median_over_instances": 1232.9,
+  "group_size_mean_over_instances": 8.0,
+  "group_size_max": 8,
+  "cbs_requests_mean": 3,
+  "solver_attempts_mean": 3,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 2,
+  "variant": "IL_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T8W2-1",
+   "T8W2-2",
+   "T8W2-3",
+   "T8W2-4",
+   "T8W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.275,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 2,
+  "variant": "PURE_CBS",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T8W2-1",
+   "T8W2-2",
+   "T8W2-3",
+   "T8W2-4",
+   "T8W2-5"
+  ],
+  "success_instances": 5,
+  "terminations": {
+   "SUCCESS": 5
+  },
+  "goal_ratio_mean": 1.0,
+  "makespan_success_median": 13,
+  "cbs_ms_median_over_instances": 636.4,
+  "group_size_mean_over_instances": 8.0,
+  "group_size_max": 8,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 2,
+  "variant": "SAFETY_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T8W2-1",
+   "T8W2-2",
+   "T8W2-3",
+   "T8W2-4",
+   "T8W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.275,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 2,
+  "variant": "SEL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W2-1",
+   "T8W2-2",
+   "T8W2-3",
+   "T8W2-4",
+   "T8W2-5"
+  ],
+  "success_instances": 1,
+  "terminations": {
+   "SAFE_STOP": 4,
+   "SUCCESS": 1
+  },
+  "goal_ratio_mean": 0.725,
+  "makespan_success_median": 15,
+  "cbs_ms_median_over_instances": 830.4,
+  "group_size_mean_over_instances": 4.9,
+  "group_size_max": 8,
+  "cbs_requests_mean": 2,
+  "solver_attempts_mean": 2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 2,
+  "variant": "SEL_PA6_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W2-1",
+   "T8W2-2",
+   "T8W2-3",
+   "T8W2-4",
+   "T8W2-5"
+  ],
+  "success_instances": 5,
+  "terminations": {
+   "SUCCESS": 5
+  },
+  "goal_ratio_mean": 1.0,
+  "makespan_success_median": 22,
+  "cbs_ms_median_over_instances": 1176.6,
+  "group_size_mean_over_instances": 4.75,
+  "group_size_max": 8,
+  "cbs_requests_mean": 3,
+  "solver_attempts_mean": 3,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 2,
+  "variant": "SEL_PACK_N48_G4_SF_ER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W2-1",
+   "T8W2-2",
+   "T8W2-3",
+   "T8W2-4",
+   "T8W2-5"
+  ],
+  "success_instances": 5,
+  "terminations": {
+   "SUCCESS": 5
+  },
+  "goal_ratio_mean": 1.0,
+  "makespan_success_median": 25,
+  "cbs_ms_median_over_instances": 2537.7,
+  "group_size_mean_over_instances": 2.21,
+  "group_size_max": 3,
+  "cbs_requests_mean": 4,
+  "solver_attempts_mean": 6.6,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 2,
+  "variant": "SEL_PACK_PA12_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W2-1",
+   "T8W2-2",
+   "T8W2-3",
+   "T8W2-4",
+   "T8W2-5"
+  ],
+  "success_instances": 5,
+  "terminations": {
+   "SUCCESS": 5
+  },
+  "goal_ratio_mean": 1.0,
+  "makespan_success_median": 26,
+  "cbs_ms_median_over_instances": 1706.2,
+  "group_size_mean_over_instances": 2.22,
+  "group_size_max": 3,
+  "cbs_requests_mean": 4.2,
+  "solver_attempts_mean": 6,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 1,
+  "variant": "GLOBAL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W1-1",
+   "T8W1-2",
+   "T8W1-3",
+   "T8W1-4",
+   "T8W1-5"
+  ],
+  "success_instances": 2,
+  "terminations": {
+   "SAFE_STOP": 3,
+   "SUCCESS": 2
+  },
+  "goal_ratio_mean": 0.65,
+  "makespan_success_median": 34.0,
+  "cbs_ms_median_over_instances": 3603.6,
+  "group_size_mean_over_instances": 8.0,
+  "group_size_max": 8,
+  "cbs_requests_mean": 1.6,
+  "solver_attempts_mean": 1.6,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 1,
+  "variant": "GLOBAL_PA48_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W1-1",
+   "T8W1-2",
+   "T8W1-3",
+   "T8W1-4",
+   "T8W1-5"
+  ],
+  "success_instances": 3,
+  "terminations": {
+   "SAFE_STOP": 2,
+   "SUCCESS": 3
+  },
+  "goal_ratio_mean": 0.675,
+  "makespan_success_median": 34,
+  "cbs_ms_median_over_instances": 3567.3,
+  "group_size_mean_over_instances": 8.0,
+  "group_size_max": 8,
+  "cbs_requests_mean": 1.8,
+  "solver_attempts_mean": 1.8,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 1,
+  "variant": "IL_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T8W1-1",
+   "T8W1-2",
+   "T8W1-3",
+   "T8W1-4",
+   "T8W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.25,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 1,
+  "variant": "PURE_CBS",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T8W1-1",
+   "T8W1-2",
+   "T8W1-3",
+   "T8W1-4",
+   "T8W1-5"
+  ],
+  "success_instances": 5,
+  "terminations": {
+   "SUCCESS": 5
+  },
+  "goal_ratio_mean": 1.0,
+  "makespan_success_median": 16,
+  "cbs_ms_median_over_instances": 2095.1,
+  "group_size_mean_over_instances": 8.0,
+  "group_size_max": 8,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 1,
+  "variant": "SAFETY_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T8W1-1",
+   "T8W1-2",
+   "T8W1-3",
+   "T8W1-4",
+   "T8W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.25,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 1,
+  "variant": "SEL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W1-1",
+   "T8W1-2",
+   "T8W1-3",
+   "T8W1-4",
+   "T8W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.25,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 4047.5,
+  "group_size_mean_over_instances": 5.6,
+  "group_size_max": 8,
+  "cbs_requests_mean": 1.6,
+  "solver_attempts_mean": 2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 1,
+  "variant": "SEL_PA6_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W1-1",
+   "T8W1-2",
+   "T8W1-3",
+   "T8W1-4",
+   "T8W1-5"
+  ],
+  "success_instances": 3,
+  "terminations": {
+   "SAFE_STOP": 2,
+   "SUCCESS": 3
+  },
+  "goal_ratio_mean": 0.6,
+  "makespan_success_median": 26,
+  "cbs_ms_median_over_instances": 4426.9,
+  "group_size_mean_over_instances": 5.16,
+  "group_size_max": 8,
+  "cbs_requests_mean": 3,
+  "solver_attempts_mean": 3.4,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 1,
+  "variant": "SEL_PACK_N48_G4_SF_ER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W1-1",
+   "T8W1-2",
+   "T8W1-3",
+   "T8W1-4",
+   "T8W1-5"
+  ],
+  "success_instances": 5,
+  "terminations": {
+   "SUCCESS": 5
+  },
+  "goal_ratio_mean": 1.0,
+  "makespan_success_median": 32,
+  "cbs_ms_median_over_instances": 3076.9,
+  "group_size_mean_over_instances": 2.65,
+  "group_size_max": 8,
+  "cbs_requests_mean": 5.2,
+  "solver_attempts_mean": 7,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 8,
+  "aisle_w": 1,
+  "variant": "SEL_PACK_PA12_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T8W1-1",
+   "T8W1-2",
+   "T8W1-3",
+   "T8W1-4",
+   "T8W1-5"
+  ],
+  "success_instances": 5,
+  "terminations": {
+   "SUCCESS": 5
+  },
+  "goal_ratio_mean": 1.0,
+  "makespan_success_median": 32,
+  "cbs_ms_median_over_instances": 2769.0,
+  "group_size_mean_over_instances": 2.66,
+  "group_size_max": 8,
+  "cbs_requests_mean": 5.2,
+  "solver_attempts_mean": 6.8,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 2,
+  "variant": "GLOBAL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W2-1",
+   "T16W2-2",
+   "T16W2-3",
+   "T16W2-4",
+   "T16W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.237,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 30107.3,
+  "group_size_mean_over_instances": 16.0,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1.2,
+  "solver_attempts_mean": 1.2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 2,
+  "variant": "GLOBAL_PA48_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W2-1",
+   "T16W2-2",
+   "T16W2-3",
+   "T16W2-4",
+   "T16W2-5"
+  ],
+  "success_instances": 1,
+  "terminations": {
+   "SAFE_STOP": 4,
+   "SUCCESS": 1
+  },
+  "goal_ratio_mean": 0.3,
+  "makespan_success_median": 52,
+  "cbs_ms_median_over_instances": 30101.2,
+  "group_size_mean_over_instances": 16.0,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1.8,
+  "solver_attempts_mean": 1.8,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 2,
+  "variant": "IL_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T16W2-1",
+   "T16W2-2",
+   "T16W2-3",
+   "T16W2-4",
+   "T16W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.125,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 2,
+  "variant": "PURE_CBS",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T16W2-1",
+   "T16W2-2",
+   "T16W2-3",
+   "T16W2-4",
+   "T16W2-5"
+  ],
+  "success_instances": 1,
+  "terminations": {
+   "SAFE_STOP": 4,
+   "SUCCESS": 1
+  },
+  "goal_ratio_mean": 0.2,
+  "makespan_success_median": 18,
+  "cbs_ms_median_over_instances": 30107.6,
+  "group_size_mean_over_instances": 16.0,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 2,
+  "variant": "SAFETY_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T16W2-1",
+   "T16W2-2",
+   "T16W2-3",
+   "T16W2-4",
+   "T16W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.125,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 2,
+  "variant": "SEL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W2-1",
+   "T16W2-2",
+   "T16W2-3",
+   "T16W2-4",
+   "T16W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 29210.9,
+  "group_size_mean_over_instances": 13.8,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1.2,
+  "solver_attempts_mean": 2.2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 2,
+  "variant": "SEL_PA6_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W2-1",
+   "T16W2-2",
+   "T16W2-3",
+   "T16W2-4",
+   "T16W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 29203.2,
+  "group_size_mean_over_instances": 13.8,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1.2,
+  "solver_attempts_mean": 2.2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 2,
+  "variant": "SEL_PACK_N48_G4_SF_ER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W2-1",
+   "T16W2-2",
+   "T16W2-3",
+   "T16W2-4",
+   "T16W2-5"
+  ],
+  "success_instances": 5,
+  "terminations": {
+   "SUCCESS": 5
+  },
+  "goal_ratio_mean": 1.0,
+  "makespan_success_median": 48,
+  "cbs_ms_median_over_instances": 10757.8,
+  "group_size_mean_over_instances": 2.63,
+  "group_size_max": 16,
+  "cbs_requests_mean": 8.8,
+  "solver_attempts_mean": 22,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 2,
+  "variant": "SEL_PACK_PA12_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W2-1",
+   "T16W2-2",
+   "T16W2-3",
+   "T16W2-4",
+   "T16W2-5"
+  ],
+  "success_instances": 4,
+  "terminations": {
+   "SAFE_STOP": 1,
+   "SUCCESS": 4
+  },
+  "goal_ratio_mean": 0.975,
+  "makespan_success_median": 55.0,
+  "cbs_ms_median_over_instances": 8588.7,
+  "group_size_mean_over_instances": 2.73,
+  "group_size_max": 6,
+  "cbs_requests_mean": 10,
+  "solver_attempts_mean": 18.8,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 1,
+  "variant": "GLOBAL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W1-1",
+   "T16W1-2",
+   "T16W1-3",
+   "T16W1-4",
+   "T16W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.05,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 30065.5,
+  "group_size_mean_over_instances": 16.0,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 1,
+  "variant": "GLOBAL_PA48_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W1-1",
+   "T16W1-2",
+   "T16W1-3",
+   "T16W1-4",
+   "T16W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.05,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 30061.7,
+  "group_size_mean_over_instances": 16.0,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 1,
+  "variant": "IL_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T16W1-1",
+   "T16W1-2",
+   "T16W1-3",
+   "T16W1-4",
+   "T16W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.05,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 1,
+  "variant": "PURE_CBS",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T16W1-1",
+   "T16W1-2",
+   "T16W1-3",
+   "T16W1-4",
+   "T16W1-5"
+  ],
+  "success_instances": 1,
+  "terminations": {
+   "SAFE_STOP": 4,
+   "SUCCESS": 1
+  },
+  "goal_ratio_mean": 0.2,
+  "makespan_success_median": 16,
+  "cbs_ms_median_over_instances": 30078.1,
+  "group_size_mean_over_instances": 16.0,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 1,
+  "variant": "SAFETY_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T16W1-1",
+   "T16W1-2",
+   "T16W1-3",
+   "T16W1-4",
+   "T16W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.05,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 1,
+  "variant": "SEL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W1-1",
+   "T16W1-2",
+   "T16W1-3",
+   "T16W1-4",
+   "T16W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 19559.1,
+  "group_size_mean_over_instances": 14.6,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1.2,
+  "solver_attempts_mean": 1.2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 1,
+  "variant": "SEL_PA6_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W1-1",
+   "T16W1-2",
+   "T16W1-3",
+   "T16W1-4",
+   "T16W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 19557.3,
+  "group_size_mean_over_instances": 14.6,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1.2,
+  "solver_attempts_mean": 1.2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 1,
+  "variant": "SEL_PACK_N48_G4_SF_ER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W1-1",
+   "T16W1-2",
+   "T16W1-3",
+   "T16W1-4",
+   "T16W1-5"
+  ],
+  "success_instances": 1,
+  "terminations": {
+   "SAFE_STOP": 4,
+   "SUCCESS": 1
+  },
+  "goal_ratio_mean": 0.2,
+  "makespan_success_median": 42,
+  "cbs_ms_median_over_instances": 19611.4,
+  "group_size_mean_over_instances": 13.47,
+  "group_size_max": 16,
+  "cbs_requests_mean": 2.4,
+  "solver_attempts_mean": 4,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 16,
+  "aisle_w": 1,
+  "variant": "SEL_PACK_PA12_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T16W1-1",
+   "T16W1-2",
+   "T16W1-3",
+   "T16W1-4",
+   "T16W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 19582.1,
+  "group_size_mean_over_instances": 14.1,
+  "group_size_max": 16,
+  "cbs_requests_mean": 1.2,
+  "solver_attempts_mean": 1.6,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 2,
+  "variant": "GLOBAL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W2-1",
+   "T32W2-2",
+   "T32W2-3",
+   "T32W2-4",
+   "T32W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.056,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 30131.3,
+  "group_size_mean_over_instances": 32.0,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 2,
+  "variant": "GLOBAL_PA48_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W2-1",
+   "T32W2-2",
+   "T32W2-3",
+   "T32W2-4",
+   "T32W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.056,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 30116.6,
+  "group_size_mean_over_instances": 32.0,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 2,
+  "variant": "IL_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T32W2-1",
+   "T32W2-2",
+   "T32W2-3",
+   "T32W2-4",
+   "T32W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.056,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 2,
+  "variant": "PURE_CBS",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T32W2-1",
+   "T32W2-2",
+   "T32W2-3",
+   "T32W2-4",
+   "T32W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 30137.8,
+  "group_size_mean_over_instances": 32.0,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 2,
+  "variant": "SAFETY_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T32W2-1",
+   "T32W2-2",
+   "T32W2-3",
+   "T32W2-4",
+   "T32W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.056,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 2,
+  "variant": "SEL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W2-1",
+   "T32W2-2",
+   "T32W2-3",
+   "T32W2-4",
+   "T32W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 29294.9,
+  "group_size_mean_over_instances": 31.1,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 2,
+  "variant": "SEL_PA6_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W2-1",
+   "T32W2-2",
+   "T32W2-3",
+   "T32W2-4",
+   "T32W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 29247.4,
+  "group_size_mean_over_instances": 31.1,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 2,
+  "variant": "SEL_PACK_N48_G4_SF_ER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W2-1",
+   "T32W2-2",
+   "T32W2-3",
+   "T32W2-4",
+   "T32W2-5"
+  ],
+  "success_instances": 4,
+  "terminations": {
+   "SAFE_STOP": 1,
+   "SUCCESS": 4
+  },
+  "goal_ratio_mean": 0.919,
+  "makespan_success_median": 105.0,
+  "cbs_ms_median_over_instances": 36774.6,
+  "group_size_mean_over_instances": 2.75,
+  "group_size_max": 32,
+  "cbs_requests_mean": 19.2,
+  "solver_attempts_mean": 61.2,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 2,
+  "variant": "SEL_PACK_PA12_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W2-1",
+   "T32W2-2",
+   "T32W2-3",
+   "T32W2-4",
+   "T32W2-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.312,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 16306.4,
+  "group_size_mean_over_instances": 2.96,
+  "group_size_max": 6,
+  "cbs_requests_mean": 8.4,
+  "solver_attempts_mean": 16.8,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 1,
+  "variant": "GLOBAL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W1-1",
+   "T32W1-2",
+   "T32W1-3",
+   "T32W1-4",
+   "T32W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.019,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 30140.2,
+  "group_size_mean_over_instances": 32.0,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 1,
+  "variant": "GLOBAL_PA48_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W1-1",
+   "T32W1-2",
+   "T32W1-3",
+   "T32W1-4",
+   "T32W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.019,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 30124.0,
+  "group_size_mean_over_instances": 32.0,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 1,
+  "variant": "IL_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T32W1-1",
+   "T32W1-2",
+   "T32W1-3",
+   "T32W1-4",
+   "T32W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.019,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 1,
+  "variant": "PURE_CBS",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T32W1-1",
+   "T32W1-2",
+   "T32W1-3",
+   "T32W1-4",
+   "T32W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 30146.1,
+  "group_size_mean_over_instances": 32.0,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 1,
+  "variant": "SAFETY_ONLY",
+  "h_exec": null,
+  "instances": 5,
+  "instance_names": [
+   "T32W1-1",
+   "T32W1-2",
+   "T32W1-3",
+   "T32W1-4",
+   "T32W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "TIMEOUT": 5
+  },
+  "goal_ratio_mean": 0.019,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 0,
+  "group_size_mean_over_instances": null,
+  "group_size_max": 0,
+  "cbs_requests_mean": 0,
+  "solver_attempts_mean": 0,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 1,
+  "variant": "SEL_N2",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W1-1",
+   "T32W1-2",
+   "T32W1-3",
+   "T32W1-4",
+   "T32W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 19634.4,
+  "group_size_mean_over_instances": 32.0,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 1,
+  "variant": "SEL_PA6_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W1-1",
+   "T32W1-2",
+   "T32W1-3",
+   "T32W1-4",
+   "T32W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 19632.8,
+  "group_size_mean_over_instances": 32.0,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 1,
+  "variant": "SEL_PACK_N48_G4_SF_ER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W1-1",
+   "T32W1-2",
+   "T32W1-3",
+   "T32W1-4",
+   "T32W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 19647.1,
+  "group_size_mean_over_instances": 32.0,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ },
+ {
+  "robots": 32,
+  "aisle_w": 1,
+  "variant": "SEL_PACK_PA12_DEFER",
+  "h_exec": 3,
+  "instances": 5,
+  "instance_names": [
+   "T32W1-1",
+   "T32W1-2",
+   "T32W1-3",
+   "T32W1-4",
+   "T32W1-5"
+  ],
+  "success_instances": 0,
+  "terminations": {
+   "SAFE_STOP": 5
+  },
+  "goal_ratio_mean": 0.0,
+  "makespan_success_median": null,
+  "cbs_ms_median_over_instances": 19626.8,
+  "group_size_mean_over_instances": 32.0,
+  "group_size_max": 32,
+  "cbs_requests_mean": 1,
+  "solver_attempts_mean": 1,
+  "executed_collisions_total": 0
+ }
+]

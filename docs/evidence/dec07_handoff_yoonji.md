@@ -190,3 +190,26 @@ $PY -m scripts.warehouse_v3_scale_dev --out outputs/<새_폴더>
   - 16대 통로 폭 2: packing(호출 한도 12)이 4/4 성공, 같은 예산 Global은 2/4. 대신 packing은 Makespan이 더 길었습니다.
   - 통로 폭 1(16·32대)과 32·64대: 모든 방법이 실패했습니다.
 - **우선 작업**: 보고서 §6 (요청당 그룹 수 민감도 → 사건당 상한 재검토 → 통로 폭 1 대책 → 적응형 실행 길이 → Validation 사전 등록)
+
+---
+
+## 10. 최종 단계 (2026-12-08): Adaptive Selective의 Validation과 held-out Test
+
+자세한 내용은 `docs/evidence/dec08_final_report.md`를 보세요.
+
+- **동결 정책:** `SEL_PACK_N48_G4_SF_ER`
+  - 커밋 `2da2533`에서 동결했고, 동결 기록은 `heldout/validation_v1/policy_freeze_v1.json`에 있습니다.
+- **held-out Test 30개 결과:** 20/30 성공. 같은 예산의 Global은 9/30, Pure CBS는 12/30입니다.
+  - 32대·통로 폭 2에서 4/5 성공했고, 다른 방법은 0/5였습니다.
+  - 통로 폭 1에서는 1/10에 그쳤습니다.
+- **held-out 데이터 위치:** `heldout/validation_v1`, `heldout/test_v1`
+  - 두 폴더 모두 `scenarios/` 밖에 있어서 DEV 인벤토리에 포함되지 않습니다.
+  - **Test는 사용을 마쳤습니다.** 정책을 바꾼 뒤 다시 평가하려면 새 Test 세트를 만들어야 합니다(`validation_test_split_v1.md` 6절).
+- **실행 방법:** `scripts/run_guarded_units_dev.py <plan.json>`
+  - 순차 실행, checkpoint, 메모리·절전 감시를 합니다.
+  - 실행 전에 전원을 연결하고 절전을 끄고, 다른 무거운 프로그램은 정리해 주세요.
+- **다음 우선순위**
+  1. 통로 폭 1 대책 (외부 로봇 이동 허용 또는 대체 solver, 별도 방법으로 표시)
+  2. 외부 로봇 WAIT와 Makespan 비용 줄이기 (적응형 실행 길이)
+  3. 구조 3종으로 Validation·Test 확대 (새 seed 범위)
+  4. 순수 탐색 시간 측정
