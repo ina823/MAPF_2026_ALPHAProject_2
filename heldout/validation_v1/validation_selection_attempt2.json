@@ -1,0 +1,161 @@
+{
+ "instances": [
+  "scenario_v16w1_1.json",
+  "scenario_v16w1_2.json",
+  "scenario_v16w1_3.json",
+  "scenario_v16w2_1.json",
+  "scenario_v16w2_2.json",
+  "scenario_v16w2_3.json",
+  "scenario_v32w1_1.json",
+  "scenario_v32w1_2.json",
+  "scenario_v32w1_3.json",
+  "scenario_v32w2_1.json",
+  "scenario_v32w2_2.json",
+  "scenario_v32w2_3.json",
+  "scenario_v8w1_1.json",
+  "scenario_v8w1_2.json",
+  "scenario_v8w1_3.json",
+  "scenario_v8w2_1.json",
+  "scenario_v8w2_2.json",
+  "scenario_v8w2_3.json"
+ ],
+ "table": {
+  "C1": {
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "collisions": 0,
+   "solved": [
+    "scenario_v16w1_3.json",
+    "scenario_v16w2_1.json",
+    "scenario_v16w2_2.json",
+    "scenario_v16w2_3.json",
+    "scenario_v32w2_1.json",
+    "scenario_v8w1_1.json",
+    "scenario_v8w1_2.json",
+    "scenario_v8w1_3.json",
+    "scenario_v8w2_1.json",
+    "scenario_v8w2_2.json",
+    "scenario_v8w2_3.json"
+   ],
+   "goal_ratio_mean": 0.6909722222222222,
+   "cbs_ms_median": 18107.6715,
+   "mksp": {
+    "scenario_v16w1_3.json": 45,
+    "scenario_v16w2_1.json": 45,
+    "scenario_v16w2_2.json": 56,
+    "scenario_v16w2_3.json": 42,
+    "scenario_v32w2_1.json": 118,
+    "scenario_v8w1_1.json": 37,
+    "scenario_v8w1_2.json": 36,
+    "scenario_v8w1_3.json": 28,
+    "scenario_v8w2_1.json": 28,
+    "scenario_v8w2_2.json": 37,
+    "scenario_v8w2_3.json": 36
+   }
+  },
+  "C2": {
+   "variant": "SEL_PACK_N24_G4_ER",
+   "collisions": 0,
+   "solved": [
+    "scenario_v16w1_2.json",
+    "scenario_v16w1_3.json",
+    "scenario_v16w2_1.json",
+    "scenario_v16w2_2.json",
+    "scenario_v16w2_3.json",
+    "scenario_v8w1_1.json",
+    "scenario_v8w1_2.json",
+    "scenario_v8w1_3.json",
+    "scenario_v8w2_1.json",
+    "scenario_v8w2_2.json",
+    "scenario_v8w2_3.json"
+   ],
+   "goal_ratio_mean": 0.7031222222222222,
+   "cbs_ms_median": 16420.394500000002,
+   "mksp": {
+    "scenario_v16w1_2.json": 54,
+    "scenario_v16w1_3.json": 45,
+    "scenario_v16w2_1.json": 45,
+    "scenario_v16w2_2.json": 45,
+    "scenario_v16w2_3.json": 42,
+    "scenario_v8w1_1.json": 37,
+    "scenario_v8w1_2.json": 36,
+    "scenario_v8w1_3.json": 28,
+    "scenario_v8w2_1.json": 28,
+    "scenario_v8w2_2.json": 37,
+    "scenario_v8w2_3.json": 36
+   }
+  },
+  "C3": {
+   "variant": "SEL_PACK_N24_G4",
+   "collisions": 0,
+   "solved": [
+    "scenario_v16w1_2.json",
+    "scenario_v16w1_3.json",
+    "scenario_v16w2_1.json",
+    "scenario_v16w2_2.json",
+    "scenario_v16w2_3.json",
+    "scenario_v8w1_1.json",
+    "scenario_v8w1_2.json",
+    "scenario_v8w1_3.json",
+    "scenario_v8w2_1.json",
+    "scenario_v8w2_2.json",
+    "scenario_v8w2_3.json"
+   ],
+   "goal_ratio_mean": 0.7031222222222222,
+   "cbs_ms_median": 16365.461500000001,
+   "mksp": {
+    "scenario_v16w1_2.json": 54,
+    "scenario_v16w1_3.json": 45,
+    "scenario_v16w2_1.json": 45,
+    "scenario_v16w2_2.json": 45,
+    "scenario_v16w2_3.json": 42,
+    "scenario_v8w1_1.json": 37,
+    "scenario_v8w1_2.json": 36,
+    "scenario_v8w1_3.json": 28,
+    "scenario_v8w2_1.json": 28,
+    "scenario_v8w2_2.json": 37,
+    "scenario_v8w2_3.json": 36
+   }
+  },
+  "C4": {
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "collisions": 0,
+   "solved": [
+    "scenario_v16w1_3.json",
+    "scenario_v16w2_1.json",
+    "scenario_v16w2_2.json",
+    "scenario_v16w2_3.json",
+    "scenario_v32w2_1.json",
+    "scenario_v32w2_2.json",
+    "scenario_v8w1_1.json",
+    "scenario_v8w1_2.json",
+    "scenario_v8w1_3.json",
+    "scenario_v8w2_1.json",
+    "scenario_v8w2_2.json",
+    "scenario_v8w2_3.json"
+   ],
+   "goal_ratio_mean": 0.6927055555555556,
+   "cbs_ms_median": 17317.1495,
+   "mksp": {
+    "scenario_v16w1_3.json": 45,
+    "scenario_v16w2_1.json": 45,
+    "scenario_v16w2_2.json": 56,
+    "scenario_v16w2_3.json": 42,
+    "scenario_v32w2_1.json": 118,
+    "scenario_v32w2_2.json": 122,
+    "scenario_v8w1_1.json": 37,
+    "scenario_v8w1_2.json": 36,
+    "scenario_v8w1_3.json": 28,
+    "scenario_v8w2_1.json": 28,
+    "scenario_v8w2_2.json": 37,
+    "scenario_v8w2_3.json": 36
+   }
+  }
+ },
+ "steps": [
+  "0. disqualified for collisions: []",
+  "1. max instances solved = 12: ['C4']",
+  "5. selected C4 (SEL_PACK_N48_G4_SF_ER)"
+ ],
+ "selected": "C4",
+ "selected_variant": "SEL_PACK_N48_G4_SF_ER"
+}

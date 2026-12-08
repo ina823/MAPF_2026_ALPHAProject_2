@@ -1,0 +1,35 @@
+{
+  "freeze_schema": 1,
+  "stage": "V4 policy freeze (docs/data_split_plan_v1.md 9)",
+  "recorded_at": "2026-12-08",
+  "selected": {
+    "candidate": "C4",
+    "variant": "SEL_PACK_N48_G4_SF_ER",
+    "description": "packing: request cap 48, 4 groups/request, small-first, event reset on progress",
+    "method": "SELECTIVE_HYBRID_DEV",
+    "rearm_overrides": {
+      "max_cbs_calls": 48
+    },
+    "progress_recall": {
+      "max_no_progress_calls": 2,
+      "max_calls_per_event": 2,
+      "event_reset_on_progress": true
+    },
+    "defer_cooldown": true,
+    "selective_groups": {
+      "group_policy": "PRIORITY_PACKING",
+      "pack_max_groups": 4,
+      "pack_order": "SMALL_FIRST"
+    },
+    "h_exec": 3,
+    "budgets": "cumulative CBS 60 s, 30 s / request (L0, L1 10 s, G 20 s, reserve 500 ms, 3 attempts per ladder), cooldown 2, max_steps 160"
+  },
+  "runtime_code_commit": "2088d68 (= 36405de runtime code + Validation data); no runtime code change after Validation",
+  "selection_evidence": "heldout/validation_v1/validation_selection_attempt2.json (rule of validation_protocol_v1.json sha256 746135608ebaf6a1...)",
+  "selection_margin_note": "C4 solved 12/18, C1-C3 11/18 -- a one-instance margin on a reduced Validation; not evidence that C4 is better than C1-C3 in general",
+  "validation_attempts": {
+    "attempt1": "INVALID (standby + low memory), kept as record, not used",
+    "attempt2": "18/18 units OK under the guarded driver (no suspend, no memory abort, no solver_error)"
+  },
+  "after_freeze": "Test instances are generated only after this record is committed; Test runs once; Test results never change the policy"
+}

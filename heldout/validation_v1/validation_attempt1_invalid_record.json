@@ -1,0 +1,1285 @@
+{
+ "attempt": 1,
+ "started": "2026-12-08T03:01:53",
+ "commit": "2088d68",
+ "status": "INVALID_AS_A_WHOLE",
+ "reasons": [
+  "Modern Standby from 03:08:07 (mostly suspended 03:16-11:58)",
+  "after resume: low memory, every CBS subprocess failed (CBS_SOLVER_ERROR)",
+  "stopped manually 11:59; wrapper stopped earlier by Claude Code for low memory"
+ ],
+ "planned_runs": 216,
+ "result_files": 158,
+ "env_class_counts": {
+  "BEFORE_FIRST_STANDBY_NO_ERROR": 76,
+  "AFTER_FIRST_STANDBY": 51,
+  "SOLVER_ERROR": 31
+ },
+ "used_for_selection": false,
+ "runs": [
+  {
+   "run_id": "20261208_030214_v8w2_1_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "RECALL_LIMIT_EXCEEDED",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030243_v8w2_2_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030317_v8w2_3_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "RECALL_LIMIT_EXCEEDED",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030349_v8w1_1_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030431_v8w1_2_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030629_v8w1_3_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031219_v16w2_1_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "RECALL_LIMIT_EXCEEDED",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031503_v16w2_2_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031744_v16w2_3_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "RECALL_LIMIT_EXCEEDED",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_032015_v16w1_1_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115847_v16w1_2_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115854_v16w1_3_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115912_v32w2_1_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_N2",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_030215_v8w2_1_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030247_v8w2_2_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030319_v8w2_3_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030351_v8w1_1_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030501_v8w1_2_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030632_v8w1_3_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031249_v16w2_1_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031533_v16w2_2_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031752_v16w2_3_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_032046_v16w1_1_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115847_v16w1_2_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115854_v16w1_3_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115913_v32w2_1_GLOBAL_HYBRID_DEV_H3_REARM",
+   "variant": "GLOBAL_PA24_DEFER",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_030211_v8w2_1_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030240_v8w2_2_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030313_v8w2_3_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030345_v8w1_1_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030428_v8w1_2_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030624_v8w1_3_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031144_v16w2_1_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031456_v16w2_2_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031736_v16w2_3_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031942_v16w1_1_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115839_v16w1_2_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115851_v16w1_3_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115858_v32w2_1_IL_ONLY",
+   "variant": "IL_ONLY",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_030213_v8w2_1_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030242_v8w2_2_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030315_v8w2_3_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030346_v8w1_1_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030430_v8w1_2_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030627_v8w1_3_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031149_v16w2_1_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031459_v16w2_2_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031738_v16w2_3_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031945_v16w1_1_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115847_v16w1_2_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115854_v16w1_3_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115911_v32w2_1_PURE_CBS_DEV_SINGLE_PLAN",
+   "variant": "PURE_CBS",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_030212_v8w2_1_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030240_v8w2_2_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030314_v8w2_3_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030346_v8w1_1_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030429_v8w1_2_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030625_v8w1_3_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031147_v16w2_1_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031457_v16w2_2_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031737_v16w2_3_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031943_v16w1_1_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115842_v16w1_2_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115852_v16w1_3_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115903_v32w2_1_SAFETY_ONLY_DEV_K2",
+   "variant": "SAFETY_ONLY",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "TIMEOUT",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_030217_v8w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "RECALL_LIMIT_EXCEEDED",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030252_v8w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "RECALL_LIMIT_EXCEEDED",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030320_v8w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "RECALL_LIMIT_EXCEEDED",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030353_v8w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "RECALL_LIMIT_EXCEEDED",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030532_v8w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030635_v8w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031319_v16w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031604_v16w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031801_v16w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "RECALL_LIMIT_EXCEEDED",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_032116_v16w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115848_v16w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115854_v16w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115915_v32w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_N2",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_030219_v8w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030255_v8w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030322_v8w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030400_v8w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030552_v8w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030643_v8w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031348_v16w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031633_v16w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031807_v16w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_032136_v16w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115848_v16w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115855_v16w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115916_v32w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PA6_DEFER",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_030206_v8w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030231_v8w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030307_v8w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030335_v8w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030420_v8w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030620_v8w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030735_v16w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031440_v16w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031725_v16w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031902_v16w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115837_v16w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115850_v16w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115856_v32w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_030203_v8w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030227_v8w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030305_v8w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030331_v8w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030416_v8w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030619_v8w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030716_v16w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031432_v16w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031720_v16w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031842_v16w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_110729_v16w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115849_v16w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115856_v32w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115918_v32w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_ER",
+   "scenario": "scenario_v32w2_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_030200_v8w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030222_v8w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030301_v8w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030327_v8w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030412_v8w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030617_v8w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030657_v16w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031422_v16w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031714_v16w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031822_v16w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_053721_v16w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115848_v16w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115855_v32w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115917_v32w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N24_G4_SF_ER",
+   "scenario": "scenario_v32w2_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_030208_v8w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030235_v8w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030310_v8w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030340_v8w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030424_v8w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030622_v8w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030754_v16w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031447_v16w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031731_v16w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031922_v16w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115838_v16w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115850_v16w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115857_v32w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_N48_G4_SF_ER",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_030220_v8w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v8w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030258_v8w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v8w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030324_v8w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v8w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030408_v8w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v8w1_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030612_v8w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v8w1_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_030655_v8w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v8w1_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "BEFORE_FIRST_STANDBY_NO_ERROR"
+  },
+  {
+   "run_id": "20261208_031418_v16w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v16w2_1.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031703_v16w2_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v16w2_2.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_031816_v16w2_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v16w2_3.json",
+   "termination": "SUCCESS",
+   "stop_reason": null,
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_032156_v16w1_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v16w1_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_TIMEOUT",
+   "env_class": "AFTER_FIRST_STANDBY"
+  },
+  {
+   "run_id": "20261208_115848_v16w1_2_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v16w1_2.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115855_v16w1_3_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v16w1_3.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  },
+  {
+   "run_id": "20261208_115916_v32w2_1_SELECTIVE_HYBRID_DEV",
+   "variant": "SEL_PACK_PA12_DEFER",
+   "scenario": "scenario_v32w2_1.json",
+   "termination": "SAFE_STOP",
+   "stop_reason": "CBS_SOLVER_ERROR",
+   "env_class": "SOLVER_ERROR"
+  }
+ ]
+}
